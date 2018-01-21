@@ -1,6 +1,54 @@
 Source: [string.sh](..)
 
-
+|Funções|
+|--------|
+|[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|
+|[string.capitalize](https://github.com/shellscriptx/bashsrc/wiki/string#string.capitalize)|
+|[string.center](https://github.com/shellscriptx/bashsrc/wiki/string#string.center)|
+|[string.count](https://github.com/shellscriptx/bashsrc/wiki/string#string.count)|
+|[string.hassuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hassuffix)|
+|[string.hasprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hasprefix)|
+|[string.expandspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.expandspace)|
+|[string.find](https://github.com/shellscriptx/bashsrc/wiki/string#string.find)|
+|[string.rfind](https://github.com/shellscriptx/bashsrc/wiki/string#string.rfind)|
+|[string.isalnum](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalnum)|
+|[string.isalpha](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalpha)|
+|[string.isdecimal](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdecimal)|
+|[string.isdigit](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdigit)|
+|[string.isspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.isspace)|
+|[string.isprintable](https://github.com/shellscriptx/bashsrc/wiki/string#string.isprintable)|
+|[string.islower](https://github.com/shellscriptx/bashsrc/wiki/string#string.islower)|
+|[string.isupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.isupper)|
+|[string.istitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.istitle)|
+|[string.join](https://github.com/shellscriptx/bashsrc/wiki/string#string.join)|
+|[string.ljust](https://github.com/shellscriptx/bashsrc/wiki/string#string.ljust)|
+|[string.rjust](https://github.com/shellscriptx/bashsrc/wiki/string#string.rjust)|
+|[string.tolower](https://github.com/shellscriptx/bashsrc/wiki/string#string.tolower)|
+|[string.toupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.toupper)|
+|[string.trim](https://github.com/shellscriptx/bashsrc/wiki/string#string.trim)|
+|[string.ltrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.ltrim)|
+|[string.rtrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.rtrim)|
+|[string.remove](https://github.com/shellscriptx/bashsrc/wiki/string#string.remove)|
+|[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|
+|[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|
+|[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|
+|[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|
+|[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|
+|[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|
+|[string.split](https://github.com/shellscriptx/bashsrc/wiki/string#string.split)|
+|[string.swapcase](https://github.com/shellscriptx/bashsrc/wiki/string#string.swapcase)|
+|[string.totitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.totitle)|
+|[string.reverse](https://github.com/shellscriptx/bashsrc/wiki/string#string.reverse)|
+|[string.repeat](https://github.com/shellscriptx/bashsrc/wiki/string#string.repeat)|
+|[string.zfill](https://github.com/shellscriptx/bashsrc/wiki/string#string.zfill)|
+|[string.compare](https://github.com/shellscriptx/bashsrc/wiki/string#string.compare)|
+|[string.nocasecompare](https://github.com/shellscriptx/bashsrc/wiki/string#string.nocasecompare)|
+|[string.contains](https://github.com/shellscriptx/bashsrc/wiki/string#string.contains)|
+|[string.fnmap](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnmap)|
+|[string.slice](https://github.com/shellscriptx/bashsrc/wiki/string#string.slice)|
+|[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|
+|[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|
+|[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|
 ### <a name="string.len">func string.len</a> ###
 ```
 func string.len <[str]exp> => [uint]
