@@ -1,5 +1,7 @@
 Source: [string.sh](..)
 
+Implementa funções para manipulação de cadeia de caracteres.
+
 |Funções|
 |--------|
 |[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|
