@@ -51,6 +51,11 @@ Implementa funções para manipulação de cadeia de caracteres.
 |[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|
 |[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|
 |[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|
+
+Tipo|Implementações|
+----|-------|
+string|Todas as funções são implementadas.|
+
 ### <a name="string.len">func string.len</a> ###
 ```
 func string.len <[str]exp> => [uint]
