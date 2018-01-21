@@ -38,5 +38,11 @@ func grp.getgrpnam <[uint]gid> => [str]
 ```
 Retorna o nome do grupo associado ao 'gid'.
 
+### <a name="grp.getgrall">func grp.getgrall</a> ###
+```
+func grp.getgrall => [str]
+```
+Retorna uma lista iterável com todos os grupos do sistema.
+
 
 
