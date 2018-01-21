@@ -2,7 +2,7 @@ O pacote `grp.sh` para consulta de base dados de grupos do sistema.
 
 #### Funções ####
 
-[grp.getgrgid](http:)
+[grp.getgrgid](https://github.com/shellscriptx/bashsrc/wiki/grp/grp.getgrgid)
 
 [grp.getgrusers](http:)
 
@@ -12,3 +12,4 @@ O pacote `grp.sh` para consulta de base dados de grupos do sistema.
 
 [grp.getgrall](http:)
 
+#### <a name="grp.getgrgid">func grp.getgrgid <[str]grpname> => [uint]</a>
