@@ -10,9 +10,12 @@ O pacote `grp.sh` para consulta de base dados de grupos do sistema.
 [grp.getgrall](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrall)|
 
 #### <a name="grp.getgrgid">func grp.getgrgid <[str]grpname> => [uint]</a> ####
-```
-Retorna o id associado a 'grpname'.
-```
+
+_Retorna o id associado a 'grpname'._ 
+
+#### <a name="grp.getgrusers">func grp.getgrusers <[str]grpname> => [str]</a> ####
+_Retorna uma lista iterável com os usuários do grupo 'grpname'._
+
 
 
 
