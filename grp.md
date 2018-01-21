@@ -10,7 +10,7 @@ Biblioteca para consulta de base dados de grupos do sistema.
 [grp.getgrpnam](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrpnam)|
 [grp.getgrall](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrall)|
 
-|Tipos|Implementações|
+|Tipo|Implementações|
 |--------|---------|
 |group|grp.getgrgid, grp.getgrusers e grp.getgrpass|
 
