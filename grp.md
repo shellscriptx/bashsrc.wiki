@@ -1,4 +1,4 @@
-Source: [grp.sh](https://github.com/shellscriptx/bashsrc/src/grp.sh)
+Source: [grp.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/os.sh)
 
 Biblioteca para consulta de base dados de grupos dos sistema.
 
