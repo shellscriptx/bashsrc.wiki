@@ -1,4 +1,4 @@
-Source: [string.sh](..)
+Source: [string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/string.sh)
 
 Implementa funções para manipulação de cadeia de caracteres.
 
