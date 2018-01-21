@@ -1,5 +1,6 @@
-O pacote `grp.sh` para consulta de base dados de grupos do sistema.
+Source: [grp.sh](https://github.com/shellscriptx/bashsrc/src/grp.sh)
 
+Biblioteca para consulta de base dados de grupos dos sistema.
 
 |Funções|
 |--------|
