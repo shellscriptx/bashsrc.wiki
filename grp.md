@@ -1,7 +1,7 @@
 O pacote `grp.sh` para consulta de base dados de grupos do sistema.
 
 
-|funções|
+|Funções|
 |--------|
 |[grp.getgrgid](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrgid)|
 |[grp.getgrusers](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrusers)|
@@ -9,13 +9,34 @@ O pacote `grp.sh` para consulta de base dados de grupos do sistema.
 [grp.getgrpnam](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrpnam)|
 [grp.getgrall](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrall)|
 
-#### <a name="grp.getgrgid">func grp.getgrgid <[str]grpname> => [uint]</a> ####
+|Tipos|Implementações|
+|--------|---------|
+|group|grp.getgrgid, grp.getgrusers e grp.getgrpass|
 
-_Retorna o id associado a 'grpname'._ 
+### <a name="grp.getgrgid">func grp.getgrgid</a> ###
+```
+func grp.getgrgid <[str]grpname> => [uint]
+```
+Retorna o id associado a 'grpname'.
 
-#### <a name="grp.getgrusers">func grp.getgrusers <[str]grpname> => [str]</a> ####
-_Retorna uma lista iterável com os usuários do grupo 'grpname'._
 
+### <a name="grp.getgrusers">func grp.getgrusers</a> ###
+```
+func grp.getgrusers <[str]grpname> => [str]
+```
+Retorna uma lista iterável com os usuário membros de 'grpname'.
+
+### <a name="grp.getgrpass">func grp.getgrpass</a> ###
+```
+func grp.getgrpass <[str]grpname> => [str]
+```
+Retorna a flag de sinalização de senha.
+
+### <a name="grp.getgrpnam">func grp.getgrpnam</a> ###
+```
+func grp.getgrpnam <[uint]gid> => [str]
+```
+Retorna o nome do grupo associado ao 'gid'.
 
 
 
