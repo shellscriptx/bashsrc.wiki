@@ -1,6 +1,6 @@
-Source: [grp.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/os.sh)
+Source: [grp.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/..)
 
-Biblioteca para consulta de base dados de grupos dos sistema.
+Biblioteca para consulta de base dados de grupos do sistema.
 
 |Funções|
 |--------|
@@ -44,6 +44,3 @@ Retorna o nome do grupo associado ao 'gid'.
 func grp.getgrall => [str]
 ```
 Retorna uma lista iterável com todos os grupos do sistema.
-
-
-
