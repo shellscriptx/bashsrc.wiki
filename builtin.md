@@ -1,4 +1,10 @@
-**Source:** [builtin.sh](https://github.com/shellscriptx/bashsrc/src/builtin.sh)
+[string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/builtin.sh)
+***
+**Descrição:**
+
+Implementa as funções padrões da biblioteca
+
+***
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
@@ -11,18 +17,23 @@ Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
 func swap  <[var]name1> <[var]name2>
 ```
 
-Troca os valores entre 'name1' e 'name'.
+**Exemplo:**
 
-# Exemplo:
+Troca os valores entre 'var1' e 'var2'.
+```
+#!/bin/bash
 
-$ var1=10
-$ var2=30
+source builtin.sh
 
-$ swap var1 var2
-$ echo $var1
+var1=10
+var2=30
+
+swap var1 var2
+echo $var1
 30
-$ echo $var2
+echo $var2
 10
+```
 
 ## <a name="sum">func sum</a> ##
 ```
@@ -37,13 +48,16 @@ func fnmap  <[var]name> <[func]funcname> <[str]args> ...
 ```
 
 Chama 'funcname' a cada iteração de 'name' passando automaticamente o elemento
+
 atual como argumento posicional '$1' seguido de 'N'args (opcional).
 
 O objeto irá depender do tipo de dado em 'name', aplicando os seguintes critérios:
 
-var - itera cada caractere da expressão
-array - itera o elemento.
-map - itera a chave.
+|Tipo|Iteração|
+|----|---------|
+|var|itera cada caractere da expressão.|
+|array|itera o elemento.|
+|map|itera a chave.|
 
 ## <a name="filter">func filter</a> ##
 ```
@@ -51,45 +65,68 @@ func filter  <[var]name> <[func]funcname> <[str]args> ... => [str]
 ```
 
 Chama 'funcname' a cada iteração dos elementos contidos em 'name', passando
+
 automaticamente o elemento atual como argumento posicional '$1' com 'N'args (opcional).
+
 O elemento é retornado somente se o retorno de 'fucname' for igual à 0 (zero).
 
 O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
 
-var - Lê cada caractere da expressão.
-map - Lê as chaves de map.
-array - Lê os elementos contidos no array.
+|Tipo|Descrição|
+|----|------|
+|var|Lê cada caractere da expressão.|
+|map|Lê as chaves de map.|
+|array|Lê os elementos contidos no array.|
 
-Exemplo 1:
+**Exemplo 1:**
 
-# Filtrando somente os números pares de um array.
-$ source builtin.sh
+Filtrando somente os números pares de um array.
 
-$ nums=(1 2 3 4 5 6 7 8 9 10)
-$ par(){
-# retornando o resto da divisão. Se for '0' é par,
-# caso contrário é impar.
-return $(($1%2))
+```
+#!/bin/bash
+
+source builtin.sh
+
+nums=(1 2 3 4 5 6 7 8 9 10)
+
+par(){
+    # retornando o resto da divisão. Se for '0' é par,
+    # caso contrário é impar.
+   return $(($1%2))
 }
 
-$ filter nums par
+filter nums par
+````
+
+**Saída:**
+```
 2
 4
 6
 8
 10
+```
 
-Exemplo 2:
+**Exemplo 2:**
 
-# Utilizando a função 'string.isupper' para listar somente
-# os caracteres maiúsculos.
+Utilizando a função 'string.isupper' para listar somente os caracteres maiúsculos.
 
-$ source builtin.sh
-$ source string.sh
+```
+#!/bin/bash
 
-$ letras='aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ'
-$ filter letras string.isupper
+source builtin.sh
+source string.sh
+
+letras="aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ"
+
+filter letras string.isupper
+```
+
+**Saída:**
+
+```
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
+```
 
 ## <a name="chr">func chr</a> ##
 ```
@@ -159,22 +196,37 @@ func len  <[var]name> => [uint]
 ```
 
 Retorna o comprimento de 'name'.
+
 'name' pode ser do tipo var, array ou map.
 
-'var' - retorna o total de caracteres.
-'array' e 'map' - retorna o total de elementos.
+|Tipo|Retorno|
+|-|-|
+|var|Retorna o total de caracteres.|
+|array e map|Retorna o total de elementos.|
 
-Exemplo:
+**Exemplo:**
 
-$ source builtin.sh
+```
+#!/bin/bash
 
-$ distro=(Debian Slacware RedHat)
-$ nome='Debian'
+source builtin.sh
 
-$ len distro
-3
-$ len nome
-6
+distro=(Debian Slacware RedHat)
+nome='Debian'
+
+echo -n 'Array: '
+len distro
+
+echo -n 'Var: '
+len nome
+```
+
+**Saída:**
+
+```
+Array: 3
+Var: 6
+```
 
 ## <a name="range">func range</a> ##
 ```
@@ -182,31 +234,48 @@ func range  <[int]min> <[int]max> <[int]step> => [int]
 ```
 
 Retorna uma lista iterável contendo uma sequência de números inteiros
+
 a partir de 'min' até 'max' com 'step' intervalos.
 
-Exemplo 1:
+**Exemplo 1:**
 
-# Contagem regressiva de '2' até '-2'.
+Contagem regressiva de '2' até '-2'.
 
-$ source builtin.sh
-$ range 2 -2 -1
+```
+#!/bin/bash
+
+source builtin.sh
+range 2 -2 -1
+```
+
+**Saída:**
+```
 2
 1
 0
 -1
 -2
+```
 
-Exemplo 2:
+**Exemplo 2:**
 
-# Imprimindo somente os números pares de '1' à '10'.
+Imprimindo somente os números pares de '1' à '10'.
 
-$ source builtin.sh
-$ range 2 10 2
+```
+#!/bin/bash
+
+source builtin.sh
+range 2 10 2
+```
+
+**Saída:**
+```
 2
 4
 6
 8
 10
+```
 
 ## <a name="fnrange">func fnrange</a> ##
 ```
