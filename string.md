@@ -54,7 +54,8 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 9 -> "Slackware"
 ```
 
-É importante ressaltar que o uso de listas implica no comportamento e retorno de uma função, em alguns casos gerando retornos inesperados.
+* É importante ressaltar que o uso de listas implica no comportamento e retorno de uma função, em alguns casos gerando retornos inesperados.
+
 
 **Exemplo:**
 
@@ -72,7 +73,7 @@ arq2.txt
 vermelho verde azul
 ```
 
-Utilizando a função `string.hasprefix` que verifica se uma expressão contém o prefixo especificado.
+Utilizando a função `string.hasprefix` para verificar se o conteúdo do arquivo contém o prefixo 'ver'.
 
 **Código:**
 ```
