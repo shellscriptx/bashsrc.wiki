@@ -54,6 +54,45 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 9 -> "Slackware"
 ```
 
+É importante ressaltar que o uso de listas implica no comportamento e retorno de uma função, em alguns casos gerando retornos inesperados.
+
+**Exemplo:**
+
+Considere o conteúdo dos arquivos abaixo:
+
+arq1.txt
+```
+vermelho
+verde
+azul
+```
+
+arq2.txt
+```
+vermelho verde azul
+```
+
+Utilizando a função `string.hasprefix` que verifica se uma expressão contém o prefixo especificado.
+
+**Código:**
+```
+#!/bin/bash
+
+source string.sh
+
+echo -n "arq1.txt: "
+string.hasprefix "$(< arq1.txt)" 'ver' && echo true || echo false
+
+echo -n "arq2.txt: "
+string.hasprefix "$(< arq2.txt)" 'ver' && echo true || echo false
+
+```
+
+**Saída:**
+```
+arq1.txt: false
+arq2.txt: true
+```
 
 ***
 |Funções|
