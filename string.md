@@ -109,7 +109,7 @@ caso contrário 'false'.
 
 ### <a name="string.expandspace">func string.expandspace</a> ###
 ```
-func string.expandtabs <[str]exp> <[uint]size> => [str]
+func string.expandspace <[str]exp> <[uint]size> => [str]
 ```
 
 Retorna uma seqüência de caracteres em que os caracteres de espaço são expandidos
@@ -476,7 +476,7 @@ func string.fnmap <[str]exp> <[func]funcname> <[str]args> ... => [str]
 Retorna uma cópia de 'exp' com todos os caracteres modificados de acordo com
 a função de mapeamento.
 
-Chama 'funcname' é chamada a cada caractere lido passando o mesmo como argumento posicional '$1' com N'args' (opcional).
+'funcname' é chamada a cada caractere lido passando o mesmo como argumento posicional '$1' com N'args' (opcional).
 
 **Exemplo 1:**
 
