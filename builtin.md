@@ -1,0 +1,800 @@
+**Source:** [builtin.sh](https://github.com/shellscriptx/bashsrc/src/builtin.sh)
+## <a name="has">func has</a> ##
+```
+func has  <[str]exp1> on <[str]exp2> => [bool]
+```
+
+Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
+
+## <a name="swap">func swap</a> ##
+```
+func swap  <[var]name1> <[var]name2>
+```
+
+Troca os valores entre 'name1' e 'name'.
+
+# Exemplo:
+
+$ var1=10
+$ var2=30
+
+$ swap var1 var2
+$ echo $var1
+30
+$ echo $var2
+10
+
+## <a name="sum">func sum</a> ##
+```
+func sum  <[int]num> ... => [int]
+```
+
+Retorna o resultado da soma de todos os elementos.
+
+## <a name="fnmap">func fnmap</a> ##
+```
+func fnmap  <[var]name> <[func]funcname> <[str]args> ...
+```
+
+Chama 'funcname' a cada iteração de 'name' passando automaticamente o elemento
+atual como argumento posicional '$1' seguido de 'N'args (opcional).
+
+O objeto irá depender do tipo de dado em 'name', aplicando os seguintes critérios:
+
+var - itera cada caractere da expressão
+array - itera o elemento.
+map - itera a chave.
+
+## <a name="filter">func filter</a> ##
+```
+func filter  <[var]name> <[func]funcname> <[str]args> ... => [str]
+```
+
+Chama 'funcname' a cada iteração dos elementos contidos em 'name', passando
+automaticamente o elemento atual como argumento posicional '$1' com 'N'args (opcional).
+O elemento é retornado somente se o retorno de 'fucname' for igual à 0 (zero).
+
+O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
+
+var - Lê cada caractere da expressão.
+map - Lê as chaves de map.
+array - Lê os elementos contidos no array.
+
+Exemplo 1:
+
+# Filtrando somente os números pares de um array.
+$ source builtin.sh
+
+$ nums=(1 2 3 4 5 6 7 8 9 10)
+$ par(){
+# retornando o resto da divisão. Se for '0' é par,
+# caso contrário é impar.
+return $(($1%2))
+}
+
+$ filter nums par
+2
+4
+6
+8
+10
+
+Exemplo 2:
+
+# Utilizando a função 'string.isupper' para listar somente
+# os caracteres maiúsculos.
+
+$ source builtin.sh
+$ source string.sh
+
+$ letras='aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ'
+$ filter letras string.isupper
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+## <a name="chr">func chr</a> ##
+```
+func chr  <[uint]code> => [char]
+```
+
+Retorna um caractere representado por 'code' na tabela ascii
+
+## <a name="ord">func ord</a> ##
+```
+func ord  <[char]ch> => [uint]
+```
+
+Retorna um valor inteiro da representação ordinal de 'ch'.
+
+## <a name="hex">func hex</a> ##
+```
+func hex  <[int]num> => [hex]
+```
+
+Converte 'num' para base hexadecimal.
+
+## <a name="bin">func bin</a> ##
+```
+func bin  <[int]num> => [bin]
+```
+
+Converte 'num' para base binária.
+
+## <a name="oct">func oct</a> ##
+```
+func oct  <[int]num> => [oct]
+```
+
+Converte 'num' para base octal.
+
+## <a name="htoi">func htoi</a> ##
+```
+func htoi  <[hex]base> => [int]
+```
+
+Converte para inteiro a base hexadecimal em 'base'.
+
+Exemplo:
+
+$ source builtin.sh
+$ htoi 0xfc3
+4035
+
+## <a name="btoi">func btoi</a> ##
+```
+func btoi  <[bin]base> => [int]
+```
+
+Converte para inteiro a base binária em 'base'.
+
+## <a name="otoi">func otoi</a> ##
+```
+func otoi  <[oct]base> => [int]
+```
+
+Converte para inteiro a base octal em 'base'.
+
+## <a name="len">func len</a> ##
+```
+func len  <[var]name> => [uint]
+```
+
+Retorna o comprimento de 'name'.
+'name' pode ser do tipo var, array ou map.
+
+'var' - retorna o total de caracteres.
+'array' e 'map' - retorna o total de elementos.
+
+Exemplo:
+
+$ source builtin.sh
+
+$ distro=(Debian Slacware RedHat)
+$ nome='Debian'
+
+$ len distro
+3
+$ len nome
+6
+
+## <a name="range">func range</a> ##
+```
+func range  <[int]min> <[int]max> <[int]step> => [int]
+```
+
+Retorna uma lista iterável contendo uma sequência de números inteiros
+a partir de 'min' até 'max' com 'step' intervalos.
+
+Exemplo 1:
+
+# Contagem regressiva de '2' até '-2'.
+
+$ source builtin.sh
+$ range 2 -2 -1
+2
+1
+0
+-1
+-2
+
+Exemplo 2:
+
+# Imprimindo somente os números pares de '1' à '10'.
+
+$ source builtin.sh
+$ range 2 10 2
+2
+4
+6
+8
+10
+
+## <a name="fnrange">func fnrange</a> ##
+```
+func fnrange  <[int]min> <[int]max> <[int]step> <[func]funcname> <[str]args> ...
+```
+
+Chama 'funcname' a cada iteração com 'step' intervalo, passando automaticamente o valor
+atual do elemento como argumento posicional '$1' com 'N'args (opcional).
+
+Exemplo:
+
+#!/bin/bash
+# script: fnrange.sh
+
+source builtin.sh
+source array.sh
+
+# Elementos do array
+array.append lista "item1"
+array.append lista "item2"
+array.append lista "item3"
+array.append lista "item4"
+array.append lista "item5"
+array.append lista "item6"
+
+# função 
+del_intervalo()
+{
+indice=$1
+elemento=$(array.item lista $indice)
+
+# Remove o elemento armazenado no índice recebido
+# no parâmetro posicional '$1' que é atualizado a
+# cada iteração do intervalo especificado no 'range'.
+echo "'$elemento' do índice '$indice'"
+array.remove lista "$elemento"
+}
+
+echo "Lista [antes]:"
+array.list lista
+echo
+
+echo "Removendo..."
+fnrange 1 6 2 del_intervalo
+
+echo
+echo "Lista [depois]:"
+array.list lista
+
+# FIM
+
+$ ./fnrange.sh
+Lista [antes]:
+0|item1
+1|item2
+2|item3
+3|item4
+4|item5
+5|item6
+
+Removendo...
+'item2' do índice '1'
+'item4' do índice '3'
+'item6' do índice '5'
+
+Lista [depois]:
+0|item1
+2|item3
+4|item5
+
+## <a name="isobj">func isobj</a> ##
+```
+func isobj  <[var]name> => [bool]
+```
+
+Retorna 'true' se o objeto 'name' foi instanciado, caso contrário 'false'.
+
+## <a name="sorted">func sorted</a> ##
+```
+func sorted  <[var]name> ... => [str]
+```
+
+Retorna uma lista iterável em ordem alfabética dos items em 'name'.
+O objeto 'name' deve ser do tipo var, array ou map, podendo especificar
+mais de um objeto.
+
+Ordenação por tipo:
+
+var - As palavras contidas na expressão
+array - Os elementos.
+map - As chaves.
+
+## <a name="fndef">func fndef</a> ##
+```
+func fndef  <[func]funcname> <[func]newname>
+```
+
+Cria uma nova referência 'newname' para a chamada de 'funcname'.
+Obs: A nomenclatura original da função é mantida, podendo ser 
+chamada diretamente.
+
+Exemplo:
+
+$ source builtin.sh
+$ source string.sh
+
+$ texto='shell script é o poder. :D'
+
+# Nova nomenclatura para 'string.toupper'.
+$ fndef string.toupper up
+
+# Executando.
+$ up "$texto"
+SHELL SCRIPT É O PODER. :D
+
+## <a name="enum">func enum</a> ##
+```
+func enum  <[str]iterable> => [str]
+```
+
+Retorna uma lista iterável enumerada.
+
+## <a name="min">func min</a> ##
+```
+func min  <[var]name> ... => [object]
+```
+
+Retorna o número inteiro mínimo contido em 'name'.
+Pode ser especificado uma ou mais variáveis do tipo
+var, array ou map.
+Obs: cadeia de caracteres são ignoradas.
+
+## <a name="max">func max</a> ##
+```
+func max  <[var]name> ... => [object]
+```
+
+Retorna o número inteiro máximo contido em 'name'.
+Pode ser especificado uma ou mais variáveis do tipo
+var, array ou map.
+Obs: cadeia de caracteres são ignoradas.
+
+## <a name="list">func list</a> ##
+```
+func list  <[var]list> <[var]source> ...
+```
+
+Cria uma lista indexada contendo os elementos de 'source'.
+Pode ser especificado um ou mais objetos. Se o objeto for
+do tipo map, a chave é ignorada e somente o elemento é copiado.
+
+Exemplo:
+
+$ source builtin.sh
+$ source array.sh
+$ source map.sh	
+
+# map
+$ declare -A so
+$ map.add so unix "Linux"
+$ map.add so nt "Windows"
+
+# array
+$ array.append proc "Intel"
+$ array.append proc "AMD"
+
+# var
+$ arch='i386/AMD64'
+
+# Criando a lista com os elementos dos objetos
+# declarados anteriormente.
+$ list nova_lista so proc arch
+
+# Listando...
+$ array.items nova_lista
+Linux
+Windows
+Intel
+AMD
+i386/AMD64
+
+## <a name="unique">func unique</a> ##
+```
+func unique  <[var]source> ... => [str]
+```
+
+Retorna uma lista iterável de elementos únicos contidos em 'source',
+emitindo apenas a primeira ocorrência de uma sequência repetida.
+Pode ser especificado um ou mais objetos do tipo var, array ou map.
+
+Exemplo:
+
+$ source builtin.sh
+$ source array.sh
+
+# var
+$ distro='Debian Slackware CentOS RedHat'
+
+# array
+$ array.append arr_dist 'Ubuntu'
+$ array.append arr_dist 'Debian'
+$ array.append arr_dist 'Slackware'
+
+# Listando..
+$ unique distro arr_dist
+CentOS
+Debian
+RedHat
+Slackware
+Ubuntu
+
+## <a name="reversed">func reversed</a> ##
+```
+func reversed  <[str]iterable> => [str]
+```
+
+Reverte os elementos contidos em 'iterable'.
+
+## <a name="iter">func iter</a> ##
+```
+func iter  <[str]iterable> <[int]start> <[uint]count> => [str]
+```
+
+Retorna uma nova lista iterável contendo 'count' elementos de 'iterable'
+a partir da posição 'start'. Se 'count' for menor que '0' (zero), lê todos os
+elementos depois de 'start'. 
+Obs: A lista inicia na posição '0' (zero).
+
+# Exemplo:
+
+# Considere o conteúdo do arquivo 'cores.txt' a seguir:
+$ cat cores.txt
+1 - azul
+2 - verde
+3 - vermelho
+4 - preto
+5 - amarelo
+6 - cinza
+7 - branco
+8 - laranja
+
+script: iterable.sh
+
+#!/bin/bash
+
+source builtin.sh
+
+# Listando os três primeiros
+iter "$(cat cores.txt)" 0 3
+echo -------------
+
+# Os três últimos.
+iter "$(cat cores.txt)" -3 3
+echo -------------
+
+# Dois items apartir do anti penúltimo
+iter "$(cat cores.txt)" -4 2
+echo -------------
+
+# O último
+iter "$(cat cores.txt)" -1 1
+
+FIM
+
+$ ./iterable.sh 
+1 - azul
+2 - verde
+3 - vermelho
+-------------
+6 - cinza
+7 - branco
+8 - laranja
+-------------
+5 - amarelo
+6 - cinza
+-------------
+8 - laranja
+
+## <a name="fniter">func fniter</a> ##
+```
+func fniter  <[str]iterable> <[func]funcname> <[str]args> ... => [str]
+```
+
+Chama 'iterfunc' a cada iteração passando o elemento atual como argumento posicional
+'$1' seguido de N'args' (opcional).
+
+## <a name="niter">func niter</a> ##
+```
+func niter  <[str]iterable> <[int]pos> => [str]
+```
+
+Retorna o item na posição 'pos' em 'iterable'. Utilize notação negativa 
+para obter elementos na ordem reversa, considerando '-1' para o último 
+elemento, '-2' penúltimo, '-3' antipenúltimo e assim por diante.
+
+## <a name="mod">func mod</a> ##
+```
+func mod  <[int]x> <[int]y> => [result|remainder]
+```
+
+Retorna o resultado e o resto da divisão de 'x' pelo divisor 'y'.
+
+Exemplo:
+
+$ source builtin.sh
+$ mod 10 3
+3|1
+
+## <a name="count">func count</a> ##
+```
+func count  <[str]iterable> => [uint]
+```
+
+Retorna o total de elementos contidos em uma lista iterável.
+
+## <a name="all">func all</a> ##
+```
+func all  <[str]iterable> <[str]condition> ... => [str]
+```
+
+Retorna os elementos de 'iterable' que satisfazem a todos os critérios
+condicionais estabelecidos em 'condition'. A cada iteração o elemento
+atual é validado por 'N' condition.
+
+São suportados todos os operadores condicionais do comando 'if' 
+
+Exemplo 1:
+
+# Listando somente os números maiores que '10' e menores que '20' de
+# um determinado arquivo.
+
+#!/bin/bash
+
+source builtin.sh
+
+all "$(< nums.txt)" '-gt 10' '-lt 20'
+
+Saida:
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+Exemplo 2:
+
+# Lê uma lista de diretórios a partir de um arquivo e verifica qual elemento
+# é um path e um arquivo válido e se possui permissão de escrita.
+
+dirs.txt
+
+/etc
+/home
+/etc/arquivo_invalido.txt
+/home/usuario/.bashrc
+
+#!/bin/bash
+
+source builtin.sh
+
+all "$(< dirs.txt)" '-e' '-f' '-w'
+
+# Saída:
+
+/home/shaman/.bashrc
+
+## <a name="any">func any</a> ##
+```
+func any  <[str]iterable> <[str]condition> ... => [str]
+```
+
+Retorna os elementos de 'iterable' que satisfazem a qualquer critério
+condicional estabelecido em 'condition'.
+
+São suportados todos os operadores condicionais do comando 'if' 
+
+## <a name="del">func del</a> ##
+```
+func del  <[var]varname> ...
+```
+
+Apaga da memória os objetos implementados.
+
+## <a name="__type__">func __type__</a> ##
+```
+func __type__   <[var]name> => [str]
+```
+
+Retorna o tipo do objeto implementado.
+
+## <a name="__len__">func __len__</a> ##
+```
+func __len__  <[var]name> => [str]|[uint]
+```
+
+Retorna o índice/chave e o comprimento do elemento armazenado.
+
+## <a name="__quote__">func __quote__</a> ##
+```
+func __quote__  <[var]name> => [str]
+```
+
+Retorna o contéudo da variável escapando os caracteres especiais e não 
+imprimíveis com '\'.
+
+## <a name="__typeval__">func __typeval__</a> ##
+```
+func __typeval__  <[var]name> => [str]|[str]
+```
+
+Retorna o índice/chave e o tipo do dado armazenado na variável.
+Se 'name' for um array, retorna o tipo de todos os elementos.
+
+string - cadeia de caracteres
+int    - número inteiro
+float  - número de ponto flutuante.
+## <a name="__isnum__">func __isnum__</a> ##
+```
+func __isnum__  <[var]name> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' é um número.
+Se 'name' for um array, testa todos os elementos.
+
+## <a name="__isnull__">func __isnull__</a> ##
+```
+func __isnull__  <[var]name> => [bool]
+```
+
+Retorna 'true' se 'name' for nula.
+
+## <a name="__in__">func __in__</a> ##
+```
+func __in__  <[var]name>
+```
+
+Incrementa o valor de 'name'.
+Se 'name' for um array incrementa todos os elementos.
+
+## <a name="__dec__">func __dec__</a> ##
+```
+func __dec__  <[var]name>
+```
+
+Decrementa o valor de 'name'.
+Se 'name' for um array decrementa todos os elementos.
+
+## <a name="__eq__">func __eq__</a> ##
+```
+func __eq__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for igual a 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__ne__">func __ne__</a> ##
+```
+func __ne__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for diferente de 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__gt__">func __gt__</a> ##
+```
+func __gt__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for maior que 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__ge__">func __ge__</a> ##
+```
+func __ge__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for maior ou igual a 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__lt__">func __lt__</a> ##
+```
+func __lt__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for menor que 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__le__">func __le__</a> ##
+```
+func __le__  <[var]name> <[str]exp> => [bool]
+```
+
+Retorna 'true' se o valor de 'name' for menor ou igual a 'exp'. Caso contrário retorna 'false'.
+Se 'name' for um array verifica todos os elementos.
+
+## <a name="__float__">func __float__</a> ##
+```
+func __float__  <[var]name>
+```
+
+Converte o valor de 'name' para um inteiro de ponto flutuante (precisão).
+Se 'name' for um array converte todos os elementos.
+
+## <a name="__upper__">func __upper__</a> ##
+```
+func __upper__  <[var]name>
+```
+
+Converte a sequência de caracteres armazenados em 'name' para maiúsculo.
+Se 'name' for um array converte todos os elementos.
+
+## <a name="__lower__">func __lower__</a> ##
+```
+func __lower__  <[var]name>
+```
+
+Converte a sequência de caracteres armazenados em 'name' para minúsculo.
+Se 'name' for um array converte todos os elementos.
+
+## <a name="__swapcase__">func __swapcase__</a> ##
+```
+func __swapcase__  <[var]name>
+```
+
+Inverte a formatação dos caracteres armazenados em 'name' para  maiúsculo e vice-versa.
+Se 'name' for um array inverte todos os elementos.
+
+## <a name="__rev__">func __rev__</a> ##
+```
+func __rev__  <[var]name>
+```
+
+Inverte a ordem dos caracteres armazenados em 'name'.
+Se 'name' for um array inverte todos os elementos.
+
+## <a name="__repl__">func __repl__</a> ##
+```
+func __repl__  <[var]name> <[str]old> <[str]new>
+```
+
+Substitui todas as ocorrências de 'old' por 'new' em 'name'.
+Se 'name' for um array substitui todos os elementos com a ocorrência.
+
+## <a name="__rm__">func __rm__</a> ##
+```
+func __rm__  <[var]name> <[str]exp>
+```
+
+Remove todas as ocorrências de 'exp' em 'name'.
+Se 'name' for um array remove a ocorrẽncia em todos os elementos.
+
+## <a name="__insert__">func __insert__</a> ##
+```
+func __insert__  <[var]name> <[str]prefix>
+```
+
+Insere 'prefix' em 'name'.
+Se 'name' for um array, insere em todos os elementos.
+
+## <a name="__append__">func __append__</a> ##
+```
+func __append__  <[var]name> <[str]suffix>
+```
+
+Anexa 'suffix' em 'name'.
+Se 'name' for um array, anexa em todos os elementos.
+
+## <a name="__fnmap__">func __fnmap__</a> ##
+```
+func __fnmap__  <[var]name> <[func]funcname> <[str]args> ...
+```
+
+Chama 'funcname'a cada iteração de caracteres ou elementos armazenados em 'name', passando
+automaticamente como parâmetro posicional '$1' o item atual com 'N'args (opcional) e salva
+o retorno.
+
+## <a name="__iter__">func __iter__</a> ##
+```
+func __iter__  <[var]name> => [str]
+```
+
+Retorna uma lista iterável contendo os elementos armazenados em 'name'. O retorno da função
+depende do tipo da variável, sendo:
+
+var       - retorna um caractere por linha.
+array|map - retorna um elemento por linha.
