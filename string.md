@@ -1,6 +1,6 @@
 Source: [string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/string.sh)
 
-Implementa funções para manipulação de cadeia de caracteres.
+Implementa funções para manipulação de cadeia de caracteres.`
 
 |Funções|
 |--------|
@@ -56,7 +56,7 @@ Tipo|Implementações|
 ----|-------|
 string|Todas as funções são implementadas.|
 
-### <a name="string.len">func string.len</a> ###
+## <a name="string.len">func string.len</a> ##
 ```
 func string.len <[str]exp> => [uint]
 ```
@@ -64,7 +64,7 @@ func string.len <[str]exp> => [uint]
 Retorna o comprimento de 'exp'.
 
 
-### <a name="string.capitalize">func string.capitalize</a> ###
+## <a name="string.capitalize">func string.capitalize</a> ##
 ```
 func string.capitalize <[str]exp> => [str]
 ```
@@ -72,7 +72,7 @@ func string.capitalize <[str]exp> => [str]
 Retorna uma cópia de 'exp' com o primeiro caractere maiúsculo.
 
 
-### <a name="string.center">func string.center</a> ###
+## <a name="string.center">func string.center</a> ##
 ```
 func string.center <[str]exp> <[char]fillchar> <[uint]width> => [str]
 ```
@@ -81,7 +81,7 @@ Retorna 'exp' centralizado em largura e comprimento.
 O preenchimento é feito usando o caractere 'fillchar'.
 
 
-### <a name="string.count">func string.count</a> ###
+## <a name="string.count">func string.count</a> ##
 ```
 func string.count <[str]exp> <[str]sub> => [uint]
 ```
@@ -89,7 +89,7 @@ func string.count <[str]exp> <[str]sub> => [uint]
 Retorna 'N' ocorrências de 'sub' em 'exp'.
 
 
-### <a name="string.hassuffix">func string.hassuffix</a> ###
+## <a name="string.hassuffix">func string.hassuffix</a> ##
 ```
 func string.hassuffix <[str]exp> <[str]suffix> => [bool]
 ```
@@ -98,7 +98,7 @@ Retorna 'true' se 'exp' termina com o 'suffix' especificado,
 caso contrário 'false'.
 
 
-### <a name="string.hasprefix">func string.hasprefix</a> ###
+## <a name="string.hasprefix">func string.hasprefix</a> ##
 ```
 func string.hasprefix <[str]exp> <[str]prefix> => [bool]
 ```
@@ -107,7 +107,7 @@ Retorna 'true' se 'exp' inicia com o 'prefix' especificado,
 caso contrário 'false'.
 
 
-### <a name="string.expandspace">func string.expandspace</a> ###
+## <a name="string.expandspace">func string.expandspace</a> ##
 ```
 func string.expandspace <[str]exp> <[uint]size> => [str]
 ```
@@ -116,7 +116,7 @@ Retorna uma seqüência de caracteres em que os caracteres de espaço são expan
 para o comprimento especificado em 'size'.
 
 
-### <a name="string.find">func string.find</a> ###
+## <a name="string.find">func string.find</a> ##
 ```
 func string.find <[str]exp> <[str]sub> => [int]
 ```
@@ -125,7 +125,7 @@ Retorna o índice mais baixo em 'exp' onde 'sub' é encontrado. Caso contrário
 índice será igual a '-1'.
 
 
-### <a name="string.rfind">func string.rfind</a> ###
+## <a name="string.rfind">func string.rfind</a> ##
 ```
 func string.rfind <[str]exp> <[str]sub> => [int]
 ```
@@ -134,7 +134,7 @@ Retorna o índice mais alto em 'exp' onde 'sub' é encontrado. Caso contrário
 índice será igual a '-1'.
 
 
-### <a name="string.isalnum">func string.isalnum</a> ###
+## <a name="string.isalnum">func string.isalnum</a> ##
 ```
 func string.isalnum <[str]exp> => [bool]
 ```
@@ -143,7 +143,7 @@ Retorna 'true' se todos os caracteres em 'exp' são alfanuméricos.
 Caso contrário 'false'.
 
 
-### <a name="string.isalpha">func string.isalpha</a> ###
+## <a name="string.isalpha">func string.isalpha</a> ##
 ```
 func string.isalpha <[str]exp> => [bool]
 ```
@@ -152,7 +152,7 @@ Retorna 'true' se todos os caracteres em 'exp' forem alfabéticos.
 Caso contrário 'false'.
 
 
-### <a name="string.isdecimal">func string.isdecimal</a> ###
+## <a name="string.isdecimal">func string.isdecimal</a> ##
 ```
 func string.isdecimal <[str]exp> => [bool]
 ```
@@ -161,7 +161,7 @@ Retorna 'true' se todos os caracteres em 'exp' forem dígitos.
 Caso contrário 'false'.
 
 
-### <a name="string.isdigit">func string.isdigit</a> ###
+## <a name="string.isdigit">func string.isdigit</a> ##
 ```
 func string.isdigit <[str]exp> => [bool]
 ```
@@ -169,7 +169,7 @@ func string.isdigit <[str]exp> => [bool]
 O mesmo que 'string.decimal'
 
 
-### <a name="string.isspace">func string.isspace</a> ###
+## <a name="string.isspace">func string.isspace</a> ##
 ```
 func string.isspace <[str]exp> => [bool]
 ```
@@ -178,7 +178,7 @@ Retorna 'true' se todos os caracteres em 'exp' forem espaço.
 Caso contrário 'false'
 
 
-### <a name="string.isprintable">func string.isprintable</a> ###
+## <a name="string.isprintable">func string.isprintable</a> ##
 ```
 func string.isprintable <[str]exp> => [bool]
 ```
@@ -187,7 +187,7 @@ Retorna 'true' se todos os caracteres em 'exp' são imprimíveis.
 Caso contrário 'false'
 
 
-### <a name="string.islower">func string.islower</a> ###
+## <a name="string.islower">func string.islower</a> ##
 ```
 func string.islower <[str]exp> => [bool]
 ```
@@ -196,7 +196,7 @@ Retorna 'true' se todos os caracteres em 'exp' forem minúsculos.
 Caso contrário 'false'.
 
 
-### <a name="string.isupper">func string.isupper</a> ###
+## <a name="string.isupper">func string.isupper</a> ##
 ```
 func string.isupper <[str]exp> => [bool]
 ```
@@ -205,7 +205,7 @@ Retorna 'true' se todos os caracteres em 'exp' forem maiúsculos.
 Caso contrário 'false'.
 
 
-### <a name="string.istitle">func string.istitle</a> ###
+## <a name="string.istitle">func string.istitle</a> ##
 ```
 func string.istitle <[str]exp> => [bool]
 ```
@@ -214,7 +214,7 @@ Retorna 'true' se o primeiro caractere de todas as palavras forem maiúsculos.
 Caso contrário 'false'.
 
 
-### <a name="string.join">func string.join</a> ###
+## <a name="string.join">func string.join</a> ##
 ```
 func string.join <[str]iterable> <[str]elem> => [str]
 ```
@@ -223,7 +223,7 @@ Retorna uma string contendo a cópia dos elementos de 'iterable'
 que seja a concatenação de 'elem' entre elementos.
 
 
-### <a name="string.ljust">func string.ljust</a> ###
+## <a name="string.ljust">func string.ljust</a> ##
 ```
 func string.ljust <[str]exp> <[char]fillchar> <[uint]width> => [str]
 ```
@@ -232,7 +232,7 @@ Retorna 'exp' justificado à esquerda com 'width' de comprimento.
 O preenchimento é feito usando o caractere 'fillchar' especificado 
 
 
-### <a name="string.rjust">func string.rjust</a> ###
+## <a name="string.rjust">func string.rjust</a> ##
 ```
 func string.rjust <[str]exp> <[uint]width> <[char]fillchar> => [str]
 ```
@@ -243,7 +243,7 @@ O preenchimento é feito usando o caractere 'fillchar' especificado
 (o padrão é um espaço)
 
 
-### <a name="string.tolower">func string.tolower</a> ###
+## <a name="string.tolower">func string.tolower</a> ##
 ```
 func string.tolower <[str]exp> => [str]
 ```
@@ -251,7 +251,7 @@ func string.tolower <[str]exp> => [str]
 Retorna uma cópia de 'exp' convertendo todos os caracteres para minúsculo.
 
 
-### <a name="string.toupper">func string.toupper</a> ###
+## <a name="string.toupper">func string.toupper</a> ##
 ```
 func string.toupper <[str]exp> => [str]
 ```
@@ -259,7 +259,7 @@ func string.toupper <[str]exp> => [str]
 Retorna uma cópia de 'exp' convertendo todos os caracteres para maiúsculo.
 
 
-### <a name="string.trim">func string.trim</a> ###
+## <a name="string.trim">func string.trim</a> ##
 ```
 func string.trim <[str]exp> <[str]sub> => [str]
 ```
@@ -268,7 +268,7 @@ Retorna uma cópia de 'exp' removendo todas as ocorrências de 'sub'
 à direita e esquerda.
 
 
-### <a name="string.ltrim">func string.ltrim</a> ###
+## <a name="string.ltrim">func string.ltrim</a> ##
 ```
 func string.ltrim <[str]exp> <[str]sub> => [str]
 ```
@@ -276,7 +276,7 @@ func string.ltrim <[str]exp> <[str]sub> => [str]
 Retorna uma cópia de 'exp' removendo todas as ocorrências de 'sub' à esquerda.
 
 
-### <a name="string.rtrim">func string.rtrim</a> ###
+## <a name="string.rtrim">func string.rtrim</a> ##
 ```
 func string.rtrim <[str]exp> <[str]sub> => [str]
 ```
@@ -284,7 +284,7 @@ func string.rtrim <[str]exp> <[str]sub> => [str]
 Retorna uma cópia de 'exp' removendo todas as ocorrências de 'sub' à direita.
 
 
-### <a name="string.remove">func string.remove</a> ###
+## <a name="string.remove">func string.remove</a> ##
 ```
 func string.remove <[str]exp> <[str]sub> => [str]
 ```
@@ -292,7 +292,7 @@ func string.remove <[str]exp> <[str]sub> => [str]
 Retorna uma cópia de 'exp' removendo todas as ocorrências de 'sub'.
 
 
-### <a name="string.rmprefix">func string.rmprefix</a> ###
+## <a name="string.rmprefix">func string.rmprefix</a> ##
 ```
 func string.rmprefix <[str]exp> <[str]prefix> => [str]
 ```
@@ -301,7 +301,7 @@ Retorna uma cópia de 'exp' removendo o inicio da expressão
 caso comece com 'prefix'.
 
 
-### <a name="string.rmsuffix">func string.rmsuffix</a> ###
+## <a name="string.rmsuffix">func string.rmsuffix</a> ##
 ```
 func string.rmsuffix <[str]exp> <[str]suffix> => [str]
 ```
@@ -310,7 +310,7 @@ Retorna uma cópia de 'exp' removendo o final da expressão
 caso termine com 'suffix'.
 
 
-### <a name="string.replace">func string.replace</a> ###
+## <a name="string.replace">func string.replace</a> ##
 ```
 func string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
 ```
@@ -320,7 +320,7 @@ Retorna uma cópia de 'exp' substituindo 'old' por 'new' em 'count' ocorrências
 Se 'count' for igual à '-1' realiza a substituição em todas as ocorrências.
 
 
-### <a name="string.fnreplace">func string.fnreplace</a> ###
+## <a name="string.fnreplace">func string.fnreplace</a> ##
 ```
 func string.fnreplace <[str]exp> <[str]old> <[int]count> <[func]funcname> <[str]args> ... => [str]
 ```
@@ -328,7 +328,8 @@ func string.fnreplace <[str]exp> <[str]old> <[int]count> <[func]funcname> <[str]
 Retorna uma cópia de 'exp' substituindo 'old' pelo retorno de 'funcname' em 'count' ocorrências.
 
 A função é chamada e a expressão 'old' é passada como argumento posicional '$1' automaticamente
-com N'args' (opcional). Se 'count' for igual '-1' chama a função em todas as ocorrências. 
+
+com N'args' (opcional). Se 'count' for igual '-1' chama a função em todas as ocorrências.
 
 **Exemplo 1:**
 
@@ -362,7 +363,7 @@ $ string.fnreplace "$texto" 'a' -1 string.repeat 3
 laaaraaanjaaa, aaazul e vermelho
 ```
 
-### <a name="string.nreplace">func string.nreplace</a> ###
+## <a name="string.nreplace">func string.nreplace</a> ##
 ```
 func string.nreplace <[str]exp> <[str]old> <[str]new> <[int]match> => [str]
 ```
@@ -371,7 +372,7 @@ Retorna uma cópia de 'exp' substituindo uma única vez 'old' por 'new' em
 'N match' da esquerda para direita.
 
 
-### <a name="string.fnnreplace">func string.fnnreplace</a> ###
+## <a name="string.fnnreplace">func string.fnnreplace</a> ##
 ```
 func string.fnnreplace <[str]exp> <[str]old> <[int]match> <[func]funcname> <[str]args> ...  => [str]
 ```
@@ -392,7 +393,7 @@ $ tr.fnnreplace "$frase" "linux" 1 string.toupper
 Viva o LINUX, linux é vida !!!
 ```
 
-### <a name="string.split">func string.split</a> ###
+## <a name="string.split">func string.split</a> ##
 ```
 func string.split <[str]exp> <[str]sep> => [str]
 ```
@@ -401,7 +402,7 @@ Retorna uma lista iterável de elementos em 'exp' utilizando 'sep'
 como delimitador.
 
 
-### <a name="string.swapcase">func string.swapcase</a> ###
+## <a name="string.swapcase">func string.swapcase</a> ##
 ```
 func string.swapcase <[str]exp> => [str]
 ```
@@ -409,7 +410,7 @@ func string.swapcase <[str]exp> => [str]
 Retorna uma cópia de 'exp' convertendo os caracteres de minúsculo para maiúsculo e vice-versa.
 
 
-### <a name="string.totitle">func string.totitle</a> ###
+## <a name="string.totitle">func string.totitle</a> ##
 ```
 func string.totitle <[str]exp> = [str]
 ```
@@ -418,7 +419,7 @@ Retorna uma versão titulada de 'exp', ou seja, as palavras começam com
 caractere título. Os caracteres restantes são convertidos para minúsculo.
 
 
-### <a name="string.reverse">func string.reverse</a> ###
+## <a name="string.reverse">func string.reverse</a> ##
 ```
 func string.reverse <[str]exp> => [str]
 ```
@@ -426,7 +427,7 @@ func string.reverse <[str]exp> => [str]
 Retorna a string 'exp' revertendo a sequência dos caracteres.
 
 
-### <a name="string.repeat">func string.repeat</a> ###
+## <a name="string.repeat">func string.repeat</a> ##
 ```
 func string.repeat <[str]exp> <[uint]count> => [str]
 ```
@@ -435,7 +436,7 @@ Retorna 'count' copias de 'exp'.
 
 
 for ((i=0; i < $2; i++)); do echo -n "$1"; done; echo
-### <a name="string.zfill">func string.zfill</a> ###
+## <a name="string.zfill">func string.zfill</a> ##
 ```
 func string.zfill <[uint]num> <[uint]width> => [uint]
 ```
@@ -443,7 +444,7 @@ func string.zfill <[uint]num> <[uint]width> => [uint]
 Retorna um inteiro sem sinal com zeros à esquerda para preencher um campo com 'width' comprimento.
 
 
-### <a name="string.compare">func string.compare</a> ###
+## <a name="string.compare">func string.compare</a> ##
 ```
 func string.compare <[str]exp1> <[str]exp2> => [bool]
 ```
@@ -451,7 +452,7 @@ func string.compare <[str]exp1> <[str]exp2> => [bool]
 Retorna 'true' se 'exp1' for igual a 'exp2'. Caso contrário 'false'.
 
 
-### <a name="string.nocasecompare">func string.nocasecompare</a> ###
+## <a name="string.nocasecompare">func string.nocasecompare</a> ##
 ```
 func string.nocasecompare <[str]exp1> <[str]exp2> => [bool]
 ```
@@ -459,7 +460,7 @@ func string.nocasecompare <[str]exp1> <[str]exp2> => [bool]
 Retorna 'true' se 'exp1' for igual a 'exp2', ignorando a diferenciação de caracteres maiúsculos e minúsculos. Caso contrário 'false'.
 
 
-### <a name="string.contains">func string.contains</a> ###
+## <a name="string.contains">func string.contains</a> ##
 ```
 func string.contains <[str]exp> <[str]sub> => [bool]
 ```
@@ -468,7 +469,7 @@ Retorna 'true' se 'exp' contém 'sub'. Caso contrário 'false'.
 O parâmetro 'sub' pode ser uma expressão regular.
 
 
-### <a name="string.fnmap">func string.fnmap</a> ###
+## <a name="string.fnmap">func string.fnmap</a> ##
 ```
 func string.fnmap <[str]exp> <[func]funcname> <[str]args> ... => [str]
 ```
@@ -498,7 +499,7 @@ $ string.fnmap '11111' string.zfill 2
 0101010101
 ```
 
-### <a name="string.slice">func string.slice</a> ###
+## <a name="string.slice">func string.slice</a> ##
 ```
 func string.slice <[str]exp> <[slice]slice> ... => [str]
 ```
@@ -534,7 +535,7 @@ $ string.slice "$texto" :25
 Programar em Shell Script
 ```
 
-### <a name="string.filter">func string.filter</a> ###
+## <a name="string.filter">func string.filter</a> ##
 ```
 func string.filter <[str]exp> <[flag]name> ... => [str]
 ```
@@ -571,7 +572,7 @@ $ string.filter "$texto" digit upper
 L1991LT
 ```
 
-### <a name="string.field">func string.field</a> ###
+## <a name="string.field">func string.field</a> ##
 ```
 func string.field <[str]exp> <[char]sep> <[int]num> ... => [str]
 ```
@@ -599,7 +600,7 @@ $ string.field "$texto" ',' {1..2} {4..6}
 Debian Slackware ArchLinux Ubuntu Fedora
 ```
 
-### <a name="string.trimspace">func string.trimspace</a> ###
+## <a name="string.trimspace">func string.trimspace</a> ##
 ```
 func string.trimspace <[str]exp> => [str]
 ```
