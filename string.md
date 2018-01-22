@@ -95,7 +95,7 @@ arq1.txt: false
 arq2.txt: true
 ```
 
-Note que apesar do arquivo `arq1.txt` conter expressões que iniciam com o prefixo 'ver' o retorno da função foi 'false`, devido ao fato de seu conteúdo ser uma lista iterável, faz com que a verificação ocorra em todos os elementos.
+Note que apesar do arquivo `arq1.txt` conter expressões que iniciam com o prefixo `ver` o retorno da função foi `false`. O fato do conteúdo ser uma lista iterável, faz com que a verificação ocorra em todos os elementos e se um único elemento não atender aos critérios, a função assume seu valor como `false`. Ou seja, a função só retorna `true` se todos os itens da lista contiver o prefixo `ver`.
 
 ***
 |Funções|
