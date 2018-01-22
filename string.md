@@ -73,7 +73,7 @@ arq2.txt
 vermelho verde azul
 ```
 
-Utilizando a função `string.hasprefix` para verificar se o conteúdo do arquivo contém o prefixo 'ver'.
+Utilizando a função `string.hasprefix` para verificar se o conteúdo do arquivo há o prefixo 'ver'.
 
 **Código:**
 ```
@@ -94,6 +94,8 @@ string.hasprefix "$(< arq2.txt)" 'ver' && echo true || echo false
 arq1.txt: false
 arq2.txt: true
 ```
+
+Note que apesar do arquivo `arq1.txt` conter expressões que iniciam com o prefixo 'ver' o retorno da função foi 'false`, devido ao fato de seu conteúdo ser uma lista iterável, faz com que a verificação ocorra em todos os elementos.
 
 ***
 |Funções|
