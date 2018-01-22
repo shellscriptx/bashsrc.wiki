@@ -1,7 +1,61 @@
-Source: [string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/string.sh)
+**Source:** [string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/string.sh)
+
+
+***
+**Descrição:**
 
 Implementa funções para manipulação de cadeia de caracteres.
 
+As funções tratam as cadeias de caracteres como uma expressão única, exceto se a mesma for explicitamente uma lista iterável, sendo assim a ação é aplicada individualmente nos elementos contidos na lista.
+
+**Exemplo:**
+
+Utilizando a função `string.len` para obter o comprimento total de uma sequência de caracteres.
+
+**Código:**
+
+```
+#!/bin/bash
+
+source string.sh
+
+texto="Debian e\nSlackware"
+
+echo "Expressão única:"
+string.len "$texto"
+
+echo ---
+
+echo "Lista iterável:"
+string.len "$(echo -e "$texto")"
+```
+Saida:
+
+```
+Expressão única:
+18
+---
+Lista iterável:
+8
+9
+
+``` 
+
+
+`string.len "$texto"` - Tratou o valor de `$texto` como uma expressão única, retornando a quantidade total de caracteres.
+
+
+`string.len "$(echo -e "$texto")"` - Tratou o valor de `$texto` como uma lista iterável, pois ao utilizar o comando `echo -e` na passagem do valor foi ativado a interpretação do caractere `\n` fazendo com que a expressão 'Slackware' fosse anexada na próxima linha e assim gerando um lista iterável. 
+
+Os valores retornados refere-se a quantidade total de cada elemento:
+
+```
+8 -> "Debian e"
+9 -> "Slackware"
+```
+
+
+***
 |Funções|
 |--------|
 |[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|
