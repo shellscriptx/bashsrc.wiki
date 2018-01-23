@@ -6,7 +6,7 @@ Implementa funções para manipulação de cadeia de caracteres.
 
 ***
 
-### string x lista iterável ###
+**string x lista iterável**
 
 As funções da biblioteca **string** tratam a expressão como uma cadeia de caracteres, exceto se a mesma for especificada explicitamente como uma lista iterável.
 
@@ -61,7 +61,7 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 9 -> "Slackware"
 ```
 
-### Funções booleanas x lista iterável ###
+**Funções booleanas x lista iterável**
 
 Uma função booleana verifica um determina expressão retornando '0' caso a condição seja verdadeira ou '1' para falso.
 
