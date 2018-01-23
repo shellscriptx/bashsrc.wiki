@@ -5,13 +5,17 @@
 Implementa funções para manipulação de cadeia de caracteres.
 
 ***
-As funções string tratam as cadeia de caracteres como uma expressão única, exceto se a mesma for explicitamente uma lita iterável, tratando cada elemento individualmente.
+
+### string x lista iterável ###
+
+As funções da biblioteca **string** tratam a expressão como uma cadeia de caracteres, exceto se a mesma for especificada explicitamente como uma lista iterável.
+
+O uso de uma lista altera o comportamento de uma função, a forma como os dados são avaliados e até mesmo no retorno da função. Se for especificada a função trata individualmente cada elemento contido na lista aplicando os critérios estabelecidos na chamada.
 
 |Tipo|Descrição|
 |----|---------|
 |string|Um tipo de dado constituido por uma cadeia de caracteres|
 |lista iterável|Uma lista contendo uma sequência de elementos|
-
 
 **Exemplo:**
 
@@ -45,8 +49,6 @@ Lista iterável:
 9
 
 ``` 
-
-
 `string.len "$texto"` - Tratou o valor de `$texto` como uma expressão única, retornando a quantidade total de caracteres.
 
 
@@ -59,11 +61,11 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 9 -> "Slackware"
 ```
 
-### Funções booleanas ###
+### Funções booleanas x lista iterável ###
 
-As funções que retornam o tipo de dado `bool` 
+Uma função booleana verifica um determina expressão retornando '0' caso a condição seja verdadeira ou '1' para falso.
 
-
+No caso de uma lista a função só irá retornar '0' se todos os elementos satisfazerem a condição especificada, caso contrário será retornado '1'.
 
 **Exemplo:**
 
@@ -81,7 +83,7 @@ arq2.txt
 vermelho verde azul
 ```
 
-Utilizando a função `string.hasprefix` para verificar se o conteúdo do arquivo há o prefixo 'ver'.
+Utilizando a função `string.hasprefix` para verificar se o arquivo contém o prefixo `ver`.
 
 **Código:**
 ```
@@ -103,7 +105,8 @@ arq1.txt: false
 arq2.txt: true
 ```
 
-Note que apesar do arquivo `arq1.txt` conter expressões que iniciam com o prefixo `ver` o retorno da função foi `false`. O fato do conteúdo ser uma lista iterável, faz com que a verificação ocorra em todos os elementos e se um único elemento não atender aos critérios a função assume seu valor como `false`.
+Note que apesar do arquivo `arq1.txt` ter mais de uma expressão que contém o prefixo `ver`, o último elemento
+`azul` não atende aos critérios condicionais, fazendo com que a mesma retorne `1' (false).
 
 ***
 |Funções|
