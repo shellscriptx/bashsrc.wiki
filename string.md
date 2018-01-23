@@ -1,12 +1,17 @@
 **Source:** [string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/string.sh)
-
-
 ***
 **Descrição:**
 
 Implementa funções para manipulação de cadeia de caracteres.
 
-As funções tratam as cadeias de caracteres como uma expressão única, exceto se a mesma for explicitamente uma lista iterável, sendo assim a ação é aplicada individualmente nos elementos contidos na lista.
+***
+As funções string tratam as cadeia de caracteres como uma expressão única, exceto se a mesma for explicitamente uma lita iterável, tratando cada elemento individualmente.
+
+|Tipo|Descrição|
+|----|---------|
+|string|Um tipo de dado constituido por uma cadeia de caracteres|
+|lista iterável|Uma lista contendo uma sequência de elementos|
+
 
 **Exemplo:**
 
@@ -54,7 +59,10 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 9 -> "Slackware"
 ```
 
-* É importante ressaltar que o uso de listas implica no comportamento e retorno de uma função, em alguns casos gerando retornos inesperados.
+### Funções booleanas ###
+
+As funções que retornam o tipo de dado `bool` 
+
 
 
 **Exemplo:**
