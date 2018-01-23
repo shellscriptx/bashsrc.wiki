@@ -159,9 +159,10 @@ Note que apesar do arquivo `arq1.txt` ter mais de uma expressão que contém o p
 |[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|
 |[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|
 
-Tipo|Implementações|
+Tipo|Implementa 'S' com os métodos|
 ----|-------|
-string|Todas as funções são implementadas.|
+string|S.capitalize, S.center, S.count, S.hassuffix, S.hasprefix, S.expandspace, S.find, S.rfind, S.isalnum, S.isalpha, S.isdecimal, S.isdigit, S.isspace, S.isprintable, S.islower, S.isupper, S.istitle, S.join, S.ljust, S.rjust, S.tolower, S.toupper, S.trim, S.ltrim, S.rtrim, S.remove, S.rmprefix, S.rmsuffix, S.replace, S.fnreplace, S.nreplace, S.fnnreplace, S.split, S.swapcase, S.totitle, S.reverse, S.repeat, S.zfill, S.compare, S.nocasecompare, S.contains, S.fnmap, S.slice, S.filter, S.len, S.field|
+> 'S' é o identificador de uma variável válida.
 
 ## <a name="string.len">func string.len</a> ##
 ```
@@ -573,8 +574,6 @@ func string.contains <[str]exp> <[str]sub> => [bool]
 ```
 
 Retorna 'true' se 'exp' contém 'sub'. Caso contrário 'false'.
-O parâmetro 'sub' pode ser uma expressão regular.
-
 
 ## <a name="string.fnmap">func string.fnmap</a> ##
 ```
