@@ -11,59 +11,18 @@ Implementa as funções padrão da biblioteca
 |[sum](https://github.com/shellscriptx/bashsrc/wiki/builtin#sum)|
 |[fnmap](https://github.com/shellscriptx/bashsrc/wiki/builtin#fnmap)|
 |[filter](https://github.com/shellscriptx/bashsrc/wiki/builtin#filter)|
-|[chr](https://github.com/shellscriptx/bashsrc/wiki/builtin#chr)|
-|[ord](https://github.com/shellscriptx/bashsrc/wiki/builtin#ord)|
-|[hex](https://github.com/shellscriptx/bashsrc/wiki/builtin#hex)|
-|[bin](https://github.com/shellscriptx/bashsrc/wiki/builtin#bin)|
-|[oct](https://github.com/shellscriptx/bashsrc/wiki/builtin#oct)|
-|[htoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#htoi)|
-|[btoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#btoi)|
-|[otoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#otoi)|
-|[len](https://github.com/shellscriptx/bashsrc/wiki/builtin#len)|
-|[range](https://github.com/shellscriptx/bashsrc/wiki/builtin#range)|
-|[fnrange](https://github.com/shellscriptx/bashsrc/wiki/builtin#fnrange)|
-|[isobj](https://github.com/shellscriptx/bashsrc/wiki/builtin#isobj)|
-|[sorted](https://github.com/shellscriptx/bashsrc/wiki/builtin#sorted)|
-|[fndef](https://github.com/shellscriptx/bashsrc/wiki/builtin#fndef)|
-|[enum](https://github.com/shellscriptx/bashsrc/wiki/builtin#enum)|
-|[min](https://github.com/shellscriptx/bashsrc/wiki/builtin#min)|
-|[max](https://github.com/shellscriptx/bashsrc/wiki/builtin#max)|
-|[list](https://github.com/shellscriptx/bashsrc/wiki/builtin#list)|
-|[unique](https://github.com/shellscriptx/bashsrc/wiki/builtin#unique)|
-|[reversed](https://github.com/shellscriptx/bashsrc/wiki/builtin#reversed)|
-|[iter](https://github.com/shellscriptx/bashsrc/wiki/builtin#iter)|
-|[fniter](https://github.com/shellscriptx/bashsrc/wiki/builtin#fniter)|
-|[niter](https://github.com/shellscriptx/bashsrc/wiki/builtin#niter)|
-|[mod](https://github.com/shellscriptx/bashsrc/wiki/builtin#mod)|
-|[count](https://github.com/shellscriptx/bashsrc/wiki/builtin#count)|
-|[all](https://github.com/shellscriptx/bashsrc/wiki/builtin#all)|
-|[any](https://github.com/shellscriptx/bashsrc/wiki/builtin#any)|
-|[del](https://github.com/shellscriptx/bashsrc/wiki/builtin#del)|
-|[\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__type__)|
-|[\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__len__)|
-|[\_\_quote\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__quote__)|
-|[\_\_typeval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeval__)|
-|[\_\_isnum\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnum__)|
-|[\_\_isnull\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnull__)|
-|[\_\_in\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__in__)|
-|[\_\_dec\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__dec__)|
-|[\_\_eq\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__eq__)|
-|[\_\_ne\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ne__)|
-|[\_\_gt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__gt__)|
-|[\_\_ge\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ge__)|
-|[\_\_lt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lt__)|
-|[\_\_le\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__le__)|
-|[\_\_float\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__float__)|
-|[\_\_upper\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__upper__)|
-|[\_\_lower\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lower__)|
-|[\_\_swapcase\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__swapcase__)|
-|[\_\_rev\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rev__)|
-|[\_\_repl\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__repl__)|
-|[\_\_rm\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rm__)|
-|[\_\_insert\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__insert__)|
-|[\_\_append\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__append__)|
-|[\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__)|
-|[\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|
+|[chr](https://github.com/shellscriptx/bashsrc/wiki/builtin#chr), [ord](https://github.com/shellscriptx/bashsrc/wiki/builtin#ord), [hex](https://github.com/shellscriptx/bashsrc/wiki/builtin#hex), [bin](https://github.com/shellscriptx/bashsrc/wiki/builtin#bin), [oct](https://github.com/shellscriptx/bashsrc/wiki/builtin#oct), [htoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#htoi), [btoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#btoi), [otoi](https://github.com/shellscriptx/bashsrc/wiki/builtin#otoi), [len](https://github.com/shellscriptx/bashsrc/wiki/builtin#len), [range](https://github.com/shellscriptx/bashsrc/wiki/builtin#range),
+[fnrange](https://github.com/shellscriptx/bashsrc/wiki/builtin#fnrange), [isobj](https://github.com/shellscriptx/bashsrc/wiki/builtin#isobj), [sorted](https://github.com/shellscriptx/bashsrc/wiki/builtin#sorted), [fndef](https://github.com/shellscriptx/bashsrc/wiki/builtin#fndef), [enum](https://github.com/shellscriptx/bashsrc/wiki/builtin#enum), [min](https://github.com/shellscriptx/bashsrc/wiki/builtin#min), [max](https://github.com/shellscriptx/bashsrc/wiki/builtin#max), [list](https://github.com/shellscriptx/bashsrc/wiki/builtin#list), [unique](https://github.com/shellscriptx/bashsrc/wiki/builtin#unique), [reversed](https://github.com/shellscriptx/bashsrc/wiki/builtin#reversed), [iter](https://github.com/shellscriptx/bashsrc/wiki/builtin#iter), [fniter](https://github.com/shellscriptx/bashsrc/wiki/builtin#fniter), [niter](https://github.com/shellscriptx/bashsrc/wiki/builtin#niter),
+[mod](https://github.com/shellscriptx/bashsrc/wiki/builtin#mod), [count](https://github.com/shellscriptx/bashsrc/wiki/builtin#count), [all](https://github.com/shellscriptx/bashsrc/wiki/builtin#all), [any](https://github.com/shellscriptx/bashsrc/wiki/builtin#any), [del](https://github.com/shellscriptx/bashsrc/wiki/builtin#del),
+[\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__type__), [\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__len__), [\_\_quote\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__quote__), [\_\_typeval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeval__), [\_\_isnum\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnum__), [\_\_isnull\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnull__), [\_\_in\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__in__), [\_\_dec\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__dec__), [\_\_eq\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__eq__),
+[\_\_ne\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ne__), [\_\_gt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__gt__), [\_\_ge\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ge__), [\_\_lt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lt__),
+[\_\_le\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__le__), [\_\_float\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__float__), [\_\_upper\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__upper__), [\_\_lower\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lower__),
+[\_\_swapcase\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__swapcase__), [\_\_rev\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rev__), [\_\_repl\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__repl__), [\_\_rm\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rm__), [\_\_insert\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__insert__),
+[\_\_append\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__append__), [\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__), [\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|
+
+|Tipo|Implementa|
+|-|-|
+|builtin|\_\_type\_\_, \_\_len\_\_, \_\_quote\_\_, \_\_typeval\_\_, \_\_isnum\_\_, \_\_isnull\_\_, \_\_in\_\_, \_\_dec\_\_, \_\_eq\_\_, \_\_ne\_\_, \_\_gt\_\_, \_\_ge\_\_, \_\_lt\_\_, \_\_le\_\_, \_\_float\_\_, \_\_upper\_\_, \_\_lower\_\_, \_\_swapcase\_\_, \_\_rev\_\_, \_\_repl\_\_, \_\_rm\_\_, \_\_insert\_\_, \_\_append\_\_, \_\_fnmap\_\_, \_\_iter\_\_|
 
 ***
 ## <a name="has">func has</a> ##
