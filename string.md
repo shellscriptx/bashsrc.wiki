@@ -5,6 +5,60 @@
 Implementa funções para manipulação de cadeia de caracteres.
 
 ***
+|Funções|
+|--------|
+|[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|
+|[string.capitalize](https://github.com/shellscriptx/bashsrc/wiki/string#string.capitalize)|
+|[string.center](https://github.com/shellscriptx/bashsrc/wiki/string#string.center)|
+|[string.count](https://github.com/shellscriptx/bashsrc/wiki/string#string.count)|
+|[string.hassuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hassuffix)|
+|[string.hasprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hasprefix)|
+|[string.expandspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.expandspace)|
+|[string.find](https://github.com/shellscriptx/bashsrc/wiki/string#string.find)|
+|[string.rfind](https://github.com/shellscriptx/bashsrc/wiki/string#string.rfind)|
+|[string.isalnum](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalnum)|
+|[string.isalpha](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalpha)|
+|[string.isdecimal](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdecimal)|
+|[string.isdigit](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdigit)|
+|[string.isspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.isspace)|
+|[string.isprintable](https://github.com/shellscriptx/bashsrc/wiki/string#string.isprintable)|
+|[string.islower](https://github.com/shellscriptx/bashsrc/wiki/string#string.islower)|
+|[string.isupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.isupper)|
+|[string.istitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.istitle)|
+|[string.join](https://github.com/shellscriptx/bashsrc/wiki/string#string.join)|
+|[string.ljust](https://github.com/shellscriptx/bashsrc/wiki/string#string.ljust)|
+|[string.rjust](https://github.com/shellscriptx/bashsrc/wiki/string#string.rjust)|
+|[string.tolower](https://github.com/shellscriptx/bashsrc/wiki/string#string.tolower)|
+|[string.toupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.toupper)|
+|[string.trim](https://github.com/shellscriptx/bashsrc/wiki/string#string.trim)|
+|[string.ltrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.ltrim)|
+|[string.rtrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.rtrim)|
+|[string.remove](https://github.com/shellscriptx/bashsrc/wiki/string#string.remove)|
+|[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|
+|[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|
+|[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|
+|[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|
+|[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|
+|[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|
+|[string.split](https://github.com/shellscriptx/bashsrc/wiki/string#string.split)|
+|[string.swapcase](https://github.com/shellscriptx/bashsrc/wiki/string#string.swapcase)|
+|[string.totitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.totitle)|
+|[string.reverse](https://github.com/shellscriptx/bashsrc/wiki/string#string.reverse)|
+|[string.repeat](https://github.com/shellscriptx/bashsrc/wiki/string#string.repeat)|
+|[string.zfill](https://github.com/shellscriptx/bashsrc/wiki/string#string.zfill)|
+|[string.compare](https://github.com/shellscriptx/bashsrc/wiki/string#string.compare)|
+|[string.nocasecompare](https://github.com/shellscriptx/bashsrc/wiki/string#string.nocasecompare)|
+|[string.contains](https://github.com/shellscriptx/bashsrc/wiki/string#string.contains)|
+|[string.fnmap](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnmap)|
+|[string.slice](https://github.com/shellscriptx/bashsrc/wiki/string#string.slice)|
+|[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|
+|[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|
+|[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|
+
+Tipo|Implementa 'S' com os métodos|
+----|-------|
+string|S.capitalize, S.center, S.count, S.hassuffix, S.hasprefix, S.expandspace, S.find, S.rfind, S.isalnum, S.isalpha, S.isdecimal, S.isdigit, S.isspace, S.isprintable, S.islower, S.isupper, S.istitle, S.join, S.ljust, S.rjust, S.tolower, S.toupper, S.trim, S.ltrim, S.rtrim, S.remove, S.rmprefix, S.rmsuffix, S.replace, S.fnreplace, S.nreplace, S.fnnreplace, S.split, S.swapcase, S.totitle, S.reverse, S.repeat, S.zfill, S.compare, S.nocasecompare, S.contains, S.fnmap, S.slice, S.filter, S.len, S.field|
+> 'S' é o identificador de uma variável válida.
 
 **string x lista iterável**
 
@@ -63,7 +117,7 @@ Os valores retornados refere-se a quantidade total de cada elemento:
 
 **Funções booleanas x lista iterável**
 
-Uma função booleana verifica um determina expressão retornando '0' caso a condição seja verdadeira ou '1' para falso.
+Uma função booleana verifica uma determina expressão retornando '0' caso a condição seja verdadeira ou '1' para falso.
 
 No caso de uma lista a função só irá retornar '0' se todos os elementos satisfazerem a condição especificada, caso contrário será retornado '1'.
 
@@ -107,62 +161,6 @@ arq2.txt: true
 
 Note que apesar do arquivo `arq1.txt` ter mais de uma expressão que contém o prefixo `ver`, o último elemento
 `azul` não atende aos critérios condicionais, fazendo com que a mesma retorne `1' (false).
-
-***
-|Funções|
-|--------|
-|[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|
-|[string.capitalize](https://github.com/shellscriptx/bashsrc/wiki/string#string.capitalize)|
-|[string.center](https://github.com/shellscriptx/bashsrc/wiki/string#string.center)|
-|[string.count](https://github.com/shellscriptx/bashsrc/wiki/string#string.count)|
-|[string.hassuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hassuffix)|
-|[string.hasprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hasprefix)|
-|[string.expandspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.expandspace)|
-|[string.find](https://github.com/shellscriptx/bashsrc/wiki/string#string.find)|
-|[string.rfind](https://github.com/shellscriptx/bashsrc/wiki/string#string.rfind)|
-|[string.isalnum](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalnum)|
-|[string.isalpha](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalpha)|
-|[string.isdecimal](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdecimal)|
-|[string.isdigit](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdigit)|
-|[string.isspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.isspace)|
-|[string.isprintable](https://github.com/shellscriptx/bashsrc/wiki/string#string.isprintable)|
-|[string.islower](https://github.com/shellscriptx/bashsrc/wiki/string#string.islower)|
-|[string.isupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.isupper)|
-|[string.istitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.istitle)|
-|[string.join](https://github.com/shellscriptx/bashsrc/wiki/string#string.join)|
-|[string.ljust](https://github.com/shellscriptx/bashsrc/wiki/string#string.ljust)|
-|[string.rjust](https://github.com/shellscriptx/bashsrc/wiki/string#string.rjust)|
-|[string.tolower](https://github.com/shellscriptx/bashsrc/wiki/string#string.tolower)|
-|[string.toupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.toupper)|
-|[string.trim](https://github.com/shellscriptx/bashsrc/wiki/string#string.trim)|
-|[string.ltrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.ltrim)|
-|[string.rtrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.rtrim)|
-|[string.remove](https://github.com/shellscriptx/bashsrc/wiki/string#string.remove)|
-|[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|
-|[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|
-|[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|
-|[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|
-|[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|
-|[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|
-|[string.split](https://github.com/shellscriptx/bashsrc/wiki/string#string.split)|
-|[string.swapcase](https://github.com/shellscriptx/bashsrc/wiki/string#string.swapcase)|
-|[string.totitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.totitle)|
-|[string.reverse](https://github.com/shellscriptx/bashsrc/wiki/string#string.reverse)|
-|[string.repeat](https://github.com/shellscriptx/bashsrc/wiki/string#string.repeat)|
-|[string.zfill](https://github.com/shellscriptx/bashsrc/wiki/string#string.zfill)|
-|[string.compare](https://github.com/shellscriptx/bashsrc/wiki/string#string.compare)|
-|[string.nocasecompare](https://github.com/shellscriptx/bashsrc/wiki/string#string.nocasecompare)|
-|[string.contains](https://github.com/shellscriptx/bashsrc/wiki/string#string.contains)|
-|[string.fnmap](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnmap)|
-|[string.slice](https://github.com/shellscriptx/bashsrc/wiki/string#string.slice)|
-|[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|
-|[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|
-|[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|
-
-Tipo|Implementa 'S' com os métodos|
-----|-------|
-string|S.capitalize, S.center, S.count, S.hassuffix, S.hasprefix, S.expandspace, S.find, S.rfind, S.isalnum, S.isalpha, S.isdecimal, S.isdigit, S.isspace, S.isprintable, S.islower, S.isupper, S.istitle, S.join, S.ljust, S.rjust, S.tolower, S.toupper, S.trim, S.ltrim, S.rtrim, S.remove, S.rmprefix, S.rmsuffix, S.replace, S.fnreplace, S.nreplace, S.fnnreplace, S.split, S.swapcase, S.totitle, S.reverse, S.repeat, S.zfill, S.compare, S.nocasecompare, S.contains, S.fnmap, S.slice, S.filter, S.len, S.field|
-> 'S' é o identificador de uma variável válida.
 
 ## <a name="string.len">func string.len</a> ##
 ```
