@@ -10,9 +10,10 @@ Biblioteca para consulta de base dados de grupos do sistema.
 [grp.getgrpnam](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrpnam)|
 [grp.getgrall](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrall)|
 
-|Tipo|Implementações|
+|Tipo|Implementa 'S" com os métodos|
 |--------|---------|
-|group|grp.getgrgid, grp.getgrusers e grp.getgrpass|
+|group|S.getgrgid, S.getgrusers e S.getgrpass|
+> 'S' é o identificador de uma variável válida.
 
 ## <a name="grp.getgrgid">func grp.getgrgid</a> ##
 ```
