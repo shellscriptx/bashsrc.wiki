@@ -2,7 +2,7 @@
 ***
 **Descrição:**
 
-Implementa as funções padrões da biblioteca
+Implementa as funções padrão da biblioteca
 
 ***
 ## <a name="has">func has</a> ##
@@ -285,10 +285,11 @@ func fnrange  <[int]min> <[int]max> <[int]step> <[func]funcname> <[str]args> ...
 Chama 'funcname' a cada iteração com 'step' intervalo, passando automaticamente o valor
 atual do elemento como argumento posicional '$1' com 'N'args (opcional).
 
-Exemplo:
 
+**Exemplo:**
+
+```
 #!/bin/bash
-# script: fnrange.sh
 
 source builtin.sh
 source array.sh
@@ -304,14 +305,14 @@ array.append lista "item6"
 # função 
 del_intervalo()
 {
-indice=$1
-elemento=$(array.item lista $indice)
+    indice=$1
+    elemento=$(array.item lista $indice)
 
-# Remove o elemento armazenado no índice recebido
-# no parâmetro posicional '$1' que é atualizado a
-# cada iteração do intervalo especificado no 'range'.
-echo "'$elemento' do índice '$indice'"
-array.remove lista "$elemento"
+    # Remove o elemento armazenado no índice recebido
+    # no parâmetro posicional '$1' que é atualizado a
+    # cada iteração do intervalo especificado no 'range'.
+    echo "'$elemento' do índice '$indice'"
+    array.remove lista "$elemento"
 }
 
 echo "Lista [antes]:"
@@ -324,10 +325,9 @@ fnrange 1 6 2 del_intervalo
 echo
 echo "Lista [depois]:"
 array.list lista
-
-# FIM
-
-$ ./fnrange.sh
+```
+**Saída:**
+```
 Lista [antes]:
 0|item1
 1|item2
@@ -345,6 +345,7 @@ Lista [depois]:
 0|item1
 2|item3
 4|item5
+```
 
 ## <a name="isobj">func isobj</a> ##
 ```
@@ -359,14 +360,13 @@ func sorted  <[var]name> ... => [str]
 ```
 
 Retorna uma lista iterável em ordem alfabética dos items em 'name'.
-O objeto 'name' deve ser do tipo var, array ou map, podendo especificar
-mais de um objeto.
+O objeto 'name' deve ser do tipo var, array ou map, podendo especificar mais de um objeto.
 
-Ordenação por tipo:
-
-var - As palavras contidas na expressão
-array - Os elementos.
-map - As chaves.
+|Tipo|Descrição|
+|-|-|
+|var|As palavras contidas na expressão.|
+|array|Os elementos.|
+|map|As chaves.|
 
 ## <a name="fndef">func fndef</a> ##
 ```
@@ -374,22 +374,28 @@ func fndef  <[func]funcname> <[func]newname>
 ```
 
 Cria uma nova referência 'newname' para a chamada de 'funcname'.
-Obs: A nomenclatura original da função é mantida, podendo ser 
-chamada diretamente.
+A nomenclatura original da função é mantida, podendo ser chamada diretamente.
 
-Exemplo:
+**Exemplo:**
 
-$ source builtin.sh
-$ source string.sh
+```
+#!/bin/bash
 
-$ texto='shell script é o poder. :D'
+source builtin.sh
+source string.sh
+
+texto='shell script é o poder. :D'
 
 # Nova nomenclatura para 'string.toupper'.
-$ fndef string.toupper up
+fndef string.toupper up
 
-# Executando.
-$ up "$texto"
+# Chamando a nova função
+up "$texto"
+```
+**Saída:**
+```
 SHELL SCRIPT É O PODER. :D
+```
 
 ## <a name="enum">func enum</a> ##
 ```
@@ -404,9 +410,8 @@ func min  <[var]name> ... => [object]
 ```
 
 Retorna o número inteiro mínimo contido em 'name'.
-Pode ser especificado uma ou mais variáveis do tipo
-var, array ou map.
-Obs: cadeia de caracteres são ignoradas.
+
+Pode ser especificado uma ou mais variáveis do tipo var, array ou map.
 
 ## <a name="max">func max</a> ##
 ```
@@ -414,9 +419,8 @@ func max  <[var]name> ... => [object]
 ```
 
 Retorna o número inteiro máximo contido em 'name'.
-Pode ser especificado uma ou mais variáveis do tipo
-var, array ou map.
-Obs: cadeia de caracteres são ignoradas.
+
+Pode ser especificado uma ou mais variáveis do tipo var, array ou map.
 
 ## <a name="list">func list</a> ##
 ```
@@ -424,68 +428,83 @@ func list  <[var]list> <[var]source> ...
 ```
 
 Cria uma lista indexada contendo os elementos de 'source'.
-Pode ser especificado um ou mais objetos. Se o objeto for
-do tipo map, a chave é ignorada e somente o elemento é copiado.
 
-Exemplo:
+Pode ser especificado um ou mais objetos. 
 
-$ source builtin.sh
-$ source array.sh
-$ source map.sh	
+Se o objeto for do tipo map, a chave é ignorada e somente o elemento é copiado.
+
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source builtin.sh
+source array.sh
+source map.sh	
 
 # map
-$ declare -A so
-$ map.add so unix "Linux"
-$ map.add so nt "Windows"
+declare -A so
+map.add so unix "Linux"
+map.add so nt "Windows"
 
 # array
-$ array.append proc "Intel"
-$ array.append proc "AMD"
+array.append proc "Intel"
+array.append proc "AMD"
 
 # var
-$ arch='i386/AMD64'
+arch='i386/AMD64'
 
 # Criando a lista com os elementos dos objetos
 # declarados anteriormente.
-$ list nova_lista so proc arch
+list nova_lista so proc arch
 
-# Listando...
-$ array.items nova_lista
+# Listando…
+array.items nova_lista
+```
+**Saída:**
+```
 Linux
 Windows
 Intel
 AMD
 i386/AMD64
+```
 
 ## <a name="unique">func unique</a> ##
 ```
 func unique  <[var]source> ... => [str]
 ```
 
-Retorna uma lista iterável de elementos únicos contidos em 'source',
-emitindo apenas a primeira ocorrência de uma sequência repetida.
+Retorna uma lista iterável de elementos únicos contidos em 'source', emitindo apenas a primeira ocorrência de uma sequência repetida.
+
 Pode ser especificado um ou mais objetos do tipo var, array ou map.
 
-Exemplo:
+**Exemplo:**
+```
+#!/bin/bash
 
-$ source builtin.sh
-$ source array.sh
+source builtin.sh
+source array.sh
 
 # var
-$ distro='Debian Slackware CentOS RedHat'
+distro='Debian Slackware CentOS RedHat'
 
 # array
-$ array.append arr_dist 'Ubuntu'
-$ array.append arr_dist 'Debian'
-$ array.append arr_dist 'Slackware'
+array.append arr_dist 'Ubuntu'
+array.append arr_dist 'Debian'
+array.append arr_dist 'Slackware'
 
 # Listando..
-$ unique distro arr_dist
+unique distro arr_dist
+```
+**Saída:**
+```
 CentOS
 Debian
 RedHat
 Slackware
 Ubuntu
+```
 
 ## <a name="reversed">func reversed</a> ##
 ```
