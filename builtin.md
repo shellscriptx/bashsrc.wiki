@@ -67,7 +67,7 @@ Implementa as funções padrão da biblioteca
 
 |Tipo|Implementa 'S' com os métodos|
 |-|-|
-|builtin|S.\_\_type\_\_, S.\_\_len\_\_, S.\_\_quote\_\_, S.\_\_typeval\_\_, S.\_\_isnum\_\_, S.\_\_isnull\_\_, S.\_\_in\_\_, S.\_\_dec\_\_, S.\_\_eq\_\_, S.\_\_ne\_\_, S.\_\_gt\_\_, S.\_\_lt\_\_, S.\_\_ge\_\_, S.\_\_le\_\_, S.\_\_float\_\_, S.\_\_iter\_\_, S.\_\_fnmap\_\_, S.\_\_upper\_\_, S.\_\_lower\_\_, S.\_\_rev\_\_, S.\_\_repl\_\_, S.\_\_rm\_\_, S.\_\_swapcase\_\_, S.\_\_insert\_\_, S.\_\_append\_\_|
+|builtin_t|S.\_\_type\_\_, S.\_\_len\_\_, S.\_\_quote\_\_, S.\_\_typeval\_\_, S.\_\_isnum\_\_, S.\_\_isnull\_\_, S.\_\_in\_\_, S.\_\_dec\_\_, S.\_\_eq\_\_, S.\_\_ne\_\_, S.\_\_gt\_\_, S.\_\_lt\_\_, S.\_\_ge\_\_, S.\_\_le\_\_, S.\_\_float\_\_, S.\_\_iter\_\_, S.\_\_fnmap\_\_, S.\_\_upper\_\_, S.\_\_lower\_\_, S.\_\_rev\_\_, S.\_\_repl\_\_, S.\_\_rm\_\_, S.\_\_swapcase\_\_, S.\_\_insert\_\_, S.\_\_append\_\_|
 > 'S' é o identificador de uma variável válida.
 
 
