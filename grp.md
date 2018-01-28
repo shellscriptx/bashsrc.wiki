@@ -12,7 +12,7 @@ Biblioteca para consulta de base dados de grupos do sistema.
 
 |Tipo|Implementa 'S" com os métodos|
 |--------|---------|
-|group|S.getgrgid, S.getgrusers e S.getgrpass|
+|group_t|S.getgrgid, S.getgrusers e S.getgrpass|
 > 'S' é o identificador de uma variável válida.
 
 ## <a name="grp.getgrgid">func grp.getgrgid</a> ##
