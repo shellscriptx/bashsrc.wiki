@@ -110,7 +110,7 @@ func regex.fngroups <[str]pattern> <[str]exp> <[str]new> <[int]count> <[uint]fla
 Substitui os retrovisores dos grupos de captura em 'new' pelo retorno de 'funcname' em 'count' ocorrências. 
 Se 'count' for igual a '-1' realiza a substituição em todas as ocorrências.
 
-Chama 'funcname' passando como argumento posicional '$1' o grupo de captura se presente com 'N'args (opcional) a cada ocorrência de 'pattern' em 'exp', subsituindo os retrovisores  &, \\1, \\2, \\3 ... pelo retorno da função.
+Chama 'funcname' passando como argumento posicional '$1' o grupo de captura se presente com 'N'args (opcional) a cada ocorrência de 'pattern' em 'exp', subsituindo os retrovisores  \1, \2, \3 ... pelo retorno da função.
 
 Toda a ocorrência incluindo os grupos de captura são representados pelo caractere '&' e que também é passado como argumento.
 
@@ -138,7 +138,7 @@ echo -n "Antes: "
 echo $nums
 
 echo -n "Depois: "
-regex.fngroups "^.*\s([0-9]+)$" "$nums" "& -> \\1" 1 $REG_ICASE dobrar
+regex.fngroups "^.*\s([0-9]+)$" "$nums" "& -> \1" 1 $REG_ICASE dobrar
 ```
 
 **Saida:**
