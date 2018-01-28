@@ -59,7 +59,7 @@ string_t|
 |[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|string_t|S.filter|
 |[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|string_t|S.field|
 |[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|string_t|S.trimspace|
-
+> 'S' é o identificador da variável.
 
 **string x lista iterável**
 
