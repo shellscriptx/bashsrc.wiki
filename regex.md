@@ -1,4 +1,10 @@
+**Source:** [regex.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/regex.sh)
+***
+**Descrição:**
 
+ERE's expressões regulares estendidas
+
+***
 |Tipo|
 |-|
 |regex_t|
