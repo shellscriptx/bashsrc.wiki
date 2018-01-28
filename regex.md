@@ -1,3 +1,26 @@
+
+|Tipo|
+|-|
+|regex_t|
+
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[regex.findall](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.findall)|regex_t|S.findall|
+|[regex.fullmatch](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fullmatch)|regex_t|S.fullmatch|
+|[regex.match](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.match)|regex_t|S.match|
+|[regex.search](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.search)|regex_t|S.search|
+|[regex.split](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.split)|regex_t|S.split|
+|[regex.ismatch](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.ismatch)|regex_t|S.ismatch|
+|[regex.groups](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.groups)|regex_t|S.groups|
+|[regex.fngroups](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fngroups)|regex_t|S.fngroups|
+|[regex.fnngroups](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fnngroups)|regex_t|S.fnngroups|
+|[regex.savegroups](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.savegroups)|regex_t|S.savegroups|
+|[regex.replace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.replace)|regex_t|S.replace|
+|[regex.nreplace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.nreplace)|regex_t|S.nreplace|
+|[regex.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fnreplace)|regex_t|S.fnreplace|
+|[regex.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fnnreplace)|regex_t|S.fnnreplace|
+> 'S' é o identificador da variável.
+
 ### <a name="regex.findall">func regex.findall</a> ###
 ```
 func regex.findall <[str]pattern> <[str]exp> <[uint]flag> => [str]|[str] ...
