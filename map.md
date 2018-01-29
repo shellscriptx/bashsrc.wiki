@@ -1,3 +1,10 @@
+**Source:** [map.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/map.sh)
+***
+**Descrição:**
+
+Implementa funções para manipulação de elementos em um array associativo.
+
+***
 |Tipo|
 |-|
 |map_t|
