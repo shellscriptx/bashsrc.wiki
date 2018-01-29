@@ -1,4 +1,10 @@
+**Source:** [array.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/array.sh)
+***
+**Descrição:**
 
+Implementa funções para manipulação de elementos em um array indexado.
+
+***
 |Tipo|
 |-|
 |array_t|
