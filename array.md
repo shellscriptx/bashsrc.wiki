@@ -1,4 +1,34 @@
+
+|Tipo|
+|-|
+|array_t|
+
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[array.append](https://github.com/shellscriptx/bashsrc/wiki/array#array.append)|array_t|S.append|
+|[array.clear](https://github.com/shellscriptx/bashsrc/wiki/array#array.clear)|array_t|S.clear|
+|[array.clone](https://github.com/shellscriptx/bashsrc/wiki/array#array.clone)|array_t|S.clone|
+|[array.copy](https://github.com/shellscriptx/bashsrc/wiki/array#array.copy)|array_t|S.copy|
+|[array.count](https://github.com/shellscriptx/bashsrc/wiki/array#array.count)|array_t|S.count|
+|[array.items](https://github.com/shellscriptx/bashsrc/wiki/array#array.items)|array_t|S.items|
+|[array.index](https://github.com/shellscriptx/bashsrc/wiki/array#array.index)|array_t|S.index|
+|[array.insert](https://github.com/shellscriptx/bashsrc/wiki/array#array.insert)|array_t|S.insert|
+|[array.pop](https://github.com/shellscriptx/bashsrc/wiki/array#array.pop)|array_t|S.pop|
+|[array.remove](https://github.com/shellscriptx/bashsrc/wiki/array#array.remove)|array_t|S.remove|
+|[array.removeall](https://github.com/shellscriptx/bashsrc/wiki/array#array.removeall)|array_t|S.removeall|
+|[array.reverse](https://github.com/shellscriptx/bashsrc/wiki/array#array.reverse)|array_t|S.reverse|
+|[array.len](https://github.com/shellscriptx/bashsrc/wiki/array#array.len)|array_t|S.len|
+|[array.sort](https://github.com/shellscriptx/bashsrc/wiki/array#array.sort)|array_t|S.sort|
+|[array.join](https://github.com/shellscriptx/bashsrc/wiki/array#array.join)|array_t|S.join|
+|[array.item](https://github.com/shellscriptx/bashsrc/wiki/array#array.item)|array_t|S.item|
+|[array.contains](https://github.com/shellscriptx/bashsrc/wiki/array#array.contains)|array_t|S.contains|
+|[array.reindex](https://github.com/shellscriptx/bashsrc/wiki/array#array.reindex)|array_t|S.reindex|
+|[array.slice](https://github.com/shellscriptx/bashsrc/wiki/array#array.slice)|array_t|S.slice|
+|[array.listindex](https://github.com/shellscriptx/bashsrc/wiki/array#array.listindex)|array_t|S.listindex|
+|[array.list](https://github.com/shellscriptx/bashsrc/wiki/array#array.list)|array_t|S.list|
 ### <a name="array.append">func array.append</a> ###
+> 'S' é o identificador da variável.
+
 ```
 func array.append <[array]name> <[str]object>
 ```
