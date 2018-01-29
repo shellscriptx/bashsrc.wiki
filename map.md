@@ -11,7 +11,6 @@ Implementa funções para manipulação de elementos em um array associativo.
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[map.clear](https://github.com/shellscriptx/bashsrc/wiki/map#map.clear)|map_t|S.clear|
 |[map.clone](https://github.com/shellscriptx/bashsrc/wiki/map#map.clone)|map_t|S.clone|
 |[map.copy](https://github.com/shellscriptx/bashsrc/wiki/map#map.copy)|map_t|S.copy|
 |[map.fromkeys](https://github.com/shellscriptx/bashsrc/wiki/map#map.fromkeys)|map_t|S.fromkeys|
@@ -23,14 +22,6 @@ Implementa funções para manipulação de elementos em um array associativo.
 |[map.add](https://github.com/shellscriptx/bashsrc/wiki/map#map.add)|map_t|S.add|
 |[map.contains](https://github.com/shellscriptx/bashsrc/wiki/map#map.contains)|map_t|S.contains|
 |[map.pop](https://github.com/shellscriptx/bashsrc/wiki/map#map.pop)|map_t|S.pop|
-
-### <a name="map.clear">func map.clear</a> ###
-```
-func map.clear <[map]name>
-```
-
-Limpa todos os elementos de 'name'.
-
 
 ### <a name="map.clone">func map.clone</a> ###
 ```
