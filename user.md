@@ -17,8 +17,8 @@ Implementa funções para visualizar informações de usuários do sistema.
 |[user.gecos](https://github.com/shellscriptx/bashsrc/wiki/user#user.gecos)|user_t|S.gecos|
 |[user.home](https://github.com/shellscriptx/bashsrc/wiki/user#user.home)|user_t|S.home|
 |[user.shell](https://github.com/shellscriptx/bashsrc/wiki/user#user.shell)|user_t|S.shell|
-|[user.getallusers](https://github.com/shellscriptx/bashsrc/wiki/user#user.getallusers)|user_t|S.getallusers|
-|[user.getuser](https://github.com/shellscriptx/bashsrc/wiki/user#user.getuser)|user_t|S.getuser|
+|[user.getallusers](https://github.com/shellscriptx/bashsrc/wiki/user#user.getallusers)|-|-|
+|[user.getuser](https://github.com/shellscriptx/bashsrc/wiki/user#user.getuser)|-|-|
 > 'S' é o identificador da variável implementada.
 
 ### <a name="user.pass">func user.pass</a> ###
