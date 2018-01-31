@@ -1,3 +1,10 @@
+**Source:** [user.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/user.sh)
+***
+**Descrição:**
+
+Implementa funções para visualizar informações de usuários do sistema.
+
+***
 |Tipo|
 |-|
 |user_t|
