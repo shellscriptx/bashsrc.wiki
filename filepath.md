@@ -1,3 +1,9 @@
+**Source:** [filepath.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/filepath.sh)
+***
+**Descrição:**
+Implementa rotinas para manipulação de diretórios e arquivos do sistema.
+***
+
 |Tipos|
 |-|
 |path_t|
@@ -77,8 +83,9 @@ Retorna o caminho relativo de 'path'.
 func filepath.split <[str]path> => [str]
 ```
 
-Divide os componentes do caminho em 'path' retornando uma string
-delimitada por '|' PIPE no formato: dirname|filename
+Divide os componentes do caminho em 'path' retornando uma string delimitada por '|' PIPE no formato: 
+
+dirname|filename
 
 
 ### <a name="filepath.splitlist">func filepath.splitlist</a> ###
@@ -86,10 +93,10 @@ delimitada por '|' PIPE no formato: dirname|filename
 func filepath.splitlist <[str]path> => [str]
 ```
 
-Retorna uma lista iterável contendo os componentes do caminho no
-formato:
+Retorna uma lista iterável contendo os componentes do caminho no formato:
 
 dirname
+
 filename
 
 
@@ -114,13 +121,12 @@ Junta N'elem' em um único caminho.
 func filepath.ismatch <[path]path> <[str]pattern> => [bool]
 ```
 
-Retorna 'true' se o caminho corresponde com o padrão em 'pattern',
-caso contrário 'false'.
+Retorna 'true' se o caminho corresponde com o padrão em 'pattern', caso contrário 'false'.
 
 Pattern pode ser uma expressão regular.
 
-Exemplo:
-
+**Exemplo:**
+```
 #!/bin/bash
 
 source filepath.sh
@@ -131,11 +137,11 @@ var file path_t
 # Lendo os arquivos do diretório '/etc'.
 while read file; do
 # Exibindo somente os arquivos com a extensão '.conf'
-file.ismatch '.conf$' && file.basename
+    file.ismatch '.conf$' && file.basename
 done < <(filepath.listdir '/etc')
-
-Saida:
-
+```
+**Saida:**
+```
 adduser.conf
 apg.conf
 appstream.conf
@@ -147,7 +153,7 @@ deluser.conf
 fuse.conf
 fwupd.conf
 ...
-
+```
 
 ### <a name="filepath.match">func filepath.match</a> ###
 ```
@@ -170,9 +176,7 @@ Retorna 'true' se o caminho em 'path' existe, caso contrário 'false'.
 func filepath.glob <[str]pattern> => [str]
 ```
 
-Retorna uma lista iterável contendo os nomes de todos os arquivos casados
-com 'pattern'.
-
+Retorna uma lista iterável contendo os nomes de todos os arquivos casados com 'pattern'.
 
 ### <a name="filepath.listdir">func filepath.listdir</a> ###
 ```
@@ -187,50 +191,48 @@ Retorna uma lista iterável com o caminho completo de todos os arquivos em 'path
 func filepath.scandir <[dir]dir> => [str]
 ```
 
-Retorna uma lista iterável com o caminho completo de todos os arquivos em 'path'
-e sub-diretórios (recursivo).
-
+Retorna uma lista iterável com o caminho completo de todos os arquivos em 'path' e sub-diretórios (recursivo).
 
 ### <a name="filepath.fnscandir">func filepath.fnscandir</a> ###
 ```
 func filepath.fnscandir <[dir]dir> <[func]funcname> <[str]args> ...
 ```
 
-Chama 'funcname' a cada iteração de arquivo em 'path' e sub-diretórios (recursivo),
-passando como argumento posicional '$1' o caminho completo do arquivo atual com N'args' (opcional).
-Obs: Não lê arquivos ocultos.
+Chama 'funcname' a cada iteração de arquivo em 'path' e sub-diretórios (recursivo), passando como argumento posicional '$1' o caminho completo do arquivo atual com N'args' (opcional).
 
-Exemplo:
+**Exemplo:**
 
-# Usando a função 'filepath.match' para listar somente os arquivos 'mp4', 'mp3' e 'avi'
-# contidos em um diretório (recursivo).
+Usando a função 'filepath.match' para listar somente os arquivos 'mp4', 'mp3' e 'avi' contidos em um diretório (recursivo).
 
-$ source filepath.sh
+```
+#!/bin/bash
 
-$ filepath.fnscandir '/home/usuario/Downloads' filepath.match '^.*\.(mp4|avi|mp3)$'
+source filepath.sh
 
+filepath.fnscandir '/home/usuario/Downloads' filepath.match '^.*\.(mp4|avi|mp3)$'
+```
 
 ### <a name="filepath.fnlistdir">func filepath.fnlistdir</a> ###
 ```
 func filepath.fnlistdir <[dir]dir> <[func]funcname> <[str]args> ...
 ```
 
-Chama 'funcname' a cada iteração em 'path' passando como argumento posicional '$1'
-o caminho absoluto do arquivo ou diretório com N'args' (opcional), 
+Chama 'funcname' a cada iteração em 'path' passando como argumento posicional '$1' o caminho absoluto do arquivo ou diretório com N'args' (opcional).
 
-Exemplo 1:
+**Exemplo 1:**
 
-# Utilizando a função builtin 'filepath.fileinfo.perm' na chamada para exibir
-# a permissão de cada arquivo contido no diretório '/etc'.
+Utilizando a função 'filepath.fileinfo.perm' na chamada para exibir a permissão de cada arquivo contido no diretório '/etc'.
 
+```
 #!/bin/bash
 
 source filepath.sh
 
 filepath.fnlistdir '/etc' filepath.fileinfo.perm
+```
 
-Saida:
-
+**Saida:**
+```
 drwxr-xr-x
 -rw-r--r--
 drwxr-xr-x
@@ -242,11 +244,13 @@ drwxr-xr-x
 drwxr-xr-x
 drwxr-xr-x
 ...
+```
 
-Exemplo 2:
+**Exemplo 2:**
 
-# Implementando uma função para exibir nome e tamanho do arquivo.
+Implementando uma função para exibir nome e tamanho do arquivo.
 
+```
 #!/bin/bash
 
 source filepath.sh
@@ -256,18 +260,20 @@ var arq fileinfo_t
 
 exibir_tamanho(){
 
-# Recebe o caminho do arquivo
-arq=$1
+    # Recebe o caminho do arquivo
+    arq=$1
 
-echo "arquivo: $(arq.name)"
-echo "tamanho: $(arq.size) bytes"
-echo ---
+    echo "arquivo: $(arq.name)"
+    echo "tamanho: $(arq.size) bytes"
+    echo ---
 }
 
 filepath.fnlistdir '/etc' exibir_tamanho
+```
 
-Saida:
+**Saida:**
 
+```
 arquivo: usb_modeswitch.conf
 tamanho: 1018 bytes
 ---
@@ -282,7 +288,7 @@ tamanho: 4096 bytes
 ---
 arquivo: vtrgb
 tamanho: 23 bytes
-
+```
 
 ### <a name="filepath.copy">func filepath.copy</a> ###
 ```
@@ -294,6 +300,7 @@ Copia 'src' para 'dest'. Se 'src' for um diretório realiza um cópia recursiva.
 override:
 
 0 - Não sobrepoẽ.
+
 1 - Sobrepoẽ todos o(s) arquivo(s) ou diretório(s) já existentes em 'dest'.
 
 
@@ -302,7 +309,8 @@ override:
 func filepath.diff <[file]file1> <[file]file2> => [str]
 ```
 
-Compara 'file1' com 'file2' e retorna as linhas diferentes se houver.
+Compara 'file1' com 'file2' e retorna as linhas diferentes se houver. 
+
 As linhas são retornas no seguinte formato:
 
 num_linha|file1_linha|file2_linha
@@ -339,7 +347,6 @@ func filepath.fileinfo.mode <[path]path> => [oct]
 
 Retorna as permissões de 'path' em base octal. 
 
-
 ### <a name="filepath.fileinfo.modtime">func filepath.fileinfo.modtime</a> ###
 ```
 func filepath.fileinfo.modtime <[path]>path> => [str]
@@ -370,7 +377,6 @@ func filepath.fileinfo.perm <[path]path> => [bool]
 
 Retorna as permissões de 'path' em leitura humana.
 
-
 ### <a name="filepath.fileinfo.ext">func filepath.fileinfo.ext</a> ###
 ```
 func filepath.fileinfo.ext <[path]path> => [str]
@@ -378,14 +384,12 @@ func filepath.fileinfo.ext <[path]path> => [str]
 
 Retorna a extensão do arquivo em 'path'.
 
-
 ### <a name="filepath.fileinfo.type">func filepath.fileinfo.type</a> ###
 ```
 func filepath.fileinfo.type <[path]path> => [str]
 ```
 
 Retorna o tipo do arquivo em 'path'.
-
 
 ### <a name="filepath.fileinfo.inode">func filepath.fileinfo.inode</a> ###
 ```
@@ -401,7 +405,6 @@ func filepath.fileinfo.path <[path]path> => [str]
 ```
 
 Retorna o diretório no componente 'path'.
-
 
 ### <a name="filepath.fileinfo.gid">func filepath.fileinfo.gid</a> ###
 ```
@@ -423,7 +426,6 @@ func filepath.fileinfo.uid <[path]path> => [uint]
 ```
 
 Retorna o id do usuário dono de 'path'.
-
 
 ### <a name="filepath.fileinfo.user">func filepath.fileinfo.user</a> ###
 ```
