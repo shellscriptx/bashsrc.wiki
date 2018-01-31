@@ -272,47 +272,50 @@ func os.stat <[path]path> => [str]
 ```
 
 Lê as informações de status do arquivo ou diretório.
-As informações retornadas são separadas pelo delimitador '|' PIPE,
-respeitando a ordem estabelecida abaixo:
+As informações retornadas são separadas pelo delimitador '|' PIPE, respeitando a ordem estabelecida abaixo:
 
 %A|%a|%G|%U|%g|%u|%s|%y|%Y|$?
 
 %A - Permissões de acesso (leitura humana)
-%a - Permissões de acesso em octal
-%G - Nome do grupo dono
-%U - Nome do usuário dono
-%g - ID do grupo dono
-%u - ID do usuário dono
-%s - Tamanho total em bytes
-%y - Data da última modificação (leitura humana)
-%Y - Data da última modificação em segundos
-$? - Se é um diretório. (0=Sim ou 1=Não)
 
+%a - Permissões de acesso em octal
+
+%G - Nome do grupo dono
+
+%U - Nome do usuário dono
+
+%g - ID do grupo dono
+
+%u - ID do usuário dono
+
+%s - Tamanho total em bytes
+
+%y - Data da última modificação (leitura humana)
+
+%Y - Data da última modificação em segundos
+
+$? - Se é um diretório. (0=Sim ou 1=Não)
 
 ### <a name="os.open">func os.open</a> ###
 ```
 func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
 ```
 
-Abre o arquivo especificado em 'filename' associando um descritor 
-válido para modo de acesso determinado em 'flag'. Se o arquivo for
-aberto com sucesso retorna true e salva em 'fd' o descritor, caso 
-contrário uma mensagem de erro é retornada. O descritor é utilizado
-em chamadas de leitura e escrita no fluxo. 
-A chamada 'os.open' cria 'filename' caso ele não exista. Se a flag
-'O_WRONLY' for utilizada, anexa os dados ao final do arquivo.
+Abre o arquivo especificado em 'filename' associando um descritor válido para modo de acesso determinado em 'flag'. Se o arquivo for aberto com sucesso retorna true e salva em 'fd' o descritor, caso contrário uma mensagem de erro é retornada. 
+
+O descritor é utilizado em chamadas de leitura e escrita no fluxo. 
+
+A chamada 'os.open' cria 'filename' caso ele não exista. Se a flag 'O_WRONLY' for utilizada, anexa os dados ao final do arquivo.
 
 Flags:
 
 O_RDONLY - 0 Somente leitura
+
 O_WRONLY - 1 Somente gravação
+
 O_RDWR   - 2 Leitura e gravação
 
-Obs: Se a flag 'O_WRONLY' for utilizada não será possível posicionar
-o fluxo de gravação com 'os.file.seek', fazendo com que os dados sejam
-anexados somente no final do arquivo.
-
-Exemplo:
+**Exemplo:**
 
 source o.sh
 
