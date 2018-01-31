@@ -2,7 +2,6 @@
 # bashsrc 1.0.0
 sources (builtin/coreutils)
 
-```
 NOME
        bashsrc 1.0.0
 
@@ -288,4 +287,4 @@ COMUNIDADE
        Telegram (grupo): t.me/shellscript_x
        Facebook (fanpage) : fb.com/shellscriptx
        Facebook (grupo): fb.com/groups/1849108781988115
-```
+
