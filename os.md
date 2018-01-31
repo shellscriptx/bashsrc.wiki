@@ -301,7 +301,9 @@ $? - Se é um diretório. (0=Sim ou 1=Não)
 func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
 ```
 
-Abre o arquivo especificado em 'filename' associando um descritor válido para modo de acesso determinado em 'flag'. Se o arquivo for aberto com sucesso retorna true e salva em 'fd' o descritor, caso contrário uma mensagem de erro é retornada. 
+Abre o arquivo especificado em 'filename' associando um descritor válido para modo de acesso determinado em 'flag'.
+
+Se o arquivo for aberto com sucesso retorna true e salva em 'fd' o descritor, caso contrário uma mensagem de erro é retornada. 
 
 O descritor é utilizado em chamadas de leitura e escrita no fluxo. 
 
@@ -317,27 +319,31 @@ O_RDWR   - 2 Leitura e gravação
 
 **Exemplo:**
 
+```
 source o.sh
 
+# Implementa 'arq' com o objeto 'file_t'
+var arq file_t
+
 # Abrindo arquivo para leitura
-$ os.open arq '/etc/group' $O_RDONLY
+os.open arq '/etc/group' $O_RDONLY
 
 # Lendo uma única linha do arquivo.
-$ arq.readline
+arq.readline
 root:x:0:
 
 # O mesmo processo utilizando o descritor.
-$ os.file.readline $arq
+os.file.readline $arq
 daemon:x:1:
 
 # Fechando arquivo
-$ arq.close
-ou
-$ arq.file.close $arq
+arq.close
+# ou
+arq.file.close $arq
 
 # Deletando 'arq'
 del arq
-
+```
 
 ### <a name="os.file.isatty">func os.file.isatty</a> ###
 ```
@@ -398,22 +404,30 @@ func os.file.stat <[uint]fd> => [str]
 ```
 
 Lê as informações de status do arquivo ou diretório.
-As informações retornadas são separadas pelo delimitador '|' PIPE,
-respeitando a ordem estabelecida abaixo:
+
+As informações retornadas são separadas pelo delimitador '|' PIPE, respeitando a ordem estabelecida abaixo:
 
 %A|%a|%G|%U|%g|%u|%s|%y|%Y|$?
 
 %A - Permissões de acesso (leitura humana)
-%a - Permissões de acesso em octal
-%G - Nome do grupo dono
-%U - Nome do usuário dono
-%g - ID do grupo dono
-%u - ID do usuário dono
-%s - Tamanho total em bytes
-%y - Data da última modificação (leitura humana)
-%Y - Data da última modificação em segundos
-$? - Se é um diretório. (0=Sim ou 1=Não)
 
+%a - Permissões de acesso em octal
+
+%G - Nome do grupo dono
+
+%U - Nome do usuário dono
+
+%g - ID do grupo dono
+
+%u - ID do usuário dono
+
+%s - Tamanho total em bytes
+
+%y - Data da última modificação (leitura humana)
+
+%Y - Data da última modificação em segundos
+
+$? - Se é um diretório. (0=Sim ou 1=Não)
 
 ### <a name="os.file.fd">func os.file.fd</a> ###
 ```
@@ -421,7 +435,6 @@ func os.file.fd <[uint]fd> => [uint]
 ```
 
 Retorna um inteiro sem sinal indicando o número do descritor associado.
-
 
 ### <a name="os.file.readlines">func os.file.readlines</a> ###
 ```
@@ -438,11 +451,16 @@ func os.file.readline <[uint]fd> => [str]
 
 Lê uma única linha do arquivo e seta o fluxo no inicio da próxima linha.
 
-Exemplo:
+**Exemplo:**
 
-$ source o.sh
+```
+#!/bin/bash
 
-$ os.open arq '/etc/group' $O_RDONLY
+source o.sh
+
+var arq file_t
+
+os.open arq '/etc/group' $O_RDONLY
 
 # Lendo uma linha por vez
 $ arq.readline
@@ -452,7 +470,7 @@ root:x:0:
 
 # Fechando arquivo
 $ arq.close
-
+```
 
 ### <a name="os.file.read">func os.file.read</a> ###
 ```
@@ -461,52 +479,59 @@ func os.file.read <[uint]fd> <[uint]bytes> => [str]
 
 Lê N'bytes' a partir da posição atual do fluxo.
 
-Exemplo:
+**Exemplo:**
 
-$ source o.sh
+```
+#!/bin/bash
 
-$ os.open arq '/etc/group' $O_RDONLY
+source o.sh
+
+var arq file_t
+
+os.open arq '/etc/group' $O_RDONLY
 
 # Lendo os primeiros 4 bytes.
-$ arq.read 4
+arq.read 4
 root
 
 # fechando arquivo
 arq.close
-
+```
 
 ### <a name="os.file.writeline">func os.file.writeline</a> ###
 ```
 func os.file.writeline <[uint]fd> <[str]exp> => [bool]
 ```
 
-Grava em 'fd' o conteúdo de 'exp'. Retorna 'true' se for gravado
-com sucesso, caso contrário uma mensagem de erro é retornada.
-
+Grava em 'fd' o conteúdo de 'exp'. Retorna 'true' se for gravado com sucesso, caso contrário uma mensagem de erro é retornada.
 
 ### <a name="os.file.write">func os.file.write</a> ###
 ```
 func os.file.write <[uint]fd> <[str]exp> <[uint]bytes> => [bool]
 ```
 
-Grava no arquivo os primeiros N'bytes' de 'exp'. Retorna 'true' para êxito,
-caso contrário uma mensagem de erro é retornada.
+Grava no arquivo os primeiros N'bytes' de 'exp'. Retorna 'true' para êxito, caso contrário uma mensagem de erro é retornada.
 
-Exemplo:
+**Exemplo:**
 
-$ source os.sh
-$ var arq os.file
+```
+#!/bin/bash
+
+source os.sh
+var arq file_t
 
 # Abrindo arquivo para escrita.
-$ os.open arq 'test.txt' $O_WRONLY
+os.open arq 'test.txt' $O_WRONLY
 
-$ texto='Seja Livre !! Use Linux'
+texto='Seja Livre !! Use Linux'
 
 # Gravando os primeiros 13 bytes.
-$ arq.write "$texto" 13
+arq.write "$texto" 13
+```
 
-$ cat test.txt
-Seja Livre !!
+```$ cat test.txt```
+**Saída:**
+```Seja Livre !!```
 
 
 ### <a name="os.file.close">func os.file.close</a> ###
@@ -531,8 +556,8 @@ func os.file.rewind <[uint]fd> => [bool]
 ```
 
 Seta a posição do fluxo para o inicio do arquivo apontado por 'fd'.
-Retorna 'true' para sucesso, caso contrário 'false' e uma mensagem de erro
-é retornada.
+
+Retorna 'true' para sucesso, caso contrário 'false' e uma mensagem de erro é retornada.
 
 
 ### <a name="os.file.seek">func os.file.seek</a> ###
@@ -540,31 +565,48 @@ Retorna 'true' para sucesso, caso contrário 'false' e uma mensagem de erro
 func os.file.seek <[uint]fd> <[uint]offset> <[uint]whence> => [bool]
 ```
 
-Seta a posição do arquivo de fluxo apontado por 'fd'. A nova posição medida
-em bytes é obitida pelo acréscimo de 'offset' bytes à posição especificada 
-por 'whence'.
+Seta a posição do arquivo de fluxo apontado por 'fd'. 
+
+A nova posição medida em bytes é obitida pelo acréscimo de 'offset' bytes à posição especificada por 'whence'.
+
 Retorna 'true' para sucesso, caso contrário uma mensagem de erro é retornada.
 
 whence:
 
 SEEK_SET - Inicio do arquivo
+
 SEEK_CUR - Posição atual do fluxo
+
 SEEK_END - Fim do arquivo
 
-Exemplo:
+**Exemplo:**
 
-# Considere o arquivo abaixo com o seguinte conteúdo.
-$ cat frase.txt
+Considere o arquivo abaixo com o seguinte conteúdo.
+
+```$ cat frase.txt```
+**Saída:**
+```
 Existem duas maneiras de construir um projeto de software. Uma é fazê-lo tão simples que obviamente não há falhas. A outra é fazê-lo tão complicado que não existem falhas óbvias.
+```
 
-$ source os.sh
+**Código:**
+```
+#!/bin/bash
+
+source os.sh
+
+var arq file_t
 
 # Abrindo arquivo para leitura
-$ os.open arq 'frase.txt' $O_RDONLY
+os.open arq 'frase.txt' $O_RDONLY
 
 # Definindo o fluxo na posição do byte '59' relativo ao inicio do arquivo.
-$ arq.seek 59 $SEEK_SET
+arq.seek 59 $SEEK_SET
 
 # Lendo todas as linhas a partir da posição atual do fluxo.
-$ arq.readlines
+arq.readlines
+```
+**Saída:**
+```
 Uma é fazê-lo tão simples que obviamente não há falhas. A outra é fazê-lo tão complicado que não existem falhas óbvias.
+```
