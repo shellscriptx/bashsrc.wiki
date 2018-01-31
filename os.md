@@ -1,3 +1,10 @@
+**Source:** [os.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/os.sh)
+***
+**Descrição:**
+
+Implementa funções para operações no sistema operacional.
+
+***
 |Tipo|
 |-|
 |file_t|
