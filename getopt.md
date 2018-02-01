@@ -37,17 +37,17 @@ A configuração do parâmetro posicional é uma string contendo 4 flags delimit
 |Flag|Descrição|
 |-|-|
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
-|type|O tipo de dado suportado pelo argumento. Pode ser um `hash type` ou um `objeto` de implementação válido.|
+|type|O tipo de dado suportado pelo argumento. Pode ser uma `Flag type` ou um `Objeto` de implementação válido.|
 |flag|Atributo de prioridade que especifica se é obrigatório ou opcional ([-\|+]). '-' (hífen) para opcional ou '+' para obrigatório.|
 |$N|Argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
 
-#### Hash type ####
+#### Flag type ####
 
-O hash type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
+O Flag type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
 
 A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
 
-|type|Descrição|
+|Flag type|Critérios|
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
