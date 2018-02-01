@@ -11,7 +11,7 @@ Inicializa 'name' com o tipo da estrutura especificada em 'type'.
 func struct.__readonly__ <[struct_t]name>
 ```
 
-Define o atributo somente-leitura para os membros da estrutura.
+Define somente-leitura os membros da estrutura.
 
 
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
