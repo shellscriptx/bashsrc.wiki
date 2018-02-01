@@ -30,11 +30,11 @@ Retorna true se todos os argumentos satisfazem os critérios determinados, caso 
 |${@:N+1}|Array de argumentos posicionais a partir do índice 'N+1', onde 'N' é o número do último argumento posicional. (É recomendado especificá-lo para verificação da quantidade de argumentos recebidos para detecção de valores excedidos.|
 |...|Argumentos variáticos, utilize somente quando 'nargs' for igual à -1.|
 
-A configuração do parâmetro posicional é uma string contendo 4 flags delimitadas por ':' (dois-pontos), que especifica a forma como o argumento é tratado na chamada da função e que deve ser especificado no seguinte padrão: 
+A configuração do argumento posicional é uma string contendo 4 parâmetros delimitados por ':' (dois-pontos), que especifica a forma como o argumento é tratado na chamada da função e que deve ser especificado no seguinte padrão: 
 
 ```name:type:flag:$N``` 
 
-|Flag|Descrição|
+|Parâmetro|Descrição|
 |-|-|
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
 |type|O tipo de dado suportado pelo argumento. Pode ser uma `Flag type`, 'Struct` ou um `Objeto` de implementação válido.|
