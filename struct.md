@@ -56,7 +56,7 @@ Retorna uma lista iterável contendo os valores de cada elemento da estrutura.
 
 ### <a name="struct.\_\_items\_\_">func struct.\_\_items\_\_</a> ###
 ```
-func struct.__items__ <[struct_t]name> => [uint]|[str]|[str]
+func struct.__items__ <[struct_t]name> => [uint|str|str]
 ```
 
 Retorna uma lista iterável com o tamanho, nome e valor de cada membro
