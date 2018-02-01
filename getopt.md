@@ -153,7 +153,7 @@ source getopt.sh
 source string.sh
 
 reverter(){
-    getopt.parse 1 "objeto:string_t:+:$1" "${@:2}"
+    getopt.parse 1 "meu_objeto:string_t:+:$1" "${@:2}"
 
     # Chama o método 'reverse' do objeto.
     $1.reverse
@@ -172,6 +172,23 @@ reverter texto
 !! xuniL esu ,erviL ajeS
 ```
 
+Se na chamada da função for especificado um objeto que não é implementado por 'string_t', será retornada uma mensagem de erro:
+
+```
+(Pilha de rastreamento)
+Script: script.sh
+
+Chamada interna: error.__trace
+Função: getopt.parse
+
+Pilha: [0:main] => [19:reverter]
+Argumento: <meu_objeto>
+Tipo: [string_t]
+Valor: 'texto'
+Erro: o argumento esperado é do tipo 'string_t'
+------------------------
+
+```
 ### <a name="getopt.nargs">func getopt.nargs</a> ###
 ```
 func getopt.nargs => [uint]
