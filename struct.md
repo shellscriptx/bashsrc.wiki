@@ -1,3 +1,17 @@
+
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[struct.__typedef__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__typedef__)|struct_t|S.__typedef__|
+|[struct.__readonly__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__readonly__)|struct_t|S.__readonly__|
+|[struct.__add__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__add__)|struct_t|S.__add__|
+|[struct.__members__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__members__)|struct_t|S.__members__|
+|[struct.__copy__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__copy__)|struct_t|S.__copy__|
+|[struct.__len__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__len__)|struct_t|S.__len__|
+|[struct.__values__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__values__)|struct_t|S.__values__|
+|[struct.__items__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__items__)|struct_t|S.__items__|
+|[struct.__handle__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__handle__)|struct_t|S.__handle__|
+> 'S' é o identificador da variável implementada.
+
 ### <a name="struct.\_\_typedef\_\_">func struct.\_\_typedef\_\_</a> ###
 ```
 func struct.__typedef__ <[struct_t]name> <[struct_t]type>
