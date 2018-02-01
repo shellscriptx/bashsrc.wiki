@@ -144,7 +144,7 @@ soma 10 20 30 40 50 60 70 80
 
 **Exemplo 3:**
 
-Criando uma função que reverte a sequência de caracteres e que recebe como argumento um objeto implementado do tipo 'string_t'.
+Criando uma função que reverte a sequência de caracteres e que recebe como argumento um objeto implementado por 'string_t'.
 
 ```
 #!/bin/bash
