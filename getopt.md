@@ -135,12 +135,11 @@ soma(){
 # Chama a função
 soma 10 20 30 40 50 60 70 80
 ```
-> O atributo do argumento posicional subsequente será igual ao atributo do último argumento especificado: "num:int:+:"
-
 **Saída:**
 ```
 360
 ```
+> O atributo do argumento posicional subsequente será igual ao atributo do último argumento especificado: "num:int:+:"
 
 **Exemplo 3:**
 
