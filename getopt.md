@@ -115,7 +115,7 @@ soma 10 20
 
 **Exemplo 2:**
 
-Criando uma função variática 'soma' que irá recebe um número indeterminado de inteiros.
+Criando uma função variática 'soma' que irá receber uma quantidade indeterminada de inteiros.
 
 ```
 #!/bin/bash
@@ -149,14 +149,11 @@ func getopt.nargs => [uint]
 
 Retorna o número de argumentos da função na chamada de 'getopt.parse'.
 
-
 ### <a name="getopt.args">func getopt.args</a> ###
 ```
 func getopt.args => [str]
 ```
-
 Retorna o nome dos argumentos.
-
 
 ### <a name="getopt.values">func getopt.values</a> ###
 ```
@@ -165,14 +162,12 @@ func getopt.values => [str]
 
 Retorna os valores dos argumentos.
 
-
 ### <a name="getopt.value">func getopt.value</a> ###
 ```
 func getopt.value <[str]argname> => [str]
 ```
 
 Retorna o valor de 'argname'.
-
 
 ### <a name="getopt.type">func getopt.type</a> ###
 ```
@@ -181,15 +176,12 @@ func getopt.type <[str]argname> => [str]
 
 Retorna o tipo suportado por 'argname'.
 
-
 ### <a name="getopt.flag">func getopt.flag</a> ###
 ```
 func getopt.flag <[str]argname> => [str]
 ```
 
 Retorna a flag de 'argname'.
-
-
 
 ### <a name="getopt.params">func getopt.params</a> ###
 ```
