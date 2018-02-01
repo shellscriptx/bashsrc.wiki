@@ -11,7 +11,7 @@ Implementa estrutura de dados.
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.Implementa funções para manipulação de elementos em um array indexado.\_\_typedef\_\_)|struct\_t|S.\_\_typedef\_\_|
+|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_typedef\_\_)|struct\_t|S.\_\_typedef\_\_|
 |[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_readonly\_\_)|struct\_t|S.\_\_readonly\_\_|
 |[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_add\_\_)|struct\_t|S.\_\_add\_\_|
 |[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_members\_\_)|struct\_t|S.\_\_members\_\_|
@@ -29,7 +29,7 @@ Implementa estrutura de dados.
 func struct.__typedef__ <[struct_t]name> <[struct_t]type>
 ```
 
-Inicializa 'name' com o tipo da estrutura especificada em 'type'.
+Inicializa 'name' com o 'handle' da estrutura especificada em 'type'.
 
 
 ### <a name="struct.\_\_readonly\_\_">func struct.\_\_readonly\_\_</a> ###
