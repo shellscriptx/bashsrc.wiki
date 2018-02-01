@@ -81,7 +81,7 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 |ipv6|protocolo ipv6 (128 bits)|
 |mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
 |slice|Intervalo numérico. ([-]N:[-]N)|
-|uslice|Intervalo número positivo (N:N)|
+|uslice|Intervalo numérico positivo (N:N)|
 |keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
