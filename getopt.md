@@ -1,3 +1,9 @@
+**Source:** [getopt.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/getopt.sh)
+***
+**Descrição:**
+
+Implementa funções para tratamento de argumentos na chamada de funções.
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[getopt.parse](https://github.com/shellscriptx/bashsrc/wiki/getopt#getopt.parse)|-|-|
@@ -11,27 +17,30 @@
 
 ### <a name="getopt.parse">func getopt.parse</a> ###
 ```
-func getopt.parse <[uint]nargs> <[str]name:type:flag:value> ... ${@:nargs+1} -> [bool]
+func getopt.parse <[uint]nargs> <[str]name:type:flag:$N> ... ${@:nargs+1} -> [bool]
 ```
 
-Trata a lista de parâmetros em 'name:type:flag:value' verificando as configurações
-especificadas para cada argumento posicional e se possui 'N'args na chamada da função.
-Retorna true se todos os argumentos satisfazem os critérios determinados, caso contrário
-retorna false e finaliza a função.
+Trata a lista de parâmetros em 'name:type:flag:$N' verificando as configurações especificadas para cada argumento posicional e se possui 'N'args na chamada da função.
 
-nargs - número máximo de argumentos. (Utilize '-1' para definir uma função variádica).
+Retorna true se todos os argumentos satisfazem os critérios determinados, caso contrário retorna false e finaliza a função.
 
-name - nomenclatura do parâmetro. Caracteres suportados. [a-zA-Z0-9_=-]
+|Argumento|Descrição|
+|-|-|
+|nargs|O total de argumentos requeridos. Utilize -1 para funções variáticas.
+|${@:N+1}|Array de argumentos posicionais a partir do índice 'N+1', onde 'N' é o número do último argumento posicional. (É recomendado especificá-lo para verificação da quantidade de argumentos recebidos para detecção de valores excedidos.|
+|...|Argumentos variáticos, utilize somente quando 'nargs' for igual à -1.|
 
-type - tipo de dado aceito pelo parâmetro.
+A configuração do parâmetro posicional é uma string contendo 4 flags delimitadas por ':' (dois-pontos), que especifica a forma como o argumento é tratado na chamada da função e que deve ser especificado no seguinte padrão: 
 
-flag - atributo que determina o comportamento do parâmetro. Utilize o 
-caractere '-' (hifen) para especificar que o argumento é opcional
-ou '+' para obrigatório.
+```name:type:flag:$N``` 
 
-value - valor a ser verificado pela função com base no tipo definido.
+|Flag|Descrição|
+|-|-|
+|name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
+|type|O tipo de dado suportado pelo argumento. Pode ser um `hash type` ou um `objeto` de implementação válido.|
+|flag|Atributo de prioridade que especifica se é obrigatório ou opcional ([-\|+]). '-' (hífen) para opcional ou '+' para obrigatório.|
+|$N|Argumento posicional, onde 'N' é o número do argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
 
-${@:total_args+1} - array de argumentos posicionais a partir do índice 'total_args + 1'.
 
 types:
 
