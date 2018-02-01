@@ -1,15 +1,21 @@
 
+|Tipo|
+|-|
+|struct_t|
+
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[struct.__typedef__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__typedef__)|struct_t|S.__typedef__|
-|[struct.__readonly__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__readonly__)|struct_t|S.__readonly__|
-|[struct.__add__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__add__)|struct_t|S.__add__|
-|[struct.__members__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__members__)|struct_t|S.__members__|
-|[struct.__copy__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__copy__)|struct_t|S.__copy__|
-|[struct.__len__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__len__)|struct_t|S.__len__|
-|[struct.__values__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__values__)|struct_t|S.__values__|
-|[struct.__items__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__items__)|struct_t|S.__items__|
-|[struct.__handle__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__handle__)|struct_t|S.__handle__|
+|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_typedef\_\_)|struct\_t|S.\_\_typedef\_\_|
+|[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_readonly\_\_)|struct\_t|S.\_\_readonly\_\_|
+|[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_add\_\_)|struct\_t|S.\_\_add\_\_|
+|[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_members\_\_)|struct\_t|S.\_\_members\_\_|
+|[struct.\_\_copy\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_copy\_\_)|struct\_t|S.\_\_copy\_\_|
+|[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_len\_\_)|struct\_t|S.\_\_len\_\_|
+|[struct.\_\_values\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_values\_\_)|struct\_t|S.\_\_values\_\_|
+|[struct.\_\_items\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_items\_\_)|struct\_t|S.\_\_items\_\_|
+|[struct.\_\_handle\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_handle\_\_)|struct\_t|S.\_\_handle\_\_|
+|[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_type\_\_)|struct\_t|S.\_\_type\_\_|
+
 > 'S' é o identificador da variável implementada.
 
 ### <a name="struct.\_\_typedef\_\_">func struct.\_\_typedef\_\_</a> ###
