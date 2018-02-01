@@ -142,6 +142,36 @@ soma 10 20 30 40 50 60 70 80
 360
 ```
 
+**Exemplo 3:**
+
+Criando uma função que reverte a sequência de caracteres e que recebe como argumento um objeto implementado do tipo 'string_t'.
+
+```
+#!/bin/bash
+
+source getopt.sh
+source string.sh
+
+reverter(){
+    getopt.parse 1 "objeto:string_t:+:$1" "${@:2}"
+
+    # Chama o método 'reverse' do objeto.
+    $1.reverse
+}
+
+# Implementa 'texto' com o tipo 'string_t'
+var texto string_t
+
+texto='Seja Livre, use Linux !!'
+
+# chama a função passando o objeto implementado.
+reverter texto
+```
+**Saída:**
+```
+!! xuniL esu ,erviL ajeS
+```
+
 ### <a name="getopt.nargs">func getopt.nargs</a> ###
 ```
 func getopt.nargs => [uint]
