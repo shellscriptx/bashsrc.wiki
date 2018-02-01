@@ -37,7 +37,7 @@ A configuração do parâmetro posicional é uma string contendo 4 flags delimit
 |Flag|Descrição|
 |-|-|
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
-|type|O tipo de dado suportado pelo argumento. Pode ser uma `Flag type` ou um `Objeto` de implementação válido.|
+|type|O tipo de dado suportado pelo argumento. Pode ser uma `Flag type`, 'Struct` ou um `Objeto` de implementação válido.|
 |flag|Atributo de prioridade que especifica se é obrigatório ou opcional ([-\|+]). '-' (hífen) para opcional ou '+' para obrigatório.|
 |$N|Argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
 
@@ -90,40 +90,56 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 
 **Exemplo 1:**
 
-Função que recebe uma string e retorna 
+Criando a função soma que recebe dois inteiros.
+
 ```
 #!/bin/bash
-# script: soma.sh
 
 source getopt.sh
 
 soma()
 {
-# verifica os valores passados na função
-getopt.parse 2 "x:int:+:$1" "y:int:+:$2" ${@:3}
+    getopt.parse 2 "x:int:+:$1" "y:int:+:$2" "${@:3}"
 
-echo $(($1+$2))
+    # Retorno da soma
+    echo $(($1+$2))
 }
 
+# chama a função
 soma 10 20
-soma 10 af
-# FIM
-
-$ ./soma.sh
+```
+**Saída:**
+```
 30
-./teste.sh: erro: linha 14: soma: y: 'af' o argumento esperado é do tipo int
 ```
 
 **Exemplo 2:**
 
-# Protótipo da função variádica 'sum' que realiza a soma de todos os elementos e
-# que recebe uma quantidade indeterminada de argumentos inteiros.
+Criando uma função variática 'soma' que irá recebe um número indeterminado de inteiros.
 
 ```
-$ getopt.parse -1 "num:int:+:$1" ... "${@:2}"
+#!/bin/bash
 
-# O nome, flag e tipo dos argumentos variádicos subsequentes serão iguais ao 
-# argumento que precede as reticências '...'
+source getopt.sh
+
+soma(){
+    getopt.parse -1 "num:int:+:$1" ... "${@:2}"
+
+    for num in $@; do
+        total=$((total+$num))
+    done
+
+    echo "$total"
+}
+
+# Chama a função
+soma 10 20 30 40 50 60 70 80
+```
+> O atributo do argumento posicional subsequente será igual ao atributo do último argumento especificado: "num:int:+:"
+
+**Saída:**
+```
+360
 ```
 
 ### <a name="getopt.nargs">func getopt.nargs</a> ###
