@@ -39,56 +39,59 @@ A configuração do parâmetro posicional é uma string contendo 4 flags delimit
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
 |type|O tipo de dado suportado pelo argumento. Pode ser um `hash type` ou um `objeto` de implementação válido.|
 |flag|Atributo de prioridade que especifica se é obrigatório ou opcional ([-\|+]). '-' (hífen) para opcional ou '+' para obrigatório.|
-|$N|Argumento posicional, onde 'N' é o número do argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
+|$N|Argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
 
+#### Hash type ####
 
-types:
+O hash type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
 
-uint		- inteiro sem sinal.
-int		- inteiro com sinal.
-zone		- fuso horário.
-char		- caractere único.
-str		- uma cadeia de caracteres.
-bool		- booleano (true ou false).
-var		- identificador de uma variável válida.
-array		- array indexado.
-map		- array associativo.
-### <a name="-">func -</a> ###
+A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
+
+|type|Descrição|
+|-|-|
+|uint|Inteiro sem sinal.|
+|int|Inteiro com sinal.|
+|zone|Fuso horário.|
+|char|Caractere único.|
+|str|Uma cadeia de caracteres.|
+|bool|Booleano (true ou false).|
+|var|Identificador de uma variável válida.|
+|array|Array indexado.|
+|map|Array associativo.|
+|funcname|Nomenclatura de função válida.|
+|func|Identificador de uma função válida.|
+|bin|Número binário (base 2).|
+|hex|Número hexadecimal (base 16).|
+|oct|Número octal (base 8).|
+|size|Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)|
+|12h|Hora no formato 12 horas. (HH:MM -> 1..12)|
+|24h|Hora no formato 24 horas. (HH:MM -> 0..23)|
+|date|Data no formato. (DD/MM/YYYY)|
+|hour|Hora. (0..23)|
+|min|Minutos. (0..59)|
+|sec|Segundos. (0..59)|
+|mday|Dia do mês. (1..31)|
+|mon|Dia da semana. (1..12)|
+|year|Ano. inteiro positivo com 4 ou mais dígitos.
+|yday|Dias do ano. (1..366)|
+|wday|Dias da semana. (1..7)|
+|url|Endereço web. (http|https|ftp|smtp)://....|
+|email|Endereço de email.|
+|ipv4|protocolo ipv4 (32 bits)|
+|ipv6|protocolo ipv6 (128 bits)|
+|mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
+|slice|Intervalo numérico. ([-]N:[-]N)|
+|uslice|Intervalo número positivo (N:N)|
+|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
+|dir|Diretório válido.|
+|file|Arquivo padrão.|
+|path|Caminho válido.|
+|fd|Inteiro positivo que representa um descritor de arquivo.|
+
+**Exemplo 1:**
+
+Função que recebe uma string e retorna 
 ```
-func - identificador de uma função válida.
-```
-funcname	- identificador válido suportado para referênciar uma função.
-bin		- número binário (base 2).
-hex		- número hexadecimal (base 16).
-oct		- número octal (base 8).
-size		- unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)
-12h		- hora no formato 12 horas. (HH:MM -> 1..12)
-24h		- hora no formato 24 horas. (HH:MM -> 0..23)
-date		- data. (DD/MM/YYYY) 
-hour		- hora. (0..23)
-min		- minutos. (0..59)
-sec		- segundos. (0..59)
-mday		- dia do mês. (1..31)
-mon		- dia da semana. (1..12)
-year		- ano. inteiro positivo com 4 ou mais digitos.
-yday		- dias do ano. (1..366)
-wday		- dias da semana. (1..7)
-url		- endereço web. (http|https|ftp|smtp)://....
-email		- endereço de email.
-ipv4		- protocolo ipv4 (32 bits)
-ipv6		- protocolo ipv6 (128 bits)
-mac		- endereço MAC Address (xx:xx:xx:xx:xx:xx)
-slice		- intervalo númerico positivo. (x:x)
-uslice    - intervalo número. (x:x)
-keyword	- palavra chave.
-dir		- diretório válido.
-file		- arquivo padrão.
-path		- caminho válido.
-fd		- inteiro positivo que representa um descritor de arquivo.
-type		- objeto de implementação válido.
-
-Exemplo 1:
-
 #!/bin/bash
 # script: soma.sh
 
@@ -109,18 +112,19 @@ soma 10 af
 $ ./soma.sh
 30
 ./teste.sh: erro: linha 14: soma: y: 'af' o argumento esperado é do tipo int
+```
 
-
-Exemplo 2:
+**Exemplo 2:**
 
 # Protótipo da função variádica 'sum' que realiza a soma de todos os elementos e
 # que recebe uma quantidade indeterminada de argumentos inteiros.
 
+```
 $ getopt.parse -1 "num:int:+:$1" ... "${@:2}"
 
 # O nome, flag e tipo dos argumentos variádicos subsequentes serão iguais ao 
 # argumento que precede as reticências '...'
-
+```
 
 ### <a name="getopt.nargs">func getopt.nargs</a> ###
 ```
