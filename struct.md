@@ -22,7 +22,7 @@ struct_name.member = "value"     # Atribuição.
 
 **Composição de estruturas**
 
-É possível compor uma estrutura com os membros de outra estrutura, referenciado-a com a palavra chave `struct_t` na chamada da função/método `struct.__add__`.
+É possível compor uma estrutura com os membros de outra estrutura referenciado-a com a palavra chave `struct_t` na chamada do método `__add__`.
 
 **Exemplo:**
 ```
