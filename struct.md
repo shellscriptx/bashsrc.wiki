@@ -181,7 +181,7 @@ Retorna o total de membros contidos na estrutura 'name'.
 func struct.__values__ <[struct_t]name> => [str]
 ```
 
-Retorna uma lista iterável contendo os valores de cada elemento da estrutura.
+Retorna uma lista iterável contendo os valores de cada membro da estrutura.
 
 
 ### <a name="struct.\_\_items\_\_">func struct.\_\_items\_\_</a> ###
@@ -189,8 +189,7 @@ Retorna uma lista iterável contendo os valores de cada elemento da estrutura.
 func struct.__items__ <[struct_t]name> => [uint|str|str]
 ```
 
-Retorna uma lista iterável com o tamanho, nome e valor de cada membro
-da estrutura.
+Retorna uma lista iterável com o tamanho, membro e valor da estrutura.
 
 
 ### <a name="struct.\_\_handle\_\_">func struct.\_\_handle\_\_</a> ###
