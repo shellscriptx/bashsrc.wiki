@@ -230,8 +230,38 @@ ds.__items__
 func struct.__handle__ <[struct_t]name> => [str]
 ```
 
-Retorna o `handle` da estrutura que especifica a composição de seus membros.
+Retorna o `handle` da estrutura.
 
+O `handle` especifica a composição de membros em uma estrutura. 
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source struct.sh
+source time.sh
+
+# Implementa estrutura do dia da semana.
+var ds struct_t
+
+echo "Tipo: $(ds.__type__)"
+echo "Handle: $(ds.__handle__)"
+echo ---
+
+# Altera o handle de 'ds' para 'st_time' herdando seus membros.
+ds.__typedef__ st_time
+
+echo "Tipo: $(ds.__type__)"
+echo "Handle: $(ds.__handle__)"
+```
+**Saída:**
+```
+Tipo: struct_t
+Handle: ds
+---
+Tipo: struct_t
+Handle: st_time
+```
 ### <a name="struct.\_\_type\_\_">func struct.\_\_type\_\_</a> ###
 ```
 func struct.__type__ <[struct_t]name> => [str]
