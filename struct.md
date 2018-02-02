@@ -94,7 +94,6 @@ Criando uma estrutura 'user' para contar as informações do usuário.
 ```
 #!/bin/bash
 
-source time.sh
 source struct.sh
 
 # Implementa 'user' com o tipo 'struct_t'.
