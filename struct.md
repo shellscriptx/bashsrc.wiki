@@ -173,7 +173,7 @@ t2 -> 12:10:45
 func struct.__len__ <[struct_t]name> => [uint]
 ```
 
-Retorna o total de elementos contidos na estrutura.
+Retorna o total de membros contidos na estrutura 'name'.
 
 
 ### <a name="struct.\_\_values\_\_">func struct.\_\_values\_\_</a> ###
