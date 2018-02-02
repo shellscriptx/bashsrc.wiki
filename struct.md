@@ -11,7 +11,7 @@ O acesso ao membro da estrutura pode ocorrer por `referencia` ou `atribuição`.
 |Por|Descrição|
 |-|-|
 |Referência|Chamada direta ao membro da estrutura para leitura do dado armazenado.|
-|Atribuição|Atribuir o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '=' (igual).|
+|Atribuição|Atribui o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '=' (igual).|
 
 **Protótipos:**
 ```
