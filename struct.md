@@ -28,8 +28,9 @@ Implementa estrutura de dados.
 ```
 func struct.__typedef__ <[struct_t]name> <[struct_t]type>
 ```
+Define 'name' com o tipo da estrutura 'type', herdando seus 'membros' e 'handle'.
 
-Inicializa 'name' com o 'handle' da estrutura especificada em 'type'.
+Os membros herdados são inicializados com valor 'nulo'.
 
 **Exemplo:**
 ```
