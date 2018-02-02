@@ -28,7 +28,7 @@ Implementa estrutura de dados.
 ```
 func struct.__typedef__ <[struct_t]name> <[struct_t]type>
 ```
-Define 'name' com o tipo da estrutura 'type', herdando seus 'membros' e 'handle'.
+Define 'name' com o tipo da estrutura 'type', herdando seus `membros` e `handle`.
 
 Os membros herdados são inicializados com valor 'nulo'.
 
@@ -78,8 +78,7 @@ hora.tm_isdst
 func struct.__readonly__ <[struct_t]name>
 ```
 
-Define somente-leitura os membros da estrutura.
-
+Define como somente-leitura os membros da estrutura. 
 
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
 ```
@@ -135,7 +134,7 @@ func struct.__copy__ <[struct_t]src> <[struct_t]dest>
 
 Copia os membros e valores da estrutura 'src' para 'dest'.
 
-Não altera o 'handle' da estrutura 'dest'.
+Não altera o `handle` da estrutura 'dest'.
 
 **Exemplo:**
 
