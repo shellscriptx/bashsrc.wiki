@@ -4,6 +4,19 @@
 
 Implementa estrutura de dados.
 
+A implementação de dados do tipo `struct_t` ocorre de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e que fazem referência a um map do objeto implementado, acessando o valor armazenado.
+
+O acesso ao membro da estrutura pode ocorrer por `referenciarão` ou `atribuição`.
+
+#### Referenciarão ####
+
+Chamada direta ao membro da estrutura para leitura do dado armazenado.
+
+#### Atribuição ####
+
+Atribuir o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '=' (igual).
+
+
 ***
 |Tipo|
 |-|
