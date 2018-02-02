@@ -69,7 +69,7 @@ cliente.info.idade
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[struct.__typedef__](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_typedef\_\_)|struct\_t|S.\_\_typedef\_\_|
+|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__typedef__)|struct\_t|S.\_\_typedef\_\_|
 |[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_readonly\_\_)|struct\_t|S.\_\_readonly\_\_|
 |[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_add\_\_)|struct\_t|S.\_\_add\_\_|
 |[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_members\_\_)|struct\_t|S.\_\_members\_\_|
