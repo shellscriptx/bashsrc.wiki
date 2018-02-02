@@ -134,6 +134,37 @@ func struct.__copy__ <[struct_t]src> <[struct_t]dest>
 
 Cria uma cópia de 'src' com a nomenclatura especificada em 'dest'.
 
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source struct.sh
+
+# Implementa 't1' e 't2' com o tipo 'struct_t'.
+var t1 t2 struct_t
+
+# Adiciona os membros de 't1'.
+t1.__add__ hora minuto segundo
+
+# Define a hora da estrutura
+t1.hora = 12
+t1.minuto = 10
+t1.segundo = 45
+
+# Copia os membros e os valores da estrutura 't1' para 't2'.
+t1.__copy__ t2
+
+# Exibe os valores de ambas estruturas.
+echo "t1 -> $(t1.hora):$(t1.minuto):$(t1.segundo)"
+echo "t2 -> $(t2.hora):$(t2.minuto):$(t2.segundo)"
+
+```
+**Saída:**
+```
+t1 -> 12:10:45
+t2 -> 12:10:45
+```
 
 ### <a name="struct.\_\_len\_\_">func struct.\_\_len\_\_</a> ###
 ```
