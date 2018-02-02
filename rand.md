@@ -1,3 +1,10 @@
+**Source:** [rand.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/rand.sh)
+***
+**Descrição:**
+
+Implementa funções para geração de números pseudo aleatórios.
+
+***
 |Type|
 |-|
 |arand_t|
@@ -79,4 +86,3 @@ func rand.wchoice <[str]exp> => [str]
 ```
 
 Retorna aleatóriamente uma palavra contida em 'exp'.
-
