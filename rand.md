@@ -13,10 +13,10 @@ Implementa funções para geração de números pseudo aleatórios.
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[rand.range](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.range)|rand_t|S.range|
-|[rand.nrange](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.nrange)|rand_t|S.nrange|
-|[rand.int](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.int)|rand_t|S.int|
-|[rand.long](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.long)|rand_t|S.long|
+|[rand.range](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.range)|-|-|
+|[rand.nrange](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.nrange)|-|-|
+|[rand.int](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.int)|-|-|
+|[rand.long](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.long)|-|-|
 |[rand.achoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.achoice)|arand_t|S.achoice|
 |[rand.cchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.cchoice)|srand_t|S.cchoice|
 |[rand.wchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.wchoice)|srand_t|S.wchoice|
