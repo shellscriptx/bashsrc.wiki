@@ -191,13 +191,46 @@ func struct.__items__ <[struct_t]name> => [uint|str|str]
 
 Retorna uma lista iterável com o tamanho, membro e valor da estrutura.
 
+**Exemplo:**
+```
+#!/bin/bash
+
+source struct.sh
+
+# Implementa estrutura do dia da semana.
+var ds struct_t
+
+# Membros
+ds.__add__ seg ter qua qui sex sab dom
+
+ds.seg = 'Segunda-feira'
+ds.ter = 'Terça-feira'
+ds.qua = 'Quarta-feira'
+ds.qui = 'Quinta-feira'
+ds.sex = 'Sexta-feira'
+ds.sab = 'Sábado'
+ds.dom = 'Domingo'
+
+# Exibe os atributos de cada membro
+ds.__items__
+```
+**Saída:**
+```
+13|ds.seg|Segunda-feira
+11|ds.ter|Terça-feira
+12|ds.qua|Quarta-feira
+12|ds.qui|Quinta-feira
+11|ds.sex|Sexta-feira
+6|ds.sab|Sábado
+7|ds.dom|Domingo
+```
 
 ### <a name="struct.\_\_handle\_\_">func struct.\_\_handle\_\_</a> ###
 ```
 func struct.__handle__ <[struct_t]name> => [str]
 ```
 
-Retorna a flag de identificação da estrutura.
+Retorna o `handle` da estrutura que especifica a composição de seus membros.
 
 ### <a name="struct.\_\_type\_\_">func struct.\_\_type\_\_</a> ###
 ```
