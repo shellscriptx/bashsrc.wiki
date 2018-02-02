@@ -31,6 +31,46 @@ func struct.__typedef__ <[struct_t]name> <[struct_t]type>
 
 Inicializa 'name' com o 'handle' da estrutura especificada em 'type'.
 
+**Exemplo:**
+```
+#!/bin/bash
+
+source time.sh
+source struct.sh
+
+# Implementa 'hora' com o tipo 'struct_t'
+var hora struct_t
+
+# Define a estrutura 'hora' como sendo do tipo 'st_time', herdando os membros do tipo.
+hora.__typedef__ st_time
+
+# Listando os membros da estrutura
+echo -n 'Tipo: ' 
+hora.__type__
+
+echo -n 'Handle: '
+hora.__handle__
+
+echo -e 'Membros:\n'
+hora.__members__
+```
+**Saída:**
+```
+Tipo: struct_t
+Handle: st_time
+Membros:
+
+hora.tm_mon
+hora.tm_mday
+hora.tm_hour
+hora.tm_min
+hora.tm_sec
+hora.tm_year
+hora.tm_yday
+hora.tm_wday
+hora.tm_isdst
+```
+
 
 ### <a name="struct.\_\_readonly\_\_">func struct.\_\_readonly\_\_</a> ###
 ```
@@ -47,6 +87,38 @@ func struct.__add__ <[struct_t]name> <[str]member> ...
 
 Adiciona 'N'membros a estrutura 'name'.
 
+**Exemplo:**
+
+Criando uma estrutura 'user' para contar as informações do usuário.
+
+```
+#!/bin/bash
+
+source time.sh
+source struct.sh
+
+# Implementa 'user' com o tipo 'struct_t'.
+var user struct_t
+
+# Adicionando os membros da estrutura.
+user.__add__ name username home
+
+# Atribuindo os valores de cada membro.
+user.name = 'Juliano'
+user.username = 'shaman'
+user.home = '/home/shaman'
+
+# Exibir.
+echo "usuário: $(user.name)"
+echo "username: $(user.username)"
+echo "home: $(user.home)"
+```
+**Saída:**
+```
+usuário: Juliano
+username: shaman
+home: /home/shaman
+```
 
 ### <a name="struct.\_\_members\_\_">func struct.\_\_members\_\_</a> ###
 ```
