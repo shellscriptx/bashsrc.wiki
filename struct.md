@@ -69,16 +69,16 @@ cliente.info.idade
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_typedef\_\_)|struct\_t|S.\_\_typedef\_\_|
-|[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_readonly\_\_)|struct\_t|S.\_\_readonly\_\_|
-|[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_add\_\_)|struct\_t|S.\_\_add\_\_|
-|[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_members\_\_)|struct\_t|S.\_\_members\_\_|
-|[struct.\_\_copy\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_copy\_\_)|struct\_t|S.\_\_copy\_\_|
-|[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_len\_\_)|struct\_t|S.\_\_len\_\_|
-|[struct.\_\_values\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_values\_\_)|struct\_t|S.\_\_values\_\_|
-|[struct.\_\_items\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_items\_\_)|struct\_t|S.\_\_items\_\_|
-|[struct.\_\_handle\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_handle\_\_)|struct\_t|S.\_\_handle\_\_|
-|[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.\_\_type\_\_)|struct\_t|S.\_\_type\_\_|
+|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__typedef__)|struct\_t|S.\_\_typedef\_\_|
+|[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__readonly__)|struct\_t|S.\_\_readonly\_\_|
+|[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__add__)|struct\_t|S.\_\_add\_\_|
+|[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__members__)|struct\_t|S.\_\_members\_\_|
+|[struct.\_\_copy\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__copy__)|struct\_t|S.\_\_copy\_\_|
+|[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__len__)|struct\_t|S.\_\_len\_\_|
+|[struct.\_\_values\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__values__)|struct\_t|S.\_\_values\_\_|
+|[struct.\_\_items\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__items__)|struct\_t|S.\_\_items\_\_|
+|[struct.\_\_handle\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__handle__)|struct\_t|S.\_\_handle\_\_|
+|[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#struct.__type__)|struct\_t|S.\_\_type\_\_|
 
 > 'S' é o identificador da variável implementada.
 
