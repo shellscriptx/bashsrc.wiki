@@ -89,7 +89,7 @@ Adiciona 'N'membros a estrutura 'name'.
 
 **Exemplo:**
 
-Criando uma estrutura 'user' para contar as informações do usuário.
+Criando uma estrutura 'user' para armazenar as informações do usuário.
 
 ```
 #!/bin/bash
