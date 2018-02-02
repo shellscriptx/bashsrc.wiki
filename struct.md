@@ -50,9 +50,17 @@ cliente.__add__ nome \
 
 # Listando os membros da estrutura
 cliente.__members__
-~                    
 ```
-
+**Saída:**
+```
+cliente.nome
+cliente.sobrenome
+cliente.endereco.cidade
+cliente.endereco.bairro
+cliente.endereco.cep
+cliente.info.sexo
+cliente.info.idade
+```
  
 ***
 |Tipo|
