@@ -176,7 +176,7 @@ Salva os grupos de captura ou ocorrências casadas em array 'name'.
 source regex.sh
 source array.sh
 
-array grupo
+var grupo array_t
 
 # Compila o padrão e inicia a variável 're' do tipo 'regex'.
 padrao='(<[^>]+>)'
