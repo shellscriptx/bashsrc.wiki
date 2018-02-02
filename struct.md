@@ -20,8 +20,40 @@ struct_name.member = "value"     # Atribuição.
 ```
 > Obs: deve contar um espaço inicial e final entre o operador '=' para atribuição do valor.
 
-** Composição de estruturas **
+**Composição de estruturas**
 
+É possível compor uma estrutura com os membros de outra estrutura a partir da palavra chave `struct_t` na chamada da função/método `struct.__add__`.
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source struct.sh
+
+# Implementa as estruturas.
+var endereco struct_t
+var info struct_t
+var cliente struct_t
+
+endereco.__add__    cidade \
+                    bairro \
+                    cep
+
+info.__add__ sexo \
+             idade
+
+# Adiciona os membros realizando a composição das estruturas: 'endereco' e 'info'
+cliente.__add__ nome \
+                sobrenome \
+                struct_t endereco \
+                struct_t info
+
+# Listando os membros da estrutura
+cliente.__members__
+~                    
+```
+
+ 
 ***
 |Tipo|
 |-|
