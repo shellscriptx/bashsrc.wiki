@@ -132,7 +132,9 @@ Lista os membros da estrutura.
 func struct.__copy__ <[struct_t]src> <[struct_t]dest>
 ```
 
-Cria uma cópia de 'src' com a nomenclatura especificada em 'dest'.
+Copia os membros e valores da estrutura 'src' para 'dest'.
+
+Não altera o 'handle' da estrutura 'dest'.
 
 **Exemplo:**
 
