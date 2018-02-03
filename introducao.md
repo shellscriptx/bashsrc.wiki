@@ -118,6 +118,7 @@ o caractere de expansão '$' (somente variáveis).
 Considere  o  protótipo  da função 'swap' abaixo que troca os valores entre variáveis e
 recebe dois argumentos do tipo var.
 
+```
 func swap <[var]name1> <[var]name2>
 
 valor1=10
@@ -128,63 +129,59 @@ swap $valor1 $valor2
 
 // * CORRETO * //
 swap valor1 valor2
+```
 
-IMPORTANDO SOURCES
-A importação é realizada através do comando ‘source’ ou ‘.’ que carrega as  definições,
-variáveis e funções contidas na biblioteca para o projeto atual. Por padrão as entradas
-em '$PATH' não usadas para localizar o diretório contendo o arquivo.
+**Importando sources**
 
-Sintaxe: source srcname.sh
+A importação é realizada através do comando ‘source’ ou ‘.’ que carrega as  definições, variáveis e funções contidas na biblioteca para o projeto atual. Por padrão as entradas em `$PATH` não usadas para localizar o diretório contendo o arquivo.
+
+Sintaxe: `source srcname.sh`
 
 ‘srcname’ é o nome biblioteca seguido de sua extensão.
 
-Exemplo:
+**Exemplo:**
 
-Importando a biblioteca ‘str’ e chamando a função ‘toupper’ que converte os  caracteres
-da expressão para maiúsculo.
+Importando a biblioteca ‘str’ e chamando a função ‘toupper’ que converte os  caracteres da expressão para maiúsculo.
 
+```
 #!/bin/bash
-# script: upper.sh
 
 # Importando
-source str.sh
+source string.sh
 
 # Executando função
-str.toupper “linux”
-
-# FIM
-
-Executando:
-
-$ ./upper.sh
+string.toupper “linux”
+```
+**Saída:**
+```
 LINUX
+```
 
-BUILTIN
+**Builtin**
+
 O  'bashsrc' dispõe de uma biblioteca padrão chamada 'builtin.sh' que é carregada auto‐
 maticamente pelas demais bibliotecas quando importadas,  caso  contrário  é  necessário
 importá-la  manual. A diferenciar dos outros sources a nomenclatura de suas funções não
 possui uma composição 'source.function', sendo chamadas utilizando  apenas  o  nome  da
 função. Somente na consulta da documentação o prefixo é requerido.
 
-Exemplo:
+**Exemplo:**
 
 Utilizando uma função builtin para converter um número inteiro para binário (base 2).
 
+```
 #!/bin/bash
-# script: bin.sh
 
 # Importando
-$ source builtin.sh
+source builtin.sh
 
-# Função builtin
+# função builtin
 bin 255
-
-# FIM
-
-Executando:
-
-$ ./bin.sh
+```
+**Saída:**
+```
 11111111
+```
 
 REPORTANDO FALHAS
 E-mail: shellscriptx@gmail.com
