@@ -7,7 +7,9 @@ Porém  alguns  critérios  serão levados em consideração para tal aplicaçã
 
 **Documentação**
 
-A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.  No  momento a documentação oficial está em construção e reformulação e também disponível no github.
+A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.
+
+No  momento a documentação oficial está em construção e reformulação e também disponível no github.
 
 **Ambiente**
 
