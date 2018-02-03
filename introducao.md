@@ -6,10 +6,10 @@ O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos
 
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
-|        |     |                  |       |
-|        |     |                  |       |___ Tipo do dado de retorno da função.
-|        |     |                  |
-|        |     |                  |__ Aceita um ou mais argumentos.
+|        |     |                    |       |
+|        |     |                    |       |___ Tipo do dado de retorno da função.
+|        |     |                    |
+|        |     |                    |__ Aceita um ou mais argumentos.
 |        |     |
 |        |     |__ Nome do argumento posicional.
 |        |
@@ -20,37 +20,44 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 
 O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, são eles:
 ```
-int        - Inteiro com sinal
-uint       - Inteiro sem sinal
-char       - Um caractere
-str        - Um caractere ou mais
-bool       - 0 (verdadeiro) ou 1 (falso).
-array      - Variável do tipo array indexado.
-map        - Variável do tipo array associativo.
-func       - Função válida.
-funcname   - Nomenclatura de função válida.
-bin        - Notação binária (base 2).
-hex        - Notação hexadecimal (base 16).
-oct        - Notação octal (base 8).
-size       - Represetanção de capacidade de armazenamento: 1k, 2M, 10G e etc..
-12h        - 12 horas (HH:MM).
-24h        - 24 horas (HH:MM).
-date       - Data (DD/MM/YYYY).
-hour       - Inteiro sem sinal entre 1..23 que representa a hora.
-sec        - Inteiro sem sinal entre 1..59 que representa os segundos.
-mday       - Inteiro sem sinal entre 1..31 que representa o dia do mês.
-mon        - Inteiro sem sinal entre 1..12 que representa o mês.
-year       - Inteiro sem sinal que representa o ano.
-yday       - Inteiro sem sinal entre 1..366 que representa o dia do ano.
-wday       - Inteiro sem sinal entre 1..7 que representa o dia da semana.
-url        - Uma cadeia de caracteres que representa uma url válida.
-email      - Uma cadeia de caracteres que representa um endereço e-amil válido.
-ipv4       - Protocolo IPV4.
-ipv6       - Protocolo IPV6.
-mac        - MAC address.
-slice      - Conjunto que representa um intervalo ([min:max]).
-keyword    - Argumento posicional nomeado.
-var        - Variiável, array ou map válido.
+#  uint     - Inteiro sem sinal. 
+#  int      - Inteiro com sinal. 
+#  zone     - Fuso horário. 
+#  char     - Caractere único. 
+#  str      - Uma cadeia de caracteres. 
+#  bool     - Booleano (true ou false). 
+#  var      - Identificador de uma variável válida. 
+#  array    - Array indexado. 
+#  map      - Array associativo. 
+#  funcname - Nomenclatura de função válida. 
+#| func     - Identificador de uma função válida. 
+#  bin      - Número binário (base 2). 
+#  hex      - Número hexadecimal (base 16). 
+#  oct      - Número octal (base 8). 
+#  size     - Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...) 
+#  12h      - Hora no formato 12 horas. (HH:MM -> 1..12) 
+#  24h      - Hora no formato 24 horas. (HH:MM -> 0..23) 
+#  date     - Data no formato. (DD/MM/YYYY) 
+#  hour     - Hora. (0..23) 
+#  min      - Minutos. (0..59) 
+#  sec      - Segundos. (0..59) 
+#  mday     - Dia do mês. (1..31) 
+#  mon      - Dia da semana. (1..12) 
+#  year     - Ano. inteiro positivo com 4 ou mais dígitos.
+#  yday     - Dias do ano. (1..366) 
+#  wday     - Dias da semana. (1..7) 
+#  url      - Endereço web. (http https ftp smtp)://.... 
+#  email    - Endereço de email. 
+#  ipv4     - protocolo ipv4 (32 bits) 
+#  ipv6     - protocolo ipv6 (128 bits) 
+#  mac      - Endereço MAC Address (xx:xx:xx:xx:xx:xx) 
+#  slice    - Intervalo numérico. ([-]N:[-]N) 
+#  uslice   - Intervalo numérico positivo (N:N) 
+#  keyword  - Palavra chave que indica que 'type' tem que ser igual a 'name'. 
+#  dir      - Diretório válido. 
+#  file     - Arquivo padrão. 
+#  path     - Caminho válido. 
+#  fd       - Inteiro positivo que representa um descritor de arquivo. 
 ```
 
 #### Retorno [bool]
