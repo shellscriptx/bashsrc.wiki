@@ -19,7 +19,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |__ Identificador válido da função.
 ```
 
-O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, são eles:
+O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`. são eles:
 ```
 uint     - Inteiro sem sinal. 
 int      - Inteiro com sinal. 
