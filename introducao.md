@@ -4,12 +4,13 @@ A biblioteca contém um conjunto de funções que  realizam  tarefas  especifica
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
+**Protótipo:**
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |        |     |                  |       |
   |        |     |                  |       |___ Tipo do dado de retorno da função.
   |        |     |                  |
-  |        |     |                  |__ Aceita um ou mais argumentos.
+  |        |     |                  |__ argumentos variáticos (aceita um ou mais argumentos).
   |        |     |
   |        |     |__ Nome do argumento posicional.
   |        |
