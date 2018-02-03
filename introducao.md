@@ -182,15 +182,3 @@ bin 255
 ```
 11111111
 ```
-
-REPORTANDO FALHAS
-E-mail: shellscriptx@gmail.com
-
-AUTOR
-Juliano Santos <juliano.santos.bm@gmail.com>
-
-COMUNIDADE
-Telegram (grupo): t.me/shellscript_x
-Facebook (fanpage) : fb.com/shellscriptx
-Facebook (grupo): fb.com/groups/1849108781988115
-
