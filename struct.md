@@ -325,4 +325,4 @@ Handle: st_time
 func struct.__type__ <[struct_t]name> => [str]
 ```
 
-Retorna o tipo da estrutura.
+Retorna o tipo do objeto.
