@@ -54,11 +54,13 @@ $ . ~/.profile
 E-mail: shellscriptx@gmail.com
 
 **Autor**
-Juliano Santos <juliano.santos.bm@gmail.com>
+
+Juliano Santos [SHAMAN]
 
 **Comunidade**
 
 Telegram (grupo): t.me/shellscript_x
-Facebook (fanpage) : fb.com/shellscriptx
-Facebook (grupo): fb.com/groups/1849108781988115
 
+Facebook (fanpage) : fb.com/shellscriptx
+
+Facebook (grupo): fb.com/groups/1849108781988115
