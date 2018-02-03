@@ -1,13 +1,13 @@
 ### bashsrc 1.0.0
 
 O  bashsrc  é  um  projeto open source distribuído em uma coleção de bibliotecas desenvolvidas em shell script contendo um conjunto de funções úteis que  oferece  ao  desenvolvedor um estilo de programação funcional com implementação de tipos. O foco principal é a compatibilidade com o interpretador de comandos BASH 4.3.0 (ou superior), cuja  funções
-são  desenvolvidas  utilizando  apenas  recursos  built-in e coreutils, evitando a utilização de dependências de pacotes externos que geram ‘coprocs’ durante a execução.
+são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evitando a utilização de dependências de pacotes externos que geram ‘coprocs’ durante a execução.
 
 Porém  alguns  critérios  serão levados em consideração para tal aplicação: desempenho, viabilidade, compatibilidade, distribuição da  dependência  entre  outros, ficando  de responsabilidade do desenvolvedor verificar/reportar tais dependências se houver.
 
 **Documentação**
 
-A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.
+A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando, distribuída junto ao  projeto.
 
 No  momento a documentação oficial está em construção e reformulação e também disponível no github.
 
