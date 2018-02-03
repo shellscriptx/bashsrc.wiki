@@ -13,7 +13,7 @@ No  momento a documentação oficial está em construção e reformulação e ta
 
 **Ambiente**
 
-Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável 'BASHSRC_PATH' onde é definido o diretório padrão contendo as bibliotecas/binários.
+Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
 
 **Configurando**
 
