@@ -17,7 +17,7 @@ Para utilizar quaisquer bibliotecas é necessário configurar previamente o  amb
 
 **Configurando**
 
-É necessário realizar o download do projeto:
+Realizando download do projeto:
 
 ```
 $ git clone git@github.com:shellscriptx/bashsrc.git
@@ -44,5 +44,4 @@ ou
 ```
 $ . ~/.profile
 ```
-
-Obs: Se estiver ok nenhuma mensagem é retornada.
+> Obs: se tudo estiver 'ok' nenhuma mensagem de erro é apresentada.
