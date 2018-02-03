@@ -7,7 +7,7 @@ Implementa funções para chamada de data e hora do sistema.
 ***
 |Estrutura|
 |-|
-|[st\_time](https://github.com/shellscriptx/bashsrc/wiki/time#st\_time)|
+|[st\_time](https://github.com/shellscriptx/bashsrc/wiki/time#struct-st\_time)|
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
