@@ -24,7 +24,7 @@ estrutura.membro = "valor"     # Atribuição.
 
 Uma composição de estrutura é quando um membro é instanciado como sendo do tipo `struct_t`, recebendo a estrutura cujo membros serão compostos pelo nome da estrutura a qual pertencem.
 
-A composição é realizada na inserção dos membros da estrutura por meio da função `__add__`.
+A composição é realizada na inserção dos membros por meio da função `__add__`.
 
 **Protótipo:**
 ```
