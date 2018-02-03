@@ -429,7 +429,7 @@ Retorna o id do usuário dono de 'path'.
 
 ### <a name="filepath.fileinfo.user">func filepath.fileinfo.user</a> ###
 ```
-func filepath.fileinfo.user <[path>path> => [str]
+func filepath.fileinfo.user <[path]path> => [str]
 ```
 
 Retorna o nome do usuário dono de 'path'.
