@@ -47,3 +47,18 @@ ou
 $ . ~/.profile
 ```
 > Obs: se tudo estiver 'ok' nenhuma mensagem de erro é apresentada.
+
+
+**Reportando falhas**
+
+E-mail: shellscriptx@gmail.com
+
+**Autor**
+Juliano Santos <juliano.santos.bm@gmail.com>
+
+**Comunidade**
+
+Telegram (grupo): t.me/shellscript_x
+Facebook (fanpage) : fb.com/shellscriptx
+Facebook (grupo): fb.com/groups/1849108781988115
+
