@@ -3,45 +3,51 @@
 O  bashsrc  é  um  projeto open source distribuído em uma coleção de bibliotecas desenvolvidas em shell script contendo um conjunto de funções úteis que  oferece  ao  desenvolvedor um estilo de programação funcional com implementação de tipos. O foco principal é a compatibilidade com o interpretador de comandos BASH 4.3.0 (ou superior), cuja  funções
 são  desenvolvidas  utilizando  apenas  recursos  built-in e coreutils, evitando a utilização de dependências de pacotes externos que geram ‘coprocs’ durante a execução.
 
-Porém  alguns  critérios  serão levados em consideração para tal aplicação: desempenho, viabilidade, compatibilidade, distribuição da  dependência  entre  outros.  Ficando  de responsabilidade do desenvolvedor verificar/reportar tais dependências se houver.
+Porém  alguns  critérios  serão levados em consideração para tal aplicação: desempenho, viabilidade, compatibilidade, distribuição da  dependência  entre  outros, ficando  de responsabilidade do desenvolvedor verificar/reportar tais dependências se houver.
 
 ### Documentação
 
-A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que podeser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.  No  momento a documentação oficial está em construção e reformulação para melhor didática e entendimento que em breve estará disponível no github do projeto.
+A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.  No  momento a documentação oficial está em construção e reformulação e também disponível no github.
 
 ### Ambiente
 
 Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável 'BASHSRC_PATH' onde é definido o diretório padrão contendo as bibliotecas/binários.
 
-### Configurando
+##### Configurando
 
+```
 $ git clone git@github.com:shellscriptx/bashsrc.git
+```
 
 Após realizar o download copie a pasta do projeto para o diretório de sua  preferência.
+
 Por padrão utilize o ‘$HOME’ do seu usuário.
-
+```
 $ cp -r bashsrc/ ~
-
+```
 Defina  as  variáveis de ambiente inserindo no final do arquivo ~/.bashrc ou ~/.profile
 as linhas abaixo:
-
+```
 export BASHSRC_PATH=$HOME/bashsrc
 export PATH=$PATH:$BASHSRC_PATH/src
 export PATH=$PATH:$BASHSRC_PATH/bin
-
+```
 Carregando as configurações:
-
+```
 $ . ~/.bashrc
+```
 ou
+```
 $ . ~/.profile
+```
 
 Obs: Se estiver ok nenhuma mensagem é retornada.
 
-BASHSRC
-Desenvolvida em shell script, o ‘bashsrc’ é um utilitário para consulta rápida de docu‐
-mentações  via  linha de comando, cuja opções podem ser facilmente acessadas através do
-comando:
+#### bashsrc (Utilitário)
 
+Desenvolvida em shell script, o ‘bashsrc’ é um utilitário para consulta rápida de documentações  via  linha de comando, cuja opções podem ser facilmente acessadas através do comando:
+
+```
 $ bashsrc --help
 Uso: bashsrc [OPÇÕES]
 
@@ -56,6 +62,7 @@ for omitido é retornado o protótipo de todas as funções
 disponíveis em 'src'.
 -h, --help                    Exibe ajuda e sai.
 -v, --version                 Exibe a versão e sai.
+```
 
 Utilize o parâmetro [-d, --doc] para listar a documentação  de  uma  função  específica
 cuja  informações  descrevem  o protótipo de declaração, argumentos, tipos e retorno da
