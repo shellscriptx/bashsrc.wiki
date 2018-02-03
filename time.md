@@ -73,70 +73,42 @@ Salva em 'struct' a data e hora convertidos a partir do tempo em segundos especi
 ```
 #!/bin/bash
 
+source struct.sh
 source time.sh
 
-# Salva em 'dt' a hora atual.
-time.gmtime dt
+var hora struct_t
 
-# Exibindo os campos da hora.
-echo 'Horas:' ${dt[tm_hour]}
-echo 'Minutos:' ${dt[tm_min]}
-echo 'Segundos:' ${dt[tm_sec]}
+# Define o tipo 'st_time' para estrutura 'hora'.
+hora.__typedef__ st_time
 
-# FIM
+# Salva a hora atual.
+time.gmtime hora $(time.time)
 
-$ ./datetime.sh
-Horas: 11
-Minutos: 52
-Segundos: 57
-
+# Exibir
+echo "Hora: $(hora.tm_hour)"
+echo "Minuto: $(hora.tm_min)"
+echo "Segundos: $(hora.tm_sec)"
+```
+**Saída:**
+```
+Hora: 11
+Minuto: 51
+Segundos: 12
+```
 
 ### <a name="time.mtime">func time.mtime</a> ###
 ```
 func time.mtime <[st_time]struct>
 ```
 
-Converte a hora atual para um estrutura 'st_time'.
-
+Converte a hora atual para 'struct'.
 
 ### <a name="time.localtime">func time.localtime</a> ###
 ```
-func time.localtime <[uint]seconds> => [map]
+func time.localtime <[st_time]struct> <[uint]seconds>
 ```
 
-Converte o tempo em segundos para uma estrutura datetime.
-
-Exemplo:
-
-#!/bin/bash
-# script: datetime.sh
-
-source time.sh
-
-# Convertendo os segundos para a estrutura [map]datetime.
-seg=$(time.time)
-echo 'Segundos:' $seg
-time.localtime dt $seg
-
-echo 'Listando estrutura:'
-map.list dt
-
-# FIM
-
-$ ./datetime.sh
-Segundos: 1511404409
-Listando estrutura:
-
-tm_wday|4
-tm_mon|11
-tm_sec|29
-tm_hour|0
-tm_isdst|-0200
-tm_min|33
-tm_mday|23
-tm_yday|327
-tm_year|2017
-
+Converte o tempo em segundos para uma estrutura 'st_time'.
 
 ### <a name="time.tznames">func time.tznames</a> ###
 ```
@@ -155,12 +127,15 @@ func time.tzinfo <[str]tzname> => [tzname|cc|coord|utc]
 Retorna informações sobre 'tzname' no formato:
 Nome do fuso horário, código do país, coordenadas e fuso horário.
 
-Exemplo:
-
-$ source time.sh
-$ time.tzinfo 'Asia/Jerusalem'
+**Exemplo:**
+```
+source time.sh
+time.tzinfo 'Asia/Jerusalem'
+```
+**Saída:**
+```
 Asia/Jerusalem|IL|+314650+0351326|+02:00
-
+```
 
 ### <a name="time.tzname">func time.tzname</a> ###
 ```
@@ -168,7 +143,6 @@ func time.tzname => [tzname]
 ```
 
 Retorna o nome do fuso horário atual do sistema.
-
 
 ### <a name="time.tzgmtime">func time.tzgmtime</a> ###
 ```
@@ -185,7 +159,6 @@ func time.tztoday <[str]tzname> => [str]
 ```
 
 Retorna a hora e data atual do fuso horário especificado.
-
 
 ### <a name="time.now">func time.now</a> ###
 ```
@@ -345,7 +318,7 @@ func time.strftime <[st_time]struct> <[str]format> => [str]
 Converte a estrutura 'st_time' para o formato especificado em 'format'.
 
 Códigos de formato:
-
+```
 %a - nome do dia da semana abreviado.
 %A - nome do dia da semana completo.
 %b - nome do mês abreviado.
@@ -362,3 +335,4 @@ Códigos de formato:
 %j - dia do ano (001...366)
 %w - dia da semana (1..7)
 %z - fuso horário.
+```
