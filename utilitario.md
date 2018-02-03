@@ -19,19 +19,22 @@ disponíveis em 'src'.
 -v, --version                 Exibe a versão e sai.
 ```
 
-Utilize o parâmetro [-d, --doc] para listar a documentação  de  uma  função  específica
+Utilize o parâmetro `[-d, --doc]` para listar a documentação  de  uma  função  específica
 cuja  informações  descrevem  o protótipo de declaração, argumentos, tipos e retorno da
 função. Exemplos simples e práticos também estão presentes para melhor  entendimento  e
 aplicação.
 
-Sintaxe: bashsrc --doc <srcname>.<funcname>
+Sintaxe: `bashsrc --doc <srcname>.<funcname>`
 
 Exemplo:
 
 Exibindo a documentação da função ‘ismatch’ na biblioteca ‘regex’.
 
+```
 $ bashsrc --doc regex.ismatch
 func regex.ismatch <[str]pattern> <[str]exp> <[uint]flag> => [bool]
+```
+
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
 Se  ‘funcname’  for  omitida,  é  exibido  o  protótipo de todas as funções e variáveis
@@ -73,6 +76,7 @@ O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos
 tos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando
 uma mensagem de erro caso seja omitido ou inválido.
 
+```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 |        |     |                  |       |
 |        |     |                  |       |___ Tipo do dado de retorno da função.
@@ -84,10 +88,11 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 |        |__ Tipo do dado suportado pelo argumento.
 |
 |__ Identificador válido da função.
+```
 
 O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos
 posicionais passados na chamada da função, são eles:
-
+```
 int        - Inteiro com sinal
 uint       - Inteiro sem sinal
 char       - Um caractere
@@ -119,6 +124,7 @@ mac        - MAC address.
 slice      - Conjunto que representa um intervalo ([min:max]).
 keyword    - Argumento posicional nomeado.
 var        - Variiável, array ou map válido.
+```
 
 Retorno [bool]
 
