@@ -5,15 +5,15 @@ são  desenvolvidas  utilizando  apenas  recursos  built-in e coreutils, evitand
 
 Porém  alguns  critérios  serão levados em consideração para tal aplicação: desempenho, viabilidade, compatibilidade, distribuição da  dependência  entre  outros, ficando  de responsabilidade do desenvolvedor verificar/reportar tais dependências se houver.
 
-### Documentação
+**Documentação**
 
 A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário ‘bashsrc’ via linha de comando, distribuída junto ao  projeto.  No  momento a documentação oficial está em construção e reformulação e também disponível no github.
 
-### Ambiente
+**Ambiente**
 
 Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável 'BASHSRC_PATH' onde é definido o diretório padrão contendo as bibliotecas/binários.
 
-##### Configurando
+**Configurando**
 
 ```
 $ git clone git@github.com:shellscriptx/bashsrc.git
