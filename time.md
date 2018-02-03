@@ -26,9 +26,9 @@ Implementa funções para chamada de data e hora do sistema.
 |[time.minute](https://github.com/shellscriptx/bashsrc/wiki/time#time.minute)|-|-|
 |[time.second](https://github.com/shellscriptx/bashsrc/wiki/time#time.second)|-|-|
 |[time.month](https://github.com/shellscriptx/bashsrc/wiki/time#time.month)|-|-|
-|[time.month.string](https://github.com/shellscriptx/bashsrc/wiki/time#time.month.string)|-|-|
+|[time.month.str](https://github.com/shellscriptx/bashsrc/wiki/time#time.month.str)|-|-|
 |[time.weekday](https://github.com/shellscriptx/bashsrc/wiki/time#time.weekday)|-|-|
-|[time.weekday.string](https://github.com/shellscriptx/bashsrc/wiki/time#time.weekday.string)|-|-|
+|[time.weekday.str](https://github.com/shellscriptx/bashsrc/wiki/time#time.weekday.str)|-|-|
 |[time.year](https://github.com/shellscriptx/bashsrc/wiki/time#time.year)|-|-|
 |[time.yearday](https://github.com/shellscriptx/bashsrc/wiki/time#time.yearday)|-|-|
 |[time.day](https://github.com/shellscriptx/bashsrc/wiki/time#time.day)|-|-|
@@ -39,6 +39,7 @@ Implementa funções para chamada de data e hora do sistema.
 |[time.asctime](https://github.com/shellscriptx/bashsrc/wiki/time#time.asctime)|-|-|
 |[time.isvalid](https://github.com/shellscriptx/bashsrc/wiki/time#time.isvalid)|-|-|
 |[time.strftime](https://github.com/shellscriptx/bashsrc/wiki/time#time.strftime)|-|-|
+|[time.format](https://github.com/shellscriptx/bashsrc/wiki/time#time.format)|-|-|
 
 ### <a name="st\_time">struct st_time</a> ###
 
@@ -209,9 +210,9 @@ Retorna um inteiro positivo que indica o mês atual,
 representado pelo intervalo: janeiro=1 ... dezembro=12
 
 
-### <a name="time.month.string">func time.month.string</a> ###
+### <a name="time.month.str">func time.month.str</a> ###
 ```
-func time.month.string => [str]
+func time.month.str => [str]
 ```
 
 Retorna a nomenclatura que representa o mês atual.
@@ -226,9 +227,9 @@ Retorna um inteiro positivo que indica o dia da semana
 atual, representado pelo intervalo domingo=0 ... sábado=6.
 
 
-### <a name="time.weekday.string">func time.weekday.string</a> ###
+### <a name="time.weekday.str">func time.weekday.str</a> ###
 ```
-func time.weekday.string => [str]
+func time.weekday.str => [str]
 ```
 
 Retorna a nomenclatura que representa dia da semana atual.
@@ -360,3 +361,29 @@ time.strftime hora "São exatamente %H:%M:%S do dia %d de %B de %Y"
 ```
 São exatamente 12:03:37 do dia 03 de February de 2018
 ```
+
+### <a name="time.format">func time.format</a> ###
+```
+func time.format <[str]format> <[uint]seconds> => [str]
+```
+Converte o tempo em segundos para o formato de data e hora padrão, substituindo os códigos de formatação contidas no texto.
+
+```
+Código de formato:
+
+%a - nome do dia da semana abreviado.
+%A - nome do dia da semana completo.
+%b - nome do mês abreviado.
+%B - nome do mês completo.
+%c - data e Hora local.
+%d - dia do mês.
+%m - mês.
+%y - último dois digitos do ano.
+%Y - ano.
+%H - hora (00..23)
+%I - hora (01..12)
+%M - minuto (00..59)
+%S - segundos (00..59)
+%j - dia do ano (001...366)
+%w - dia da semana (1..7)
+%z - fuso horário.
