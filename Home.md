@@ -83,7 +83,7 @@ Se  ‘funcname’  for  omitida,  é  exibido  o  protótipo de todas as funç�
 disponíveis.
 
 Exemplo:
-
+```
 $ bashsrc --doc regex
 readonly REG_ICASE=2 # [flag] - considera a diferença entre caracteres  maiúsuculos  e
 minúsculos.
@@ -106,8 +106,10 @@ func   regex.fnreplace   <[str]pattern>   <[str]exp>   <[func]funcname>    <[int
 func   regex.fnnreplace   <[str]pattern>   <[str]exp>   <[func]funcname>  <[uint]match>
 <[uint]flag> => [str]
 ...
+```
 
 FUNÇÕES
+
 A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a
 nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a que pertence (exceto
 builtin.sh).
