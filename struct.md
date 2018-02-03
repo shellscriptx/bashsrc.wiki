@@ -11,18 +11,33 @@ O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`
 |Por|Descrição|
 |-|-|
 |Referência|Chamada direta ao membro da estrutura para leitura do dado armazenado.|
-|Atribuição|Atribui o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '=' (igual).|
+|Atribuição|Atribui o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '='.|
 
 **Protótipos:**
 ```
 estrutura.membro               # Referência.
 estrutura.membro = "valor"     # Atribuição.
 ```
-> Obs: deve conter um espaço inicial e final entre o operador de atribuição '=' (igual).
+> Obs: deve conter um espaço inicial e final entre o operador de atribuição '='.
 
 **Composição de estruturas**
 
-É possível compor uma estrutura com os membros de outra estrutura referenciado-a com a palavra chave `struct_t` na chamada do método `__add__`.
+Uma composição de estrutura é quando um membro é instanciado como sendo do tipo `struct_t`, recebendo a estrutura cujo membros serão compostos pelo nome da estrutura a qual pertencem.
+
+A composição é realizada na inserção dos membros da estrutura por meio da função `__add__`.
+
+**Protótipo:**
+```
+struct.__add__ estrutura1 \
+               struct_t estrutura2 \
+               struct_t estrutura3
+```
+
+**Composição:**
+```
+estrutura1.estrutura2.membro
+estrutura1.estrutura3.membro
+```
 
 **Exemplo:**
 ```
