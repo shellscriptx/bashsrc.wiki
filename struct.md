@@ -18,7 +18,7 @@ O acesso ao membro da estrutura pode ocorrer por `referencia` ou `atribuição`.
 estrutura.membro               # Referência.
 estrutura.membro = "valor"     # Atribuição.
 ```
-> Obs: deve contar um espaço inicial e final entre o operador de atribuição '=' (igual).
+> Obs: deve conter um espaço inicial e final entre o operador de atribuição '=' (igual).
 
 **Composição de estruturas**
 
