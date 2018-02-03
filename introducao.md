@@ -20,44 +20,44 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 
 O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, são eles:
 ```
-#  uint     - Inteiro sem sinal. 
-#  int      - Inteiro com sinal. 
-#  zone     - Fuso horário. 
-#  char     - Caractere único. 
-#  str      - Uma cadeia de caracteres. 
-#  bool     - Booleano (true ou false). 
-#  var      - Identificador de uma variável válida. 
-#  array    - Array indexado. 
-#  map      - Array associativo. 
-#  funcname - Nomenclatura de função válida. 
-#| func     - Identificador de uma função válida. 
-#  bin      - Número binário (base 2). 
-#  hex      - Número hexadecimal (base 16). 
-#  oct      - Número octal (base 8). 
-#  size     - Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...) 
-#  12h      - Hora no formato 12 horas. (HH:MM -> 1..12) 
-#  24h      - Hora no formato 24 horas. (HH:MM -> 0..23) 
-#  date     - Data no formato. (DD/MM/YYYY) 
-#  hour     - Hora. (0..23) 
-#  min      - Minutos. (0..59) 
-#  sec      - Segundos. (0..59) 
-#  mday     - Dia do mês. (1..31) 
-#  mon      - Dia da semana. (1..12) 
-#  year     - Ano. inteiro positivo com 4 ou mais dígitos.
-#  yday     - Dias do ano. (1..366) 
-#  wday     - Dias da semana. (1..7) 
-#  url      - Endereço web. (http https ftp smtp)://.... 
-#  email    - Endereço de email. 
-#  ipv4     - protocolo ipv4 (32 bits) 
-#  ipv6     - protocolo ipv6 (128 bits) 
-#  mac      - Endereço MAC Address (xx:xx:xx:xx:xx:xx) 
-#  slice    - Intervalo numérico. ([-]N:[-]N) 
-#  uslice   - Intervalo numérico positivo (N:N) 
-#  keyword  - Palavra chave que indica que 'type' tem que ser igual a 'name'. 
-#  dir      - Diretório válido. 
-#  file     - Arquivo padrão. 
-#  path     - Caminho válido. 
-#  fd       - Inteiro positivo que representa um descritor de arquivo. 
+uint     - Inteiro sem sinal. 
+int      - Inteiro com sinal. 
+zone     - Fuso horário. 
+char     - Caractere único. 
+str      - Uma cadeia de caracteres. 
+bool     - Booleano (true ou false). 
+var      - Identificador de uma variável válida. 
+array    - Array indexado. 
+map      - Array associativo. 
+funcname - Nomenclatura de função válida. 
+func     - Identificador de uma função válida. 
+bin      - Número binário (base 2). 
+hex      - Número hexadecimal (base 16). 
+oct      - Número octal (base 8). 
+size     - Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...) 
+12h      - Hora no formato 12 horas. (HH:MM -> 1..12) 
+24h      - Hora no formato 24 horas. (HH:MM -> 0..23) 
+date     - Data no formato. (DD/MM/YYYY) 
+hour     - Hora. (0..23) 
+min      - Minutos. (0..59) 
+sec      - Segundos. (0..59) 
+mday     - Dia do mês. (1..31) 
+mon      - Dia da semana. (1..12) 
+year     - Ano. inteiro positivo com 4 ou mais dígitos.
+yday     - Dias do ano. (1..366) 
+wday     - Dias da semana. (1..7) 
+url      - Endereço web. (http https ftp smtp)://.... 
+email    - Endereço de email. 
+ipv4     - protocolo ipv4 (32 bits) 
+ipv6     - protocolo ipv6 (128 bits) 
+mac      - Endereço MAC Address (xx:xx:xx:xx:xx:xx) 
+slice    - Intervalo numérico. ([-]N:[-]N) 
+uslice   - Intervalo numérico positivo (N:N) 
+keyword  - Palavra chave que indica que 'type' tem que ser igual a 'name'. 
+dir      - Diretório válido. 
+file     - Arquivo padrão. 
+path     - Caminho válido. 
+fd       - Inteiro positivo que representa um descritor de arquivo. 
 ```
 
 #### Retorno [bool]
