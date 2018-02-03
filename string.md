@@ -4,63 +4,6 @@
 
 Implementa funções para manipulação de cadeia de caracteres.
 
-***
-
-Tipo|
-----|
-string_t|
-
-|Função|Tipo|Implementa 'S' com o método|
-|--------|--|--|
-|[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|string_t|S.len|
-|[string.capitalize](https://github.com/shellscriptx/bashsrc/wiki/string#string.capitalize)|string_t|S.capitalize|
-|[string.center](https://github.com/shellscriptx/bashsrc/wiki/string#string.center)|string_t|S.center|
-|[string.count](https://github.com/shellscriptx/bashsrc/wiki/string#string.count)|string_t|S.count|
-|[string.hassuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hassuffix)|string_t|S.hassuffix|
-|[string.hasprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hasprefix)|string_t|S.hasprefix|
-|[string.expandspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.expandspace)|string_t|S.expandspace|
-|[string.find](https://github.com/shellscriptx/bashsrc/wiki/string#string.find)|string_t|S.find|
-|[string.rfind](https://github.com/shellscriptx/bashsrc/wiki/string#string.rfind)|string_t|S.rfind|
-|[string.isalnum](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalnum)|string_t|S.isalnum|
-|[string.isalpha](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalpha)|string_t|S.isalpha|
-|[string.isdecimal](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdecimal)|string_t|S.isdecimal|
-|[string.isdigit](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdigit)|string_t|S.isdigit|
-|[string.isspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.isspace)|string_t|S.isspace|
-|[string.isprintable](https://github.com/shellscriptx/bashsrc/wiki/string#string.isprintable)|string_t|S.isprintable|
-|[string.islower](https://github.com/shellscriptx/bashsrc/wiki/string#string.islower)|string_t|S.islower|
-|[string.isupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.isupper)|string_t|S.isupper|
-|[string.istitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.istitle)|string_t|S.istitle|
-|[string.join](https://github.com/shellscriptx/bashsrc/wiki/string#string.join)|string_t|S.join|
-|[string.ljust](https://github.com/shellscriptx/bashsrc/wiki/string#string.ljust)|string_t|S.ljust|
-|[string.rjust](https://github.com/shellscriptx/bashsrc/wiki/string#string.rjust)|string_t|S.rjust|
-|[string.tolower](https://github.com/shellscriptx/bashsrc/wiki/string#string.tolower)|string_t|S.tolower|
-|[string.toupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.toupper)|string_t|S.toupper|
-|[string.trim](https://github.com/shellscriptx/bashsrc/wiki/string#string.trim)|string_t|S.trim|
-|[string.ltrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.ltrim)|string_t|S.ltrim|
-|[string.rtrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.rtrim)|string_t|S.rtrim|
-|[string.remove](https://github.com/shellscriptx/bashsrc/wiki/string#string.remove)|string_t|S.remove|
-|[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|string_t|S.rmprefix|
-|[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|string_t|S.rmsuffix|
-|[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|string_t|S.replace|
-|[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|string_t|S.fnreplace|
-|[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|string_t|S.nreplace|
-|[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|string_t|S.fnnreplace|
-|[string.split](https://github.com/shellscriptx/bashsrc/wiki/string#string.split)|string_t|S.split|
-|[string.swapcase](https://github.com/shellscriptx/bashsrc/wiki/string#string.swapcase)|string_t|S.swapcase|
-|[string.totitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.totitle)|string_t|S.totitle|
-|[string.reverse](https://github.com/shellscriptx/bashsrc/wiki/string#string.reverse)|string_t|S.reverse|
-|[string.repeat](https://github.com/shellscriptx/bashsrc/wiki/string#string.repeat)|string_t|S.repeat|
-|[string.zfill](https://github.com/shellscriptx/bashsrc/wiki/string#string.zfill)|string_t|S.zfill|
-|[string.compare](https://github.com/shellscriptx/bashsrc/wiki/string#string.compare)|string_t|S.compare|
-|[string.nocasecompare](https://github.com/shellscriptx/bashsrc/wiki/string#string.nocasecompare)|string_t|S.nocasecompare|
-|[string.contains](https://github.com/shellscriptx/bashsrc/wiki/string#string.contains)|string_t|S.contains|
-|[string.fnmap](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnmap)|string_t|S.fnmap|
-|[string.slice](https://github.com/shellscriptx/bashsrc/wiki/string#string.slice)|string_t|S.slice|
-|[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|string_t|S.filter|
-|[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|string_t|S.field|
-|[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|string_t|S.trimspace|
-> 'S' é o identificador da variável.
-
 **string x lista iterável**
 
 As funções da biblioteca **string** tratam a expressão como uma cadeia de caracteres, exceto se a mesma for especificada explicitamente como uma lista iterável.
@@ -162,6 +105,64 @@ arq2.txt: true
 
 Note que apesar do arquivo `arq1.txt` ter mais de uma expressão que contém o prefixo `ver`, o último elemento
 `azul` não atende aos critérios condicionais, fazendo com que a mesma retorne `1' (false).
+
+***
+
+Tipo|
+----|
+string_t|
+
+|Função|Tipo|Implementa 'S' com o método|
+|--------|--|--|
+|[string.len](https://github.com/shellscriptx/bashsrc/wiki/string#string.len)|string_t|S.len|
+|[string.capitalize](https://github.com/shellscriptx/bashsrc/wiki/string#string.capitalize)|string_t|S.capitalize|
+|[string.center](https://github.com/shellscriptx/bashsrc/wiki/string#string.center)|string_t|S.center|
+|[string.count](https://github.com/shellscriptx/bashsrc/wiki/string#string.count)|string_t|S.count|
+|[string.hassuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hassuffix)|string_t|S.hassuffix|
+|[string.hasprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.hasprefix)|string_t|S.hasprefix|
+|[string.expandspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.expandspace)|string_t|S.expandspace|
+|[string.find](https://github.com/shellscriptx/bashsrc/wiki/string#string.find)|string_t|S.find|
+|[string.rfind](https://github.com/shellscriptx/bashsrc/wiki/string#string.rfind)|string_t|S.rfind|
+|[string.isalnum](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalnum)|string_t|S.isalnum|
+|[string.isalpha](https://github.com/shellscriptx/bashsrc/wiki/string#string.isalpha)|string_t|S.isalpha|
+|[string.isdecimal](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdecimal)|string_t|S.isdecimal|
+|[string.isdigit](https://github.com/shellscriptx/bashsrc/wiki/string#string.isdigit)|string_t|S.isdigit|
+|[string.isspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.isspace)|string_t|S.isspace|
+|[string.isprintable](https://github.com/shellscriptx/bashsrc/wiki/string#string.isprintable)|string_t|S.isprintable|
+|[string.islower](https://github.com/shellscriptx/bashsrc/wiki/string#string.islower)|string_t|S.islower|
+|[string.isupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.isupper)|string_t|S.isupper|
+|[string.istitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.istitle)|string_t|S.istitle|
+|[string.join](https://github.com/shellscriptx/bashsrc/wiki/string#string.join)|string_t|S.join|
+|[string.ljust](https://github.com/shellscriptx/bashsrc/wiki/string#string.ljust)|string_t|S.ljust|
+|[string.rjust](https://github.com/shellscriptx/bashsrc/wiki/string#string.rjust)|string_t|S.rjust|
+|[string.tolower](https://github.com/shellscriptx/bashsrc/wiki/string#string.tolower)|string_t|S.tolower|
+|[string.toupper](https://github.com/shellscriptx/bashsrc/wiki/string#string.toupper)|string_t|S.toupper|
+|[string.trim](https://github.com/shellscriptx/bashsrc/wiki/string#string.trim)|string_t|S.trim|
+|[string.ltrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.ltrim)|string_t|S.ltrim|
+|[string.rtrim](https://github.com/shellscriptx/bashsrc/wiki/string#string.rtrim)|string_t|S.rtrim|
+|[string.remove](https://github.com/shellscriptx/bashsrc/wiki/string#string.remove)|string_t|S.remove|
+|[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|string_t|S.rmprefix|
+|[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|string_t|S.rmsuffix|
+|[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|string_t|S.replace|
+|[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|string_t|S.fnreplace|
+|[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|string_t|S.nreplace|
+|[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|string_t|S.fnnreplace|
+|[string.split](https://github.com/shellscriptx/bashsrc/wiki/string#string.split)|string_t|S.split|
+|[string.swapcase](https://github.com/shellscriptx/bashsrc/wiki/string#string.swapcase)|string_t|S.swapcase|
+|[string.totitle](https://github.com/shellscriptx/bashsrc/wiki/string#string.totitle)|string_t|S.totitle|
+|[string.reverse](https://github.com/shellscriptx/bashsrc/wiki/string#string.reverse)|string_t|S.reverse|
+|[string.repeat](https://github.com/shellscriptx/bashsrc/wiki/string#string.repeat)|string_t|S.repeat|
+|[string.zfill](https://github.com/shellscriptx/bashsrc/wiki/string#string.zfill)|string_t|S.zfill|
+|[string.compare](https://github.com/shellscriptx/bashsrc/wiki/string#string.compare)|string_t|S.compare|
+|[string.nocasecompare](https://github.com/shellscriptx/bashsrc/wiki/string#string.nocasecompare)|string_t|S.nocasecompare|
+|[string.contains](https://github.com/shellscriptx/bashsrc/wiki/string#string.contains)|string_t|S.contains|
+|[string.fnmap](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnmap)|string_t|S.fnmap|
+|[string.slice](https://github.com/shellscriptx/bashsrc/wiki/string#string.slice)|string_t|S.slice|
+|[string.filter](https://github.com/shellscriptx/bashsrc/wiki/string#string.filter)|string_t|S.filter|
+|[string.field](https://github.com/shellscriptx/bashsrc/wiki/string#string.field)|string_t|S.field|
+|[string.trimspace](https://github.com/shellscriptx/bashsrc/wiki/string#string.trimspace)|string_t|S.trimspace|
+> 'S' é o identificador da variável.
+
 
 ## <a name="string.len">func string.len</a> ##
 ```
