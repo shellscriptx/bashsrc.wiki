@@ -6,16 +6,16 @@ O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos
 
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
-|        |     |                    |       |
-|        |     |                    |       |___ Tipo do dado de retorno da função.
-|        |     |                    |
-|        |     |                    |__ Aceita um ou mais argumentos.
-|        |     |
-|        |     |__ Nome do argumento posicional.
-|        |
-|        |__ Tipo do dado suportado pelo argumento.
-|
-|__ Identificador válido da função.
+  |        |     |                  |       |
+  |        |     |                  |       |___ Tipo do dado de retorno da função.
+  |        |     |                  |
+  |        |     |                  |__ Aceita um ou mais argumentos.
+  |        |     |
+  |        |     |__ Nome do argumento posicional.
+  |        |
+  |        |__ Tipo do dado suportado pelo argumento.
+  |
+  |__ Identificador válido da função.
 ```
 
 O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, são eles:
