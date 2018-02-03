@@ -4,19 +4,22 @@ Desenvolvida em shell script, o ‘bashsrc’ é um utilitário para consulta r�
 
 ```
 $ bashsrc --help
+bashsrc: ferramenta para consulta de documentação e ambiente.
 Uso: bashsrc [OPÇÕES]
 
 Argumentos obrigatórios para opções longas também são para opções curtas.
 
--l, --list                  - Lista os sources disponíveis em '$BASHSRC_PATH'
--e, --env                   - Exibe o ambiente configurado em '$BASHSRC_PATH'.
--d, --doc <src>[.funcname]  - Exibe a documentação do source ou função.
-'src' refere-se ao nome da biblioteca a ser consultada,
-omitindo a extensão '.sh' do arquivo.  Se '.funcname'
-for omitido é retornado o protótipo de todas as funções
-disponíveis em 'src'.
--h, --help                    Exibe ajuda e sai.
--v, --version                 Exibe a versão e sai.
+-l, --list                    - Lista os sources disponíveis em '$BASHSRC_PATH'
+-e, --env                     - Exibe o ambiente configurado em '$BASHSRC_PATH'.
+-d, --doc <src>[.funcname]    - Exibe a documentação do source ou função.
+                                'src' refere-se ao nome da biblioteca a ser
+                                consultada, omitindo a extensão '.sh' do arquivo.
+                                Se '.funcname' for omitido é retornado o protótipo
+                                de todas as funções disponíveis em 'src'.
+-c, --check-conflicts           Verifica se há conflito de tipos em bibliotecas.
+-h, --help                      Exibe ajuda e sai.
+-v, --version                   Exibe a versão e sai.
+
 ```
 
 Utilize o parâmetro `[-d, --doc]` para listar a documentação  de  uma  função  específica
