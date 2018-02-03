@@ -266,7 +266,7 @@ func time.time => [uint]
 ```
 
 Retorna um inteiro positivo representando os segundos desde:
-qua dez 31 21:00:00 1969.
+00:00:00 de 1 de janeiro de 1970 (Hora Universal Sincronizada - UTC)
 
 
 ### <a name="time.ctime">func time.ctime</a> ###
