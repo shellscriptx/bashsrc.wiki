@@ -93,9 +93,15 @@ fi
 ```
 Iguais
 ```
+
 ou
-```str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"```
+
+```
+str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
+```
+
 **Saída:**
+
 ```
 Iguais
 ```
