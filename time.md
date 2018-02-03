@@ -1,4 +1,10 @@
+**Source:** [time.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/time.sh)
+***
+**Descrição:**
 
+Implementa funções para chamada de data e hora do sistema.
+
+***
 |Estrutura|
 |-|
 |st_time|
