@@ -7,7 +7,7 @@ Implementa funções para chamada de data e hora do sistema.
 ***
 |Estrutura|
 |-|
-|st_time|
+|[st\_time](https://github.com/shellscriptx/bashsrc/wiki/time#st\_time)|
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -39,6 +39,20 @@ Implementa funções para chamada de data e hora do sistema.
 |[time.asctime](https://github.com/shellscriptx/bashsrc/wiki/time#time.asctime)|-|-|
 |[time.isvalid](https://github.com/shellscriptx/bashsrc/wiki/time#time.isvalid)|-|-|
 |[time.strftime](https://github.com/shellscriptx/bashsrc/wiki/time#time.strftime)|-|-|
+
+### <a name="st\_time">struct st_time</a> ###
+
+|membro|Descrição|
+|-|-|
+|tm\_sec|Segundos|
+|tm\_min|Minuto|
+|tm\_hour|Horas|
+|tm\_mday|Dia do mês|
+|tm\_mon|Mês|
+|tm\_year|Ano|
+|tm\_wday|Dia da semana|
+|tm\_yday|Dia do ano|
+|tm\_isdst|Fuso horário|
 
 ### <a name="time.today">func time.today</a> ###
 ```
