@@ -17,17 +17,19 @@ Para utilizar quaisquer bibliotecas é necessário configurar previamente o  amb
 
 **Configurando**
 
+É necessário realizar o download do projeto:
+
 ```
 $ git clone git@github.com:shellscriptx/bashsrc.git
 ```
 
-Após realizar o download copie a pasta do projeto para o diretório de sua  preferência.
+Após o download copie a pasta do projeto para o diretório de sua preferência.
 
 Por padrão utilize o ‘$HOME’ do seu usuário.
 ```
 $ cp -r bashsrc/ ~
 ```
-Defina  as  variáveis de ambiente inserindo no final do arquivo ~/.bashrc ou ~/.profile
+Defina  as  variáveis de ambiente inserindo-as no arquivo `~/.bashrc` ou `~/.profile`
 as linhas abaixo:
 ```
 export BASHSRC_PATH=$HOME/bashsrc
