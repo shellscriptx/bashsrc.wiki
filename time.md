@@ -387,3 +387,17 @@ Código de formato:
 %j - dia do ano (001...366)
 %w - dia da semana (1..7)
 %z - fuso horário.
+```
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source time.sh
+
+time.format "Hora atual: %H:%M:%S" $(time.time)
+```
+**Saída:**
+```
+Hora atual: 16:12:42
+```
