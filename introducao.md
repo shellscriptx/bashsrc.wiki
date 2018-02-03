@@ -1,12 +1,8 @@
 #### Funções
 
-A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a
-nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a que pertence (exceto
-builtin.sh).
+A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a que pertence (exceto builtin.sh).
 
-O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumen‐
-tos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando
-uma mensagem de erro caso seja omitido ou inválido.
+O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
@@ -22,8 +18,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 |__ Identificador válido da função.
 ```
 
-O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos
-posicionais passados na chamada da função, são eles:
+O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, são eles:
 ```
 int        - Inteiro com sinal
 uint       - Inteiro sem sinal
