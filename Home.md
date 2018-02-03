@@ -59,8 +59,8 @@ Juliano Santos [SHAMAN]
 
 **Comunidade**
 
-[Telegram (grupo)](t.me/shellscript_x)
+[Telegram (grupo)](https://t.me/shellscript_x)
 
-[Facebook (fanpage)](fb.com/shellscriptx)
+[Facebook (fanpage)](https://fb.com/shellscriptx)
 
-[Facebook (grupo)](fb.com/groups/1849108781988115)
+[Facebook (grupo)](https://fb.com/groups/1849108781988115)
