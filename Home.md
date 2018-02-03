@@ -25,7 +25,7 @@ $ git clone git@github.com:shellscriptx/bashsrc.git
 
 Após o download copie a pasta do projeto para o diretório de sua preferência.
 
-Por padrão utilize o ‘$HOME’ do seu usuário.
+Por padrão utilize o `$HOME` do seu usuário.
 ```
 $ cp -r bashsrc/ ~
 ```
