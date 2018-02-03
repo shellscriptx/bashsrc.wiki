@@ -61,30 +61,18 @@ func time.today => [str]
 
 Retorna uma representação da data e hora atual.
 
-
 ### <a name="time.gmtime">func time.gmtime</a> ###
 ```
 func time.gmtime <[st_time]struct> <[uint]seconds>
 ```
 
-Salva em 'datetime' a estrutura data e hora convertidos
-a partir do tempo em segundos especificado em 'seconds'.
+Salva em 'struct' a data e hora convertidos a partir do tempo em segundos especificado em 'seconds'.
 
-Membros da estrutura:
+**Exemplo:**
 
-tm_sec    - Segundos (0-60)
-tm_min    - Minutos (0-59)
-tm_hour   - Horas	(0-23)
-tm_mday   - Dia do mês (1-31)
-tm_mon    - Mês (1-12)
-tm_year   - Ano (1900)
-tm_wday   - Dia da semana (0-6, domingo = 0)
-tm_yday   - Dia do ano (0-365)
-tm_isdst  - Fuso horário
-
-Exemplo:
-
+```
 #!/bin/bash
+
 source time.sh
 
 # Salva em 'dt' a hora atual.
