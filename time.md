@@ -336,3 +336,27 @@ Códigos de formato:
 %w - dia da semana (1..7)
 %z - fuso horário.
 ```
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source struct.sh
+source time.sh
+
+var hora struct_t
+
+# Define o tipo 'st_time' para estrutura 'hora'.
+hora.__typedef__ st_time
+
+# Salva a hora atual.
+time.gmtime hora $(time.time)
+
+# Exibe o texto interpretando as flags de formatação data/hora.
+time.strftime hora "São exatamente %H:%M:%S do dia %d de %B de %Y"
+```
+
+**Saída:**
+```
+São exatamente 12:03:37 do dia 03 de February de 2018
+```
