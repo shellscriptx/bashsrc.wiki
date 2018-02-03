@@ -366,7 +366,7 @@ São exatamente 12:03:37 do dia 03 de February de 2018
 ```
 func time.format <[str]format> <[uint]seconds> => [str]
 ```
-Converte o tempo em segundos para o formato de data e hora padrão, substituindo os códigos de formatação contidas no texto.
+Retorna uma string substituindo os códigos de formatação contidos em 'format' pela data e hora padrão convertidos de 'seconds'.
 
 ```
 Código de formato:
