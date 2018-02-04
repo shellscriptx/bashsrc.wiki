@@ -1,6 +1,6 @@
 #### Funções
 
-A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a que pertence (exceto builtin.sh).
+A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a qual pertence (exceto `builtin.sh`).
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
