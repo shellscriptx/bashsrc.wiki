@@ -6,7 +6,7 @@ Implementa estrutura de dados.
 
 A implementação de dados do tipo `struct_t` ocorre de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e que fazem referência a um map do objeto implementado, acessando o valor armazenado.
 
-O objeto `struct_t` se torna um tipo que pode ser implementado por outro objeto, cuja nomenclatura precisa conter o sufixo `_t` ou `_T` na sua implementação.
+O objeto `struct_t` se torna um tipo que pode ser implementado por outro objeto, cuja nomenclatura precisa conter o sufixo `_t` ou `_T`.
 
 **Exemplo:**
 
@@ -22,6 +22,7 @@ var nome struct_t
 var nome_ struct_t
 
 ```
+> Obs: Se o objeto implementado por `struct_t` for um tipo já existe, uma mensagem de erro é retornada.
 
 O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`.
 
