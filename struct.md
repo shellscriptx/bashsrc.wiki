@@ -177,10 +177,13 @@ Criando uma estrutura 'user' para armazenar as informações do usuário.
 source struct.sh
 
 # Implementa 'user' com o tipo 'struct_t'.
-var user struct_t
+var user_t struct_t
 
 # Adicionando os membros da estrutura.
-user.__add__ name username home
+user_t.__add__ name username home
+
+# Implementa 'user' 
+var user user_t
 
 # Atribuindo os valores de cada membro.
 user.name = 'Juliano'
@@ -203,144 +206,14 @@ home: /home/shaman
 ```
 func struct.__members__ <[struct_t]name> => [str]
 ```
-
 Lista os membros da estrutura.
-
-
-### <a name="struct.\_\_copy\_\_">func struct.\_\_copy\_\_</a> ###
-```
-func struct.__copy__ <[struct_t]src> <[struct_t]dest>
-```
-
-Copia os membros e valores da estrutura 'src' para 'dest'.
-
-Não altera o `handle` da estrutura 'dest'.
-
-**Exemplo:**
-
-```
-#!/bin/bash
-
-source struct.sh
-
-# Implementa 't1' e 't2' com o tipo 'struct_t'.
-var t1 t2 struct_t
-
-# Adiciona os membros de 't1'.
-t1.__add__ hora minuto segundo
-
-# Define a hora da estrutura
-t1.hora = 12
-t1.minuto = 10
-t1.segundo = 45
-
-# Copia os membros e os valores da estrutura 't1' para 't2'.
-t1.__copy__ t2
-
-# Exibe os valores de ambas estruturas.
-echo "t1 -> $(t1.hora):$(t1.minuto):$(t1.segundo)"
-echo "t2 -> $(t2.hora):$(t2.minuto):$(t2.segundo)"
-
-```
-**Saída:**
-```
-t1 -> 12:10:45
-t2 -> 12:10:45
-```
 
 ### <a name="struct.\_\_len\_\_">func struct.\_\_len\_\_</a> ###
 ```
 func struct.__len__ <[struct_t]name> => [uint]
 ```
-
 Retorna o total de membros contidos na estrutura 'name'.
 
-
-### <a name="struct.\_\_values\_\_">func struct.\_\_values\_\_</a> ###
-```
-func struct.__values__ <[struct_t]name> => [str]
-```
-
-Retorna uma lista iterável contendo os valores de cada membro da estrutura.
-
-
-### <a name="struct.\_\_items\_\_">func struct.\_\_items\_\_</a> ###
-```
-func struct.__items__ <[struct_t]name> => [uint|str|str]
-```
-
-Retorna uma lista iterável com o tamanho, membro e valor da estrutura.
-
-**Exemplo:**
-```
-#!/bin/bash
-
-source struct.sh
-
-# Implementa estrutura do dia da semana.
-var ds struct_t
-
-# Membros
-ds.__add__ seg ter qua qui sex sab dom
-
-ds.seg = 'Segunda-feira'
-ds.ter = 'Terça-feira'
-ds.qua = 'Quarta-feira'
-ds.qui = 'Quinta-feira'
-ds.sex = 'Sexta-feira'
-ds.sab = 'Sábado'
-ds.dom = 'Domingo'
-
-# Exibe os atributos de cada membro
-ds.__items__
-```
-**Saída:**
-```
-13|ds.seg|Segunda-feira
-11|ds.ter|Terça-feira
-12|ds.qua|Quarta-feira
-12|ds.qui|Quinta-feira
-11|ds.sex|Sexta-feira
-6|ds.sab|Sábado
-7|ds.dom|Domingo
-```
-
-### <a name="struct.\_\_handle\_\_">func struct.\_\_handle\_\_</a> ###
-```
-func struct.__handle__ <[struct_t]name> => [str]
-```
-
-Retorna o `handle` da estrutura.
-
-O `handle` especifica a composição de membros em uma estrutura. 
-
-**Exemplo:**
-```
-#!/bin/bash
-
-source struct.sh
-source time.sh
-
-# Implementa estrutura do dia da semana.
-var ds struct_t
-
-echo "Tipo: $(ds.__type__)"
-echo "Handle: $(ds.__handle__)"
-echo ---
-
-# Altera o handle de 'ds' para 'st_time' herdando seus membros.
-ds.__typedef__ st_time
-
-echo "Tipo: $(ds.__type__)"
-echo "Handle: $(ds.__handle__)"
-```
-**Saída:**
-```
-Tipo: struct_t
-Handle: ds
----
-Tipo: struct_t
-Handle: st_time
 ```
 ### <a name="struct.\_\_type\_\_">func struct.\_\_type\_\_</a> ###
 ```
