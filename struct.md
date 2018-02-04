@@ -6,7 +6,9 @@ Implementa estrutura de dados.
 
 A implementação de dados do tipo `struct_t` ocorre de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e que fazem referência a um map do objeto implementado, acessando o valor armazenado.
 
-O objeto `struct_t` se torna um tipo que pode ser implementado por outro objeto, cuja nomenclatura precisa conter o sufixo `_t` ou `_T`.
+Todas as estruturas implementadas são **globais**, ou seja, os valores dos membros podem ser acessados e alterados em qualquer parte do script.
+
+O objeto `struct_t` se torna um tipo que pode ser implementado por outro objeto, cuja nomenclatura precisa conter o sufixo `_t` ou `_T`. 
 
 **Exemplo:**
 
