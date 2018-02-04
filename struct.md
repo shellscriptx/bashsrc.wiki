@@ -91,74 +91,12 @@ cliente.local.cep = '11111-111'
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[struct.\_\_typedef\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__typedef__)|struct\_t|S.\_\_typedef\_\_|
-|[struct.\_\_readonly\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__readonly__)|struct\_t|S.\_\_readonly\_\_|
 |[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__add__)|struct\_t|S.\_\_add\_\_|
 |[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__members__)|struct\_t|S.\_\_members\_\_|
-|[struct.\_\_copy\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__copy__)|struct\_t|S.\_\_copy\_\_|
 |[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__len__)|struct\_t|S.\_\_len\_\_|
-|[struct.\_\_values\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__values__)|struct\_t|S.\_\_values\_\_|
-|[struct.\_\_items\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__items__)|struct\_t|S.\_\_items\_\_|
-|[struct.\_\_handle\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__handle__)|struct\_t|S.\_\_handle\_\_|
 |[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__type__)|struct\_t|S.\_\_type\_\_|
 
 > 'S' é o identificador da variável implementada.
-
-### <a name="struct.\_\_typedef\_\_">func struct.\_\_typedef\_\_</a> ###
-```
-func struct.__typedef__ <[struct_t]name> <[struct_t]type>
-```
-Define 'name' com o tipo da estrutura 'type', herdando seus `membros` e `handle`.
-
-Os membros herdados são inicializados com valor 'nulo'.
-
-**Exemplo:**
-```
-#!/bin/bash
-
-source time.sh
-source struct.sh
-
-# Implementa 'hora' com o tipo 'struct_t'
-var hora struct_t
-
-# Define a estrutura 'hora' como sendo do tipo 'st_time', herdando os membros do tipo.
-hora.__typedef__ st_time
-
-# Listando os membros da estrutura
-echo -n 'Tipo: ' 
-hora.__type__
-
-echo -n 'Handle: '
-hora.__handle__
-
-echo -e 'Membros:\n'
-hora.__members__
-```
-**Saída:**
-```
-Tipo: struct_t
-Handle: st_time
-Membros:
-
-hora.tm_mon
-hora.tm_mday
-hora.tm_hour
-hora.tm_min
-hora.tm_sec
-hora.tm_year
-hora.tm_yday
-hora.tm_wday
-hora.tm_isdst
-```
-
-
-### <a name="struct.\_\_readonly\_\_">func struct.\_\_readonly\_\_</a> ###
-```
-func struct.__readonly__ <[struct_t]name>
-```
-
-Define como somente-leitura os membros da estrutura. 
 
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
 ```
@@ -214,7 +152,6 @@ func struct.__len__ <[struct_t]name> => [uint]
 ```
 Retorna o total de membros contidos na estrutura 'name'.
 
-```
 ### <a name="struct.\_\_type\_\_">func struct.\_\_type\_\_</a> ###
 ```
 func struct.__type__ <[struct_t]name> => [str]
