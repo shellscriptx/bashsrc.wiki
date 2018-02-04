@@ -22,9 +22,9 @@ estrutura.membro = "valor"     # Atribuição.
 
 **Composição**
 
-A **composição de estruturas** é quando um membro é instanciado como um tipo 'struct_t', herdando os membros da estrutura especificada.
+A **composição de estruturas** é quando um membro é instanciado como um tipo `struct_t`, herdando os membros da estrutura especificada.
 
-Para realizar uma **composição** é necessário especificar o nome da estrutura precedida pelo caractere `*` (asterisco), passando o nome do membro que irá herdar os membros da estruturas.
+Para realizar uma **composição** é necessário especificar o nome da estrutura precedida pelo caractere `*` (asterisco), passando o nome do membro que irá herdar os membros da estrutura.
 
 **Protótipo:**
 ```
@@ -42,38 +42,46 @@ estrutura1.membro2.estrutura3_membro
 ```
 #!/bin/bash
 
+source builtin.sh
 source struct.sh
 
-# Implementa as estruturas.
-var endereco struct_t
-var info struct_t
-var cliente struct_t
+# Implementa as estruturas
+var cliente_t local_t info_t struct_t
 
-endereco.__add__    cidade \
-                    bairro \
-                    cep
+# info_t
+info_t.__add__  sexo \
+                cor \
+                civil
 
-info.__add__ sexo \
-             idade
+# local_t
+local_t.__add__ endereco \
+                cidade \
+                cep
 
-# Adiciona os membros realizando a composição das estruturas: 'endereco' e 'info'
-cliente.__add__ nome \
-                sobrenome \
-                struct_t endereco \
-                struct_t info
+# client_t
+# Compõe as estruturas local_t e info_t.
+cliente_t.__add__   nome \
+                    sobrenome \
+                    idade \
+                    *local_t local \
+                    *info_t info
 
-# Listando os membros da estrutura
-cliente.__members__
-```
-**Saída:**
-```
-cliente.nome
-cliente.sobrenome
-cliente.endereco.cidade
-cliente.endereco.bairro
-cliente.endereco.cep
-cliente.info.sexo
-cliente.info.idade
+
+# Implementa 'cliente' com o tipo 'client_t'
+var cliente cliente_t
+
+# Atribuindo valores
+cliente.nome = 'Vanessa'
+cliente.sobrenome = 'Oliveira'
+cliente.idade = '42'
+
+cliente.info.sexo = 'Solteira'
+cliente.info.cor = 'Parda'
+cliente.info.civil = 'Solteira'
+
+cliente.local.endereco = 'Rua imaginária N 000 Apt -1'
+cliente.local.cidade = 'Aiuruoca'
+cliente.local.cep = '11111-111'
 ```
  
 ***
