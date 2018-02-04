@@ -75,7 +75,7 @@ cliente.nome = 'Vanessa'
 cliente.sobrenome = 'Oliveira'
 cliente.idade = '42'
 
-cliente.info.sexo = 'Solteira'
+cliente.info.sexo = 'Feminino'
 cliente.info.cor = 'Parda'
 cliente.info.civil = 'Solteira'
 
