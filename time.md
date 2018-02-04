@@ -7,7 +7,7 @@ Implementa funções para chamada de data e hora do sistema.
 ***
 |Estrutura|
 |-|
-|[st\_time](https://github.com/shellscriptx/bashsrc/wiki/time#struct-st\_time)|
+|[time\_t](https://github.com/shellscriptx/bashsrc/wiki/time#struct-time\_t)|
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -41,7 +41,7 @@ Implementa funções para chamada de data e hora do sistema.
 |[time.strftime](https://github.com/shellscriptx/bashsrc/wiki/time#time.strftime)|-|-|
 |[time.format](https://github.com/shellscriptx/bashsrc/wiki/time#time.format)|-|-|
 
-### <a name="st\_time">struct st_time</a> ###
+### <a name="time\_t">struct time_t</a> ###
 
 |membro|Descrição|
 |-|-|
@@ -64,7 +64,7 @@ Retorna uma representação da data e hora atual.
 
 ### <a name="time.gmtime">func time.gmtime</a> ###
 ```
-func time.gmtime <[st_time]struct> <[uint]seconds>
+func time.gmtime <[time_t]struct> <[uint]seconds>
 ```
 
 Salva em 'struct' a data e hora convertidos a partir do tempo em segundos especificado em 'seconds'.
@@ -79,8 +79,8 @@ source time.sh
 
 var hora struct_t
 
-# Define o tipo 'st_time' para estrutura 'hora'.
-hora.__typedef__ st_time
+# Define o tipo 'time_t' para estrutura 'hora'.
+hora.__typedef__ time_t
 
 # Salva a hora atual.
 time.gmtime hora $(time.time)
@@ -99,17 +99,17 @@ Segundos: 12
 
 ### <a name="time.mtime">func time.mtime</a> ###
 ```
-func time.mtime <[st_time]struct>
+func time.mtime <[time_t]struct>
 ```
 
 Converte a hora atual para 'struct'.
 
 ### <a name="time.localtime">func time.localtime</a> ###
 ```
-func time.localtime <[st_time]struct> <[uint]seconds>
+func time.localtime <[time_t]struct> <[uint]seconds>
 ```
 
-Converte o tempo em segundos para uma estrutura 'st_time'.
+Converte o tempo em segundos para uma estrutura 'time_t'.
 
 ### <a name="time.tznames">func time.tznames</a> ###
 ```
@@ -296,27 +296,27 @@ Restaura o fuso horário padrão do sistema.
 
 ### <a name="time.asctime">func time.asctime</a> ###
 ```
-func time.asctime <[st_time]struct> => [str]
+func time.asctime <[time_t]struct> => [str]
 ```
 
-Converte a estrutura 'st_time' para string.
+Converte a estrutura 'time_t' para string.
 
 
 ### <a name="time.isvalid">func time.isvalid</a> ###
 ```
-func time.isvalid <[st_time]struct> => [bool]
+func time.isvalid <[time_t]struct> => [bool]
 ```
 
-Retorna 'true' se a data e hora contida na estrutura 'st_time' é valida, caso
+Retorna 'true' se a data e hora contida na estrutura 'time_t' é valida, caso
 contrário retorna 'false'.
 
 
 ### <a name="time.strftime">func time.strftime</a> ###
 ```
-func time.strftime <[st_time]struct> <[str]format> => [str]
+func time.strftime <[time_t]struct> <[str]format> => [str]
 ```
 
-Converte a estrutura 'st_time' para o formato especificado em 'format'.
+Converte a estrutura 'time_t' para o formato especificado em 'format'.
 
 Códigos de formato:
 ```
@@ -347,8 +347,8 @@ source time.sh
 
 var hora struct_t
 
-# Define o tipo 'st_time' para estrutura 'hora'.
-hora.__typedef__ st_time
+# Define o tipo 'time_t' para estrutura 'hora'.
+hora.__typedef__ time_t
 
 # Salva a hora atual.
 time.gmtime hora $(time.time)
