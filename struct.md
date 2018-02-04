@@ -22,7 +22,7 @@ var nome struct_t
 var nome_ struct_t
 
 ```
-> Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` já existir.
+> Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
 
 O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`.
 
