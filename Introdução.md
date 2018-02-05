@@ -156,7 +156,7 @@ A ordem dos argumentos posicionais é obrigatória assim como o total de argumen
                           Total de argumentos: 4
                      _______________|_________________
                     |                                 |
-    Função         $1         $2         $3          $4  --->  Argumentos posicionais
+    Função         $1         $2         $3          $4  ->  Argumentos posicionais
       |             |          |          |           |           
 string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
                                                                   |
