@@ -1,17 +1,13 @@
 ### bashsrc 1.0.0
 
-O  bashsrc  é  um  projeto open source distribuído em uma coleção de bibliotecas desenvolvidas em shell script contendo um conjunto de funções úteis que  oferece  ao  desenvolvedor um estilo de programação funcional com implementação de tipos. 
+O  **bashsrc**  é  um  projeto open source distribuído em uma coleção de bibliotecas desenvolvidas em shell script contendo um conjunto de funções úteis que  oferece  ao  desenvolvedor um estilo de programação funcional com implementação de tipos. 
 
-O foco principal é a compatibilidade com o interpretador de comandos BASH 4.3.0 (ou superior), cuja  funções
-são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evitando a utilização de dependências de pacotes externos que geram ‘coprocs’ durante a execução.
-
-Porém  alguns  critérios  serão levados em consideração para tal aplicação: _desempenho, viabilidade, compatibilidade, distribuição da  dependência_ entre outros, ficando  de responsabilidade do desenvolvedor verificar e reportar tais dependências se houverem.
+O foco principal é a compatibilidade com o interpretador de comandos **BASH 4.3.0 (ou superior)**, cuja  funções
+são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evitando a utilização de dependências de pacotes externos que geram ‘coprocs’ durante a execução. Porém  alguns  critérios  serão levados em consideração para tal aplicação: _desempenho, viabilidade, compatibilidade, distribuição da  dependência_ entre outros, ficando  de responsabilidade do desenvolvedor verificar e reportar tais dependências se houverem.
 
 **Documentação**
 
-A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando, distribuída junto ao  projeto.
-
-No  momento a documentação oficial está em construção e reformulação e também disponível no github.
+A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando e distribuída junto ao  projeto.
 
 **Ambiente**
 
@@ -51,16 +47,16 @@ $ . ~/.profile
 
 **Reportando falhas**
 
-E-mail: shellscriptx@gmail.com
+* E-mail: shellscriptx@gmail.com
 
 **Autor**
 
-Juliano Santos [SHAMAN]
+* Juliano Santos [SHAMAN]
 
 **Comunidade**
 
-[Telegram (grupo)](https://t.me/shellscript_x)
+* [Telegram (grupo)](https://t.me/shellscript_x)
 
-[Facebook (fanpage)](https://fb.com/shellscriptx)
+* [Facebook (fanpage)](https://fb.com/shellscriptx)
 
-[Facebook (grupo)](https://fb.com/groups/1849108781988115)
+* [Facebook (grupo)](https://fb.com/groups/1849108781988115)
