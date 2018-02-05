@@ -168,19 +168,22 @@ string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
 
 **Exemplo:**
 
-Usando a função `string.len` para calcular o comprimento de uma string.
+Utilizando a função acima para realizar a substituição de uma string por outra em uma expressão.
 
 ```
 #!/bin/bash
 
 source string.sh
 
-string.len 'Programar em shell script é vida.'
+string.replace 'Programar em [linguagem] é vida.' 'linguagem' 'shell script' 1
 ```
 **Saída:**
 ```
-33
+Programar em [shell script] é vida.
 ```
+
+> Obs: use aspas duplas `"` caso precise expandir o valor de uma variável.
+
 ### Flag types (var, array, map, func e tipos_t)
 
 Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
