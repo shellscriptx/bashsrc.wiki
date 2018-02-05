@@ -1,4 +1,4 @@
-O **bashsrc** fornece um estilo de programação funcional, semelhante ao cenário **C-like**, porém com implementação genérica de tipos e métodos,  sem perder o estilo da programação pipe line padrão do **shell**.
+O **bashsrc** fornece um estilo de programação funcional semelhante ao cenário **C-like**, porém com implementação genérica de tipos e métodos, sem perder o estilo da programação pipe line padrão do **shell**.
 
 O texto a seguir é um guia rápido e introdutório para utilização dos recursos da ferramenta e suas funções.
 
@@ -145,6 +145,42 @@ str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 Iguais
 ```
 
+### Utilizando uma função:
+
+Cada função possui um identificador exclusivo composto pelo sufixo da biblioteca a qual pertence (se disponível) e que deve ser chamada com os argumentos posicionais dos tipos pré-estabelecidos por seu protótipo de declaração. 
+
+A ordem dos argumentos posicionais é obrigatória assim como o total de argumentos suportados pela função.
+
+**Protótipo:**
+```
+                          Total de argumentos: 4
+                     _______________|_________________
+                    |                                 |
+    Função         $1         $2         $3          $4  --->  Argumentos posicionais
+      |             |          |          |           |           
+string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
+                                                                  |
+                                                            Tipo do retorno
+
+```
+
+É recomendável a utilização das aspas duplas `"` ou simples `'` na passagem dos argumentos para evitar que informações vazem para os demais argumentos posicionais.
+
+**Exemplo:**
+
+Usando a função `string.len` para calcular o comprimento de uma string.
+
+```
+#!/bin/bash
+
+source string.sh
+
+string.len 'Programar em shell script é vida.'
+```
+**Saída:**
+```
+33
+```
 ### Flag types (var, array, map, func e tipos_t)
 
 Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
