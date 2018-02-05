@@ -177,16 +177,17 @@ Considere o protótipo da função `map.list` que lista as chaves e valores do `
 func map.list <[map]name> => [key|object]
 ```
 
-**Incorreto:**
+**Código:**
 ```
+/* INCORRETO */
 # Não é um tipo 'map'
 meu_map=''
 
 map.list meu_map
 
-```
-**Correto:**
-```
+---
+
+/* CORRETO */
 # Map
 declare -A meu_map=()
 
@@ -197,7 +198,32 @@ map.list meu_map
 
 Um `map` é um **array associativo** que possui uma estrutura de dados composta por um conjunto de elementos referenciados por uma chave ou valor. As chaves podem ser definas pelo usuário e armazenadas na estrutura.
 
+Para declarar um array associativo utilize os comandos `local` ou `declare` com parâmetro `-A` seguido pelo identificador da variável.
 
+```
+local -A var=()
+declare -A var=()
+```
+
+> Consulte a documentação para mais detalhes: `help declare` ou `help local`.
+
+### Array
+
+Array é uma estrutura de dados que armazena uma coleção de elementos que são referenciados por um índice, conhecida como **array indexado**.
+
+Para declara um array indexado utilize os comandos `local` ou `declare` com o parâmetro `-a` seguido pelo identificador da variável.
+
+```
+local -a var=()
+declare -a var=()
+```
+
+Uma variável também pode ser considerada como uma `array indexado` pois pode ser referenciada diretamente sem uma declaração explicita.
+
+```
+var=(item1 item2 ...)
+var[10]='item10'
+```
 
 ### Biblioteca builtin.sh
 
