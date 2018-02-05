@@ -167,6 +167,38 @@ swap $var1 $var2
 swap var1 var2
 ```
 
+Funções com argumentos do tipo `array` ou `map` precisam ser previamente instanciadas antes passá-las na função.
+
+**Exemplo:**
+
+Considere o protótipo da função `map.list` que lista as chaves e valores do `map` especificado em `name`.
+
+```
+func map.list <[map]name> => [key|object]
+```
+
+**Incorreto:**
+```
+# Não é um tipo 'map'
+meu_map=''
+
+map.list meu_map
+
+```
+**Correto:**
+```
+# Map
+declare -A meu_map=()
+
+map.list meu_map
+```
+
+### Map
+
+Um `map` é um **array associativo** que possui uma estrutura de dados composta por um conjunto de elementos referenciados por uma chave ou valor. As chaves podem ser definas pelo usuário e armazenadas na estrutura.
+
+
+
 ### Biblioteca builtin.sh
 
 O  'bashsrc' dispõe de uma biblioteca padrão chamada 'builtin.sh' que é carregada automaticamente pelas demais bibliotecas quando importadas,  caso  contrário  é  necessário importá-la  manual. A diferenciar dos outros sources a nomenclatura de suas funções não possui uma composição 'source.function', sendo chamadas utilizando  apenas  o  nome  da função. Somente na consulta da documentação o prefixo é requerido.
