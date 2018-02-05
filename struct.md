@@ -1,5 +1,10 @@
-**Source:** [struct.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/struct.sh)
+### Biblioteca: [struct.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/struct.sh)
 ***
+### Descrição:
+
+Implementa estrutura de dados.
+***
+### Funções/Tipos:
 
 |Tipo|
 |-|
@@ -15,9 +20,7 @@
 > 'S' é o identificador da variável implementada.
 ***
 
-**Descrição:**
-
-Implementa estrutura de dados.
+### Sinopse:
 
 A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e referenciadas em um `map` do objeto implementado para leitura e escrita.
 
@@ -141,9 +144,8 @@ cliente.info.civil = 'Solteira'
 cliente.local.endereco = 'Rua imaginária N 000 Apt -1'
 cliente.local.cidade = 'Aiuruoca'
 cliente.local.cep = '11111-111'
+***
 ```
- 
-
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
 ```
 func struct.__add__ <[struct_t]name> <[str]member> ...
