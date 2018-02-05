@@ -1,6 +1,6 @@
-#### bashsrc (Utilitário)
+### bashsrc (Utilitário)
 
-Desenvolvida em shell script, o ‘bashsrc’ é um utilitário para consulta rápida de documentações  via  linha de comando, cuja opções podem ser facilmente acessadas através do comando:
+Desenvolvido em shell script, o utilitário para consulta rápida de documentações via linha de comando, cuja opções podem ser facilmente acessadas através do comando:
 
 ```
 $ bashsrc --help
