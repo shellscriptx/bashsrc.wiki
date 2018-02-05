@@ -173,6 +173,7 @@ Um `map` é um **array associativo** que possui uma estrutura de dados composta 
 
 Para declarar um array associativo utilize os comandos `local` ou `declare` com parâmetro `-A` seguido pelo identificador da variável.
 
+**Exemplo:**
 ```
 local -A var=()
 declare -A var=()
@@ -186,6 +187,7 @@ Array é uma estrutura de dados que armazena uma coleção de elementos que são
 
 Para declara um array indexado utilize os comandos `local` ou `declare` com o parâmetro `-a` seguido pelo identificador da variável.
 
+**Exemplo:**
 ```
 local -a var=()
 declare -a var=()
