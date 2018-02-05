@@ -1,10 +1,12 @@
-**Source:** [rand.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/rand.sh)
+### Biblioteca: [rand.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/rand.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para geração de números pseudo aleatórios.
 
 ***
+### Funções/Tipos:
+
 |Type|
 |-|
 |arand_t|
@@ -21,7 +23,7 @@ Implementa funções para geração de números pseudo aleatórios.
 |[rand.cchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.cchoice)|srand_t|S.cchoice|
 |[rand.wchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.wchoice)|srand_t|S.wchoice|
 |[rand.mchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.mchoice)|mrand_t|S.mchoice|
-
+***
 ### <a name="rand.range">func rand.range</a> ###
 ```
 func rand.range <[int]min> <[int]max> => [int]
@@ -69,6 +71,7 @@ func rand.cchoice <[str]exp> => [str]
 ```
 
 Retorna aleatóriamente um caractere da sequência contida em 'exp'.
+
 Se 'exp' for uma lista iterável, retorna um caractere de cada elemento.
 
 
