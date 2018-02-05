@@ -156,15 +156,15 @@ func swap <[var]name1> <[var]name2>
 **Código:**
 ```
 # Variáveis
-valor1=10
-valor2=20
+var1=10
+var2=20
 
 # Passando argumentos
 // * INCORRETO * //
-swap $valor1 $valor2
+swap $var1 $var2
 
 // * CORRETO * //
-swap valor1 valor2
+swap var1 var2
 ```
 
 **Importando sources**
