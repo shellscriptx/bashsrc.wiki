@@ -16,3 +16,5 @@
      * [time.sh](https://github.com/shellscriptx/bashsrc/wiki/time)
      * [getopt.sh](https://github.com/shellscriptx/bashsrc/wiki/getopt)
      * [sort.sh](https://github.com/shellscriptx/bashsrc/wiki/sort)
+* Tipos
+     * [builtin_t](https://github.com/shellscriptx/bashsrc/wiki/builtin#fun%C3%A7%C3%B5estipos)
