@@ -4,7 +4,6 @@ O texto a seguir é um guia rápido e introdutório para utilização dos recurs
 
 ### Importando biblioteca
 
-
 Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome da biblioteca.
 
 **Exemplo:**
@@ -210,6 +209,15 @@ echo "$reverso"
 **Saída:**
 ```
 xuniL esu ,ervil ajeS
+```
+
+**Empilhamento:**
+
+O empilhamento é um conjunto de funções cujo o valor de retorno é tratado pela função externa subsequente.
+
+**Protótipo:**
+```
+funcao1 "$(função2 "$(função 3)")"
 ```
 
 **Flag types (var, array, map, func e tipos_t)**
