@@ -1,9 +1,11 @@
-**Source:** [getopt.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/getopt.sh)
+### Biblioteca: [getopt.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/getopt.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para tratamento de argumentos na chamada de funções.
 ***
+### Funções/Tipos:
+
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[getopt.parse](https://github.com/shellscriptx/bashsrc/wiki/getopt#getopt.parse)|-|-|
@@ -14,7 +16,7 @@ Implementa funções para tratamento de argumentos na chamada de funções.
 |[getopt.type](https://github.com/shellscriptx/bashsrc/wiki/getopt#getopt.type)|-|-|
 |[getopt.flag](https://github.com/shellscriptx/bashsrc/wiki/getopt#getopt.flag)|-|-|
 |[getopt.params](https://github.com/shellscriptx/bashsrc/wiki/getopt#getopt.params)|-|-|
-
+***
 ### <a name="getopt.parse">func getopt.parse</a> ###
 ```
 func getopt.parse <[uint]nargs> <[str]name:type:flag:$N> ... ${@:nargs+1} -> [bool]
