@@ -1,4 +1,9 @@
+O **bashsrc** fornece um estilo de programação funcional, semelhante ao cenário **C-like**, porém com implementação genérica de tipos e métodos,  sem perder o estilo da programação pipe line padrão do **shell**.
+
+O texto a seguir é um guia rápido e introdutório para utilização dos recursos da ferramenta e suas funções.
+
 ### Importando biblioteca
+
 
 Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome da biblioteca.
 
