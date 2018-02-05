@@ -1,4 +1,23 @@
-#### Funções
+### Importando biblioteca
+
+Para utilizar os recursos de uma biblioteca é necessário importá-la para o seu projeto por meio do comando `source` ou `.` seguido pelo nome da biblioteca.
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source biblioteca.sh
+```
+ou
+```
+#!/bin/bash
+
+. biblioteca.sh
+```
+
+A importação carrega na memória as funções, tipos e variáveis declaradas, disponibilizando-as em todo o projeto onde foram importadas.
+
+### Funções
 
 A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a qual pertence (exceto `builtin.sh`).
 
