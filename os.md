@@ -1,10 +1,12 @@
-**Source:** [os.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/os.sh)
+### Biblioteca: [os.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/os.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para operações no sistema operacional.
 
 ***
+### Funções/Tipos:
+
 |Tipo|
 |-|
 |file_t|
@@ -55,7 +57,7 @@ Implementa funções para operações no sistema operacional.
 |[os.file.rewind](https://github.com/shellscriptx/bashsrc/wiki/os#os.file.rewind)|file_t|S.rewind|
 |[os.file.seek](https://github.com/shellscriptx/bashsrc/wiki/os#os.file.seek)|file_t|S.seek|
 > 'S' é o identificador da variável implementada.
-
+***
 ### <a name="os.chdir">func os.chdir</a> ###
 ```
 func os.chdir <[str]dir> => [bool]
