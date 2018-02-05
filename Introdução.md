@@ -23,7 +23,7 @@ A biblioteca contém um conjunto de funções que  realizam  tarefas  especifica
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
-**Protótipo:**
+### Protótipo:
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |        |     |                  |       |
@@ -33,64 +33,64 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |        |     |
   |        |     |__ Nome do argumento posicional.
   |        |
-  |        |__ Tipo do dado suportado pelo argumento.
+  |        |__ Tipo do dado suportado pelo argumento (Flag type).
   |
   |__ Identificador válido da função.
 ```
 
-O 'bashsrc' utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`. são eles:
-```
-uint     - Inteiro sem sinal. 
-int      - Inteiro com sinal. 
-zone     - Fuso horário. 
-char     - Caractere único. 
-str      - Uma cadeia de caracteres. 
-bool     - Booleano (true ou false). 
-var      - Identificador de uma variável válida. 
-array    - Array indexado. 
-map      - Array associativo. 
-funcname - Nomenclatura de função válida. 
-func     - Identificador de uma função válida. 
-bin      - Número binário (base 2). 
-hex      - Número hexadecimal (base 16). 
-oct      - Número octal (base 8). 
-size     - Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...) 
-12h      - Hora no formato 12 horas. (HH:MM -> 1..12) 
-24h      - Hora no formato 24 horas. (HH:MM -> 0..23) 
-date     - Data no formato. (DD/MM/YYYY) 
-hour     - Hora. (0..23) 
-min      - Minutos. (0..59) 
-sec      - Segundos. (0..59) 
-mday     - Dia do mês. (1..31) 
-mon      - Dia da semana. (1..12) 
-year     - Ano. inteiro positivo com 4 ou mais dígitos.
-yday     - Dias do ano. (1..366) 
-wday     - Dias da semana. (1..7) 
-url      - Endereço web. (http https ftp smtp)://.... 
-email    - Endereço de email. 
-ipv4     - protocolo ipv4 (32 bits) 
-ipv6     - protocolo ipv6 (128 bits) 
-mac      - Endereço MAC Address (xx:xx:xx:xx:xx:xx) 
-slice    - Intervalo numérico. ([-]N:[-]N) 
-uslice   - Intervalo numérico positivo (N:N) 
-keyword  - Palavra chave que indica que 'type' tem que ser igual a 'name'. 
-dir      - Diretório válido. 
-file     - Arquivo padrão. 
-path     - Caminho válido. 
-fd       - Inteiro positivo que representa um descritor de arquivo. 
+O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`.
+
+|Flag type|Descrição|
+|-|-|
+|uint|Inteiro sem sinal.|
+|int|Inteiro com sinal.|
+|zone|Fuso horário.|
+|char|Caractere único.|
+|str|Uma cadeia de caracteres.|
+|bool|Booleano (true ou false).|
+|var|Identificador de uma variável válida.|
+|array|Array indexado.|
+|map|Array associativo.|
+|funcname|Nomenclatura de função válida.| 
+|func|Identificador de uma função válida.|
+|bin|Número binário. (base 2)|
+|hex|Número hexadecimal. (base 16)|
+|oct|Número octal (base 8).|
+|size|Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)|
+|12h|Hora no formato 12 horas. (HH:MM -> 1..12)|
+|24h|Hora no formato 24 horas. (HH:MM -> 0..23)|
+|date|Data no formato. (DD/MM/YYYY)|
+|hour|Hora. (0..23)|
+|min|Minutos. (0..59)|
+|sec|Segundos. (0..59)|
+|mday|Dia do mês. (1..31)|
+|mon|Dia da semana. (1..12)|
+|year|Ano. inteiro positivo com 4 ou mais dígitos.|
+|yday|Dias do ano. (1..366)|
+|wday||Dias da semana. (1..7)|
+|url|Endereço web. (http https ftp smtp)://....|
+|email|Endereço de email.\
+|ipv4|Protocolo ipv4. (32 bits)|
+|ipv6|Protocolo ipv6. (128 bits)|
+|mac|Endereço MAC Address. (xx:xx:xx:xx:xx:xx)|
+|slice|Intervalo numérico. ([-]N:[-]N)|
+|uslice|Intervalo numérico positivo (N:N)|
+|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
+|dir|Diretório válido.|
+|file|Arquivo padrão.|
+|path|Caminho válido.|
+|fd|Inteiro positivo que representa um descritor de arquivo.|
 ```
 
-#### Retorno [bool]
+Além da `Flag type` as funções também suportam tipos de objetos implementados que contém o sufixo `_t` ou `_T` em sua nomenclatura.
 
-Diferentemente  dos  demais  tipos  de  retorno,  o 'bool' não retorna explicitamente o
-valor, mas define o código de status da função após a execução, sendo '0'  (verdadeiro)
-ou  '!= 0' (falso) e que pode ser acessado através da variável '$?' ou validada direta‐
-mente em um bloco condicional 'if'.
+### Funções com retorno [bool]
+
+Diferentemente  dos  demais  tipos  de  retorno,  o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução, sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
 
 **Exemplo:**
 
-Utilizando a função 'str.compare' para comparar duas strings e que retorna '0' se forem
-iguais ou '1' para diferentes.
+Utilizando a função 'str.compare' para comparar duas strings e que retorna '0' se forem iguais ou '1' para diferentes.
 
 **Variável '$?'**
 ```
