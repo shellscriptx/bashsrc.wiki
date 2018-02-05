@@ -18,3 +18,5 @@
      * [sort.sh](https://github.com/shellscriptx/bashsrc/wiki/sort)
 * Tipos
      * [builtin_t](https://github.com/shellscriptx/bashsrc/wiki/builtin#fun%C3%A7%C3%B5estipos)
+     * [array_t](https://github.com/shellscriptx/bashsrc/wiki/array#fun%C3%A7%C3%B5estipos)
+     * [file_t](https://github.com/shellscriptx/bashsrc/wiki/os#fun%C3%A7%C3%B5estipos)
