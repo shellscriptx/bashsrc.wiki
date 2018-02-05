@@ -38,18 +38,14 @@ Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
 
 Se um ou mais grupos de captura estiverem presentes no padrão, é retornado
 
-uma lista de grupos no seguinte padrão:
-
-Exemplo: fullmatch|group1|group2|...
+uma lista de grupos no seguinte padrão: `fullmatch|group1|group2|...`
 
 ### <a name="regex.fullmatch">func regex.fullmatch</a> ###
 ```
 func regex.fullmatch <[str]pattern> <[str]exp> <[uint]flag> => [uint|uint|str]
 ```
 
-Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a
-
-string da ocorrência. 
+Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a string da ocorrência. 
 
 
 ### <a name="regex.match">func regex.match</a> ###
@@ -57,9 +53,7 @@ string da ocorrência.
 func regex.match <[str]pattern> <[str]exp> [uint]flag => [str]
 ```
 
-Aplica o padrão no inicio da string retornando a expressão se coincidir ou
-
-nulo se não for encontrado.
+Aplica o padrão no inicio da string retornando a expressão se coincidir ou nulo se não for encontrado.
 
 
 ### <a name="regex.search">func regex.search</a> ###
@@ -67,13 +61,9 @@ nulo se não for encontrado.
 func regex.search <[str]pattern> <[str]exp> <[uint]flag> => [uint|uint|str]
 ```
 
-Busca uma correspondência do padrão 'pattern' em 'exp', retornando o índice de
+Busca uma correspondência do padrão 'pattern' em 'exp', retornando o índice de intervalo do objeto da correspondência ou nulo se não houver.
 
-intervalo do objeto da correspondência ou nulo se não houver.
-
-A correspondência é retornada no seguinte padrão:
-
-start|end|match
+A correspondência é retornada no seguinte padrão: `start|end|match`
 
 
 ### <a name="regex.split">func regex.split</a> ###
@@ -81,12 +71,9 @@ start|end|match
 func regex.split <[str]pattern> <[str]exp> <[uint]flag> => [str]
 ```
 
-Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo
+Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes.
 
-as substrings resultantes.
-
-Exemplo: substring1|substring2|substring3|...
-
+Exemplo: `substring1|substring2|substring3|...`
 
 ### <a name="regex.ismatch">func regex.ismatch</a> ###
 ```
@@ -95,14 +82,12 @@ func regex.ismatch <[str]pattern> <[str]exp> <[uint]flag> => [bool]
 
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
-
 ### <a name="regex.groups">func regex.groups</a> ###
 ```
 func regex.groups <[str]pattern> <[str]exp> <[uint]flag> => [str]
 ```
 
 Retorna uma lista de grupos de captura se presentes no padrão.
-
 
 ### <a name="regex.fngroups">func regex.fngroups</a> ###
 ```
