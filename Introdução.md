@@ -140,18 +140,26 @@ str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 Iguais
 ```
 
-Argumentos (var, array, map e func)
+### Flag types (var, array, map, func e tipos_t)
 
-Os  argumentos  do  tipo  var, array, map ou func são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser informado  sem o caractere de expansão '$' (somente variáveis).
+Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
 
-Considere  o  protótipo  da função 'swap' abaixo que troca os valores entre variáveis e recebe dois argumentos do tipo var.
+**Exemplo:**
 
+Considere  o  protótipo  da função 'swap' que troca os valores entre variáveis e que recebe dois argumentos do tipo `var`.
+
+**Proótipo:**
 ```
 func swap <[var]name1> <[var]name2>
+```
 
+**Código:**
+```
+# Variáveis
 valor1=10
 valor2=20
 
+# Passando argumentos
 // * INCORRETO * //
 swap $valor1 $valor2
 
