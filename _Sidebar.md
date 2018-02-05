@@ -1,3 +1,17 @@
 * Inicio
      * [Home](https://github.com/shellscriptx/bashsrc/wiki/home)
      * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
+* Bibliotecas
+     * [builtin.sh](https://github.com/shellscriptx/bashsrc/wiki/builtin)
+     * [array.sh](https://github.com/shellscriptx/bashsrc/wiki/array)
+     * [map.sh](https://github.com/shellscriptx/bashsrc/wiki/map)
+     * [string.sh](https://github.com/shellscriptx/bashsrc/wiki/string)
+     * [filepath.sh](https://github.com/shellscriptx/bashsrc/wiki/filepath)
+     * [os.sh](https://github.com/shellscriptx/bashsrc/wiki/os)
+     * [regex.sh](https://github.com/shellscriptx/bashsrc/wiki/regex)
+     * [struct.sh](https://github.com/shellscriptx/bashsrc/wiki/struct)
+     * [user.sh](https://github.com/shellscriptx/bashsrc/wiki/user)
+     * [grp.sh](https://github.com/shellscriptx/bashsrc/wiki/grp)
+     * [time.sh](https://github.com/shellscriptx/bashsrc/wiki/time)
+     * [getopt.sh](https://github.com/shellscriptx/bashsrc/wiki/getopt)
+     * [sort.sh](https://github.com/shellscriptx/bashsrc/wiki/sort)
