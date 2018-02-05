@@ -1,10 +1,12 @@
-**Source:** [user.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/user.sh)
+### Biblioteca: [user.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/user.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para visualizar informações de usuários do sistema.
 
 ***
+### Funções/Tipos:
+
 |Tipo|
 |-|
 |user_t|
@@ -20,7 +22,7 @@ Implementa funções para visualizar informações de usuários do sistema.
 |[user.getallusers](https://github.com/shellscriptx/bashsrc/wiki/user#user.getallusers)|-|-|
 |[user.getuser](https://github.com/shellscriptx/bashsrc/wiki/user#user.getuser)|-|-|
 > 'S' é o identificador da variável implementada.
-
+***
 ### <a name="user.pass">func user.pass</a> ###
 ```
 func user.pass <[str]username> => [str]
