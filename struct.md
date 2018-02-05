@@ -44,6 +44,9 @@ st.membro1 = "1"
 st.membro2 = "2"
 st.membro3 = "3"
 ```
+
+**Leitura e gravação**
+
 O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`.
 
 |Por|Descrição|
