@@ -220,6 +220,25 @@ O empilhamento é um conjunto de funções cujo o valor de retorno é tratado pe
 funcao1 "$(função2 "$(função 3)")"
 ```
 
+**Exemplo:**
+```
+#!/bin/bash
+
+source string.sh
+
+# Texto
+texto='Seja livre, use <so>'
+
+# Converte o texto antes de realizar a substituição.
+string.replace "$(string.toupper "$texto")" "<SO>" "LINUX" 1
+```
+**Saída:**
+```
+SEJA LIVRE, USE LINUX
+```
+
+> Obs: a prioridade de expansão acontece de dentro para fora, ou seja, a expansão ocorre do sub-shell mais interno para o externo subsequente.
+
 **Flag types (var, array, map, func e tipos_t)**
 
 Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
