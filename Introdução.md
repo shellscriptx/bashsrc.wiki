@@ -92,6 +92,12 @@ Protótipo da função `os.open` que recebe como argumento um objeto do tipo `fi
 func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
 ```
 
+Outro exemplo é o protótipo da função `time.gmtime` que recebe uma estrutura que é implementada pelo tipo `time_t`.
+
+```
+func time.gmtime <[time_t]struct> <[uint]seconds>
+```
+
 ### Funções com retorno [bool]
 
 Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução; Sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
