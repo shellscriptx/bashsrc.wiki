@@ -1,5 +1,20 @@
 **Source:** [struct.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/struct.sh)
 ***
+
+|Tipo|
+|-|
+|struct_t|
+
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__add__)|struct\_t|S.\_\_add\_\_|
+|[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__members__)|struct\_t|S.\_\_members\_\_|
+|[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__len__)|struct\_t|S.\_\_len\_\_|
+|[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__type__)|struct\_t|S.\_\_type\_\_|
+
+> 'S' é o identificador da variável implementada.
+***
+
 **Descrição:**
 
 Implementa estrutura de dados.
@@ -128,19 +143,6 @@ cliente.local.cidade = 'Aiuruoca'
 cliente.local.cep = '11111-111'
 ```
  
-***
-|Tipo|
-|-|
-|struct_t|
-
-|Função|Tipo|Implementa 'S' com o método|
-|-|-|-|
-|[struct.\_\_add\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__add__)|struct\_t|S.\_\_add\_\_|
-|[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__members__)|struct\_t|S.\_\_members\_\_|
-|[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__len__)|struct\_t|S.\_\_len\_\_|
-|[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__type__)|struct\_t|S.\_\_type\_\_|
-
-> 'S' é o identificador da variável implementada.
 
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
 ```
