@@ -26,7 +26,7 @@ var nome_ struct_t
 ```
 > Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
 
-Após a declaração o objeto se torna um tipo que deve ser implementado por outro objeto para atribuição dos valores dos membros da estrutura.
+Após a declaração o objeto se torna um **tipo válido** que deve ser implementado por outro objeto para atribuição do valor dos membros da estrutura.
 
 **Exemplo:**
 ```
