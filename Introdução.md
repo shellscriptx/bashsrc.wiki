@@ -145,7 +145,7 @@ str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 Iguais
 ```
 
-### Utilizando uma função:
+### Argumentos posicionais
 
 Cada função possui um identificador exclusivo composto pelo sufixo da biblioteca a qual pertence (se disponível) e que deve ser chamada com os argumentos posicionais dos tipos pré-estabelecidos por seu protótipo de declaração. 
 
