@@ -12,8 +12,8 @@ O uso de uma lista altera o comportamento de uma função, a forma como os dados
 
 |Tipo|Descrição|
 |----|---------|
-|string|Um tipo de dado constituido por uma cadeia de caracteres|
-|lista iterável|Uma lista contendo uma sequência de elementos|
+|string|Expressão única contendo uma cadeia de caracteres.|
+|lista iterável|Uma lista contendo uma sequência de elementos.|
 
 **Exemplo:**
 
