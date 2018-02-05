@@ -19,4 +19,8 @@
 * Tipos
      * [builtin_t](https://github.com/shellscriptx/bashsrc/wiki/builtin#fun%C3%A7%C3%B5estipos)
      * [array_t](https://github.com/shellscriptx/bashsrc/wiki/array#fun%C3%A7%C3%B5estipos)
+     * [map_t](https://github.com/shellscriptx/bashsrc/wiki/map#fun%C3%A7%C3%B5estipos)
+     * [string_t](https://github.com/shellscriptx/bashsrc/wiki/string#fun%C3%A7%C3%B5estipos)
+     * [fileinfo_t](https://github.com/shellscriptx/bashsrc/wiki/filepath#fun%C3%A7%C3%B5estipos)
+     * [path_t](https://github.com/shellscriptx/bashsrc/wiki/filepath#fun%C3%A7%C3%B5estipos)
      * [file_t](https://github.com/shellscriptx/bashsrc/wiki/os#fun%C3%A7%C3%B5estipos)
