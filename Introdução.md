@@ -218,7 +218,7 @@ local -a var=()
 declare -a var=()
 ```
 
-Uma variável também pode ser considerada como uma `array indexado` pois pode ser referenciada diretamente sem uma declaração explicita.
+Uma variável também pode ser considerada como um `array indexado` podendo ser referenciada diretamente sem uma declaração explicita.
 
 ```
 var=(item1 item2 ...)
