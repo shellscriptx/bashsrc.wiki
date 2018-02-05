@@ -55,7 +55,7 @@ $ . ~/.profile
 > Obs: se tudo estiver 'ok' nenhuma mensagem de erro é apresentada.
 
 
-**Reportando falhas**
+### Reportando falhas
 
 * E-mail: shellscriptx@gmail.com
 
