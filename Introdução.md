@@ -100,7 +100,6 @@ Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor
 
 Utilizando a função `str.compare` para comparar duas strings e que retorna '0' se forem iguais ou '1' para diferentes.
 
-**Variável '$?'**
 ```
 # Compara as strings.
 str.compare "shell script" "SHELL SCRIPT"
