@@ -148,7 +148,7 @@ Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são po
 
 Considere  o  protótipo  da função 'swap' que troca os valores entre variáveis e que recebe dois argumentos do tipo `var`.
 
-**Proótipo:**
+**Protótipo:**
 ```
 func swap <[var]name1> <[var]name2>
 ```
@@ -167,39 +167,9 @@ swap $var1 $var2
 swap var1 var2
 ```
 
-**Importando sources**
+### Biblioteca builtin.sh
 
-A importação é realizada através do comando ‘source’ ou ‘.’ que carrega as  definições, variáveis e funções contidas na biblioteca para o projeto atual. Por padrão as entradas em `$PATH` não usadas para localizar o diretório contendo o arquivo.
-
-Sintaxe: `source srcname.sh`
-
-‘srcname’ é o nome biblioteca seguido de sua extensão.
-
-**Exemplo:**
-
-Importando a biblioteca ‘str’ e chamando a função ‘toupper’ que converte os  caracteres da expressão para maiúsculo.
-
-```
-#!/bin/bash
-
-# Importando
-source string.sh
-
-# Executando função
-string.toupper “linux”
-```
-**Saída:**
-```
-LINUX
-```
-
-**Builtin**
-
-O  'bashsrc' dispõe de uma biblioteca padrão chamada 'builtin.sh' que é carregada auto‐
-maticamente pelas demais bibliotecas quando importadas,  caso  contrário  é  necessário
-importá-la  manual. A diferenciar dos outros sources a nomenclatura de suas funções não
-possui uma composição 'source.function', sendo chamadas utilizando  apenas  o  nome  da
-função. Somente na consulta da documentação o prefixo é requerido.
+O  'bashsrc' dispõe de uma biblioteca padrão chamada 'builtin.sh' que é carregada automaticamente pelas demais bibliotecas quando importadas,  caso  contrário  é  necessário importá-la  manual. A diferenciar dos outros sources a nomenclatura de suas funções não possui uma composição 'source.function', sendo chamadas utilizando  apenas  o  nome  da função. Somente na consulta da documentação o prefixo é requerido.
 
 **Exemplo:**
 
