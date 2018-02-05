@@ -1,10 +1,12 @@
-**Source:** [array.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/array.sh)
+### Biblioteca: [array.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/array.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para manipulação de elementos em um array indexado.
 
 ***
+### Funções/Tipos:
+
 |Tipo|
 |-|
 |array_t|
@@ -34,7 +36,7 @@ Implementa funções para manipulação de elementos em um array indexado.
 |[array.list](https://github.com/shellscriptx/bashsrc/wiki/array#array.list)|array_t|S.list|
 ### <a name="array.append">func array.append</a> ###
 > 'S' é o identificador da variável.
-
+***
 ```
 func array.append <[array]name> <[str]object>
 ```
