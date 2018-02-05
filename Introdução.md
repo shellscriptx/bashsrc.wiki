@@ -195,6 +195,7 @@ declare -a var=()
 
 Uma variável também pode ser considerada como um `array indexado` podendo ser referenciada diretamente sem uma declaração explicita.
 
+**Exemplo:**
 ```
 var=(item1 item2 ...)
 var[10]='item10'
