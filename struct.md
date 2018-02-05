@@ -6,7 +6,9 @@ Implementa estrutura de dados.
 
 A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e referenciadas em um `map` do objeto implementado para leitura e escrita.
 
-O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador, cuja nomenclatura de declaração precisa conter o sufixo `_t` ou `_T`.
+O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador cuja nomenclatura de declaração requer o sufixo `_t` ou `_T`.
+
+> Somente os objetos implementados por `struct_t` devem conter o sufixo `_t` ou `_T`.
 
 **Exemplo:**
 
