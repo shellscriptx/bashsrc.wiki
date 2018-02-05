@@ -1,8 +1,10 @@
-[string.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/builtin.sh)
+### Biblioteca: [builtin.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/builtin.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa as funções padrão da biblioteca
+***
+### Funções/Tipos:
 
 |Tipo|
 |--|
