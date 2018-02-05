@@ -1,10 +1,12 @@
-**Source:** [map.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/map.sh)
+### Biblioteca: [map.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/map.sh)
 ***
-**Descrição:**
+### Descrição:
 
 Implementa funções para manipulação de elementos em um array associativo.
 
 ***
+### Funções/Tipos:
+
 |Tipo|
 |-|
 |map_t|
@@ -22,7 +24,7 @@ Implementa funções para manipulação de elementos em um array associativo.
 |[map.add](https://github.com/shellscriptx/bashsrc/wiki/map#map.add)|map_t|S.add|
 |[map.contains](https://github.com/shellscriptx/bashsrc/wiki/map#map.contains)|map_t|S.contains|
 |[map.pop](https://github.com/shellscriptx/bashsrc/wiki/map#map.pop)|map_t|S.pop|
-
+***
 ### <a name="map.clone">func map.clone</a> ###
 ```
 func map.clone <[map]src> <[map]dest>
