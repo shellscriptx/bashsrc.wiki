@@ -6,9 +6,7 @@ Implementa estrutura de dados.
 
 A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e referenciadas em um `map` do objeto implementado para leitura e escrita.
 
-Todos os objetos implementados por `struct_t` são **globais**, ou seja, as estruturas pode ser acessadas e seus valores alterados em qualquer parte do script.
-
-O objeto `struct_t` se torna um tipo que pode ser implementado por outro objeto, cuja nomenclatura precisa conter o sufixo `_t` ou `_T`. 
+O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador, cuja nomenclatura de declaração precisa conter o sufixo `_t` ou `_T`.
 
 **Exemplo:**
 
@@ -26,6 +24,26 @@ var nome_ struct_t
 ```
 > Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
 
+Após a declaração o objeto se torna um tipo que deve ser implementado por outro objeto para atribuição dos valores dos membros da estrutura.
+
+**Exemplo:**
+```
+# Implementando o tipo 'struct_t'
+var tipo_t struct_t
+
+# adicionando os membros de 'tipo_t'.
+tipo_t.__add__ membro1 \
+               membro2 \
+               membro3
+
+# Implementando 'st' com 'tipo_t'
+var st tipo_t
+
+# Atribuindo valores
+st.membro1 = "1"
+st.membro2 = "2"
+st.membro3 = "3"
+```
 O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`.
 
 |Por|Descrição|
