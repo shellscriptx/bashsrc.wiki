@@ -80,9 +80,17 @@ O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  
 |file|Arquivo padrão.|
 |path|Caminho válido.|
 |fd|Inteiro positivo que representa um descritor de arquivo.|
-```
+
 
 Além da `Flag type` as funções também suportam tipos de objetos implementados que contém o sufixo `_t` ou `_T` em sua nomenclatura.
+
+**Exemplo**
+
+Protótipo da função `os.open` que recebe como argumento um objeto do tipo `file_t`
+
+```
+func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
+```
 
 ### Funções com retorno [bool]
 
