@@ -1,0 +1,1 @@
+https://github.com/shellscriptx/bashsrc/wiki/introducao
