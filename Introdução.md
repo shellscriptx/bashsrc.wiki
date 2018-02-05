@@ -217,7 +217,7 @@ O empilhamento é um conjunto de funções cujo o valor de retorno é tratado pe
 
 **Protótipo:**
 ```
-funcao1 "$(função2 "$(função 3)")"
+funcao1 "$(funcao2 "$(funcao 3)")"
 ```
 
 **Exemplo:**
