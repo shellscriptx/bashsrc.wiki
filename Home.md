@@ -11,6 +11,14 @@ são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evi
 
 A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando e distribuída junto ao  projeto.
 
+### Dependências
+
+|Pacote|Versão|Descrição|
+|-|-|-|
+|bash|4.3 (ou superior)|Interpretador de comandos BASH (Bourne-Again Shell).|
+|coreutils|7.0 (ou superior)|Utilitários básicos de arquivo, shell e manipulação de texto do sistema operacional GNU. (GNU core utilities)|
+
+
 ### Ambiente
 
 Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
