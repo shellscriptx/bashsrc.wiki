@@ -94,14 +94,15 @@ func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
 
 ### Funções com retorno [bool]
 
-Diferentemente  dos  demais  tipos  de  retorno,  o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução, sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
+Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução; Sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
 
 **Exemplo:**
 
-Utilizando a função 'str.compare' para comparar duas strings e que retorna '0' se forem iguais ou '1' para diferentes.
+Utilizando a função `str.compare` para comparar duas strings e que retorna '0' se forem iguais ou '1' para diferentes.
 
 **Variável '$?'**
 ```
+# Compara as strings.
 str.compare "shell script" "SHELL SCRIPT"
 echo $?
 ```
@@ -110,7 +111,9 @@ echo $?
 1
 ```
 
-Validando diretamente o retorno.
+Também é possível verificar o status da função executando-a diretamente em um bloco condicional `if`.
+
+**Exemplo:**
 
 ```
 if str.compare "shell" "shell"; then
@@ -138,12 +141,9 @@ Iguais
 
 Argumentos (var, array, map e func)
 
-Os  argumentos  do  tipo  var, array, map ou func são ponteiros para objetos existentes
-associados ao seu identificador (nome) para acesso direto e que deve ser informado  sem
-o caractere de expansão '$' (somente variáveis).
+Os  argumentos  do  tipo  var, array, map ou func são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser informado  sem o caractere de expansão '$' (somente variáveis).
 
-Considere  o  protótipo  da função 'swap' abaixo que troca os valores entre variáveis e
-recebe dois argumentos do tipo var.
+Considere  o  protótipo  da função 'swap' abaixo que troca os valores entre variáveis e recebe dois argumentos do tipo var.
 
 ```
 func swap <[var]name1> <[var]name2>
