@@ -1,10 +1,12 @@
-**Source:** [regex.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/regex.sh)
+### Biblioteca: [regex.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/regex.sh)
 ***
-**Descrição:**
+### Descrição:
 
-ERE's expressões regulares estendidas
+Funções para implementação de expressões regulares estendidas (ERE).
 
 ***
+### Funções/Tipos:
+
 |Tipo|
 |-|
 |regex_t|
@@ -26,7 +28,7 @@ ERE's expressões regulares estendidas
 |[regex.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fnreplace)|regex_t|S.fnreplace|
 |[regex.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.fnnreplace)|regex_t|S.fnnreplace|
 > 'S' é o identificador da variável.
-
+***
 ### <a name="regex.findall">func regex.findall</a> ###
 ```
 func regex.findall <[str]pattern> <[str]exp> <[uint]flag> => [str]|[str] ...
