@@ -237,7 +237,7 @@ string.replace "$(string.toupper "$texto")" "<SO>" "LINUX" 1
 SEJA LIVRE, USE LINUX
 ```
 
-> Obs: a prioridade de expansão acontece de dentro para fora, ou seja, a expansão ocorre do sub-shell mais interno para o externo subsequente.
+> Obs: a prioridade de expansão acontece de dentro para fora, ou seja, ocorre do sub-shell mais interno para o externo subsequente.
 
 **Flag types (var, array, map, func e tipos_t)**
 
