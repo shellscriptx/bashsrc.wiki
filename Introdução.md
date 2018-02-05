@@ -186,10 +186,10 @@ Programar em [shell script] é vida.
 
 **Salvando retorno:**
 
-É possível chamar uma função e salvar o seu valor de retorno utilizando a seguinte sintaxe:
+Para capturar o retorno de uma função é necessário chamá-la em um sub-shell utilizando o conjunto de expansão `$(...)`.
 
 ```
-var=$(função arg1 arg2 ...)
+var=$(funcao arg1 arg2 ...)
 ```
 
 **Exemplo:**
