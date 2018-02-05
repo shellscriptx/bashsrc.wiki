@@ -28,7 +28,7 @@ A biblioteca contém um conjunto de funções que  realizam  tarefas  especifica
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
-### Protótipo:
+**Protótipo:**
 ```
 funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |        |     |                  |       |
@@ -103,7 +103,7 @@ Outro exemplo é o protótipo da função `time.gmtime` que recebe uma estrutura
 func time.gmtime <[time_t]struct> <[uint]seconds>
 ```
 
-### Funções com retorno [bool]
+**Funções com retorno [bool]**
 
 Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução; Sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
 
@@ -145,7 +145,7 @@ str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 Iguais
 ```
 
-### Argumentos posicionais
+**Argumentos posicionais:**
 
 Cada função possui um identificador exclusivo composto pelo sufixo da biblioteca a qual pertence (se disponível) e que deve ser chamada com os argumentos posicionais dos tipos pré-estabelecidos por seu protótipo de declaração. 
 
