@@ -1,9 +1,9 @@
-**Source:** [filepath.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/filepath.sh)
+### Biblioteca: [filepath.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/filepath.sh)
 ***
-**Descrição:**
+### Descrição:
 Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 ***
-
+### Funções/Tipos:
 |Tipos|
 |-|
 |path_t|
@@ -45,7 +45,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.fileinfo.group](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.group)|fileinfo_t|S.group|
 |[filepath.fileinfo.uid](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.uid)|fileinfo_t|S.uid|
 |[filepath.fileinfo.user](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.user)|fileinfo_t|S.user|
-
+***
 ### <a name="filepath.ext">func filepath.ext</a> ###
 ```
 func filepath.ext <[str]path> => [str]
