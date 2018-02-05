@@ -49,25 +49,26 @@ st.membro3 = "3"
 
 **Leitura e gravação**
 
-O acesso ao membro da estrutura pode ocorrer por `referência` ou `atribuição`.
+O acesso ao membro da estrutura deve ser feito por `referência` ou `atribuição`.
 
 |Por|Descrição|
 |-|-|
 |Referência|Chamada direta ao membro da estrutura para leitura do dado armazenado.|
 |Atribuição|Atribui o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '='.|
+> Obs: deve conter um espaço inicial e final entre o operador de atribuição '='.
 
 **Protótipos:**
 ```
 estrutura.membro               # Referência.
 estrutura.membro = "valor"     # Atribuição.
 ```
-> Obs: deve conter um espaço inicial e final entre o operador de atribuição '='.
+
 
 **Composição**
 
 A **composição de estruturas** é quando um membro é instanciado como um tipo `struct_t`, herdando os membros da estrutura especificada.
 
-Para realizar uma **composição** é necessário especificar o nome da estrutura precedida pelo caractere `*` (asterisco), passando o nome do membro que irá herdar os membros da estrutura.
+Para realizar uma **composição** é necessário especificar o nome da estrutura precedida pelo caractere `*` (asterisco), seguido pelo nome do membro que irá compor a estrutura especificada.
 
 **Protótipo:**
 ```
