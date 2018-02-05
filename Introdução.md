@@ -184,7 +184,35 @@ Programar em [shell script] é vida.
 
 > Obs: use aspas duplas `"` caso precise expandir o valor de uma variável.
 
-### Flag types (var, array, map, func e tipos_t)
+**Salvando retorno:**
+
+É possível chamar uma função e salvar o seu valor de retorno utilizando a seguinte sintaxe:
+
+```
+var=$(função arg1 arg2 ...)
+```
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source string.sh
+
+# Texto
+texto='Seja livre, use Linux'
+
+# Salvando retorno.
+reverso=$(string.reverse "$texto")
+
+# Imprimindo
+echo "$reverso"
+```
+**Saída:**
+```
+xuniL esu ,ervil ajeS
+```
+
+**Flag types (var, array, map, func e tipos_t)**
 
 Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
 
