@@ -42,7 +42,7 @@ Implementa funções para chamada de data e hora do sistema.
 |[time.isvalid](https://github.com/shellscriptx/bashsrc/wiki/time#time.isvalid)|-|-|
 |[time.strftime](https://github.com/shellscriptx/bashsrc/wiki/time#time.strftime)|-|-|
 |[time.format](https://github.com/shellscriptx/bashsrc/wiki/time#time.format)|-|-|
-> Onde 'S' é o identificador da variável implementada.
+> 'S' é o identificador da variável implementada.
 ***
 ### <a name="time\_t">struct time_t</a> ###
 
