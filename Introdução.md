@@ -229,7 +229,7 @@ source string.sh
 # Texto
 texto='Seja livre, use <so>'
 
-# Converte o texto antes de realizar a substituição.
+# Converte o texto para maiúsculo antes de realizar a substituição.
 string.replace "$(string.toupper "$texto")" "<SO>" "LINUX" 1
 ```
 **Saída:**
