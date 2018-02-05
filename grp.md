@@ -1,6 +1,10 @@
-Source: [grp.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/grp.sh)
+### Biblioteca: [grp.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/grp.sh)
+***
+### Descrição:
 
 Biblioteca para consulta de base dados de grupos do sistema.
+***
+### Funções/Tipos:
 
 |Tipo|
 |--------|
@@ -14,7 +18,7 @@ Biblioteca para consulta de base dados de grupos do sistema.
 [grp.getgrpnam](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrpnam)|-|-|
 [grp.getgrall](https://github.com/shellscriptx/bashsrc/wiki/grp#grp.getgrall)|-|-|
 > Onde 'S' é o identificador de uma variável válida.
-
+***
 ## <a name="grp.getgrgid">func grp.getgrgid</a> ##
 ```
 func grp.getgrgid <[str]grpname> => [uint]
