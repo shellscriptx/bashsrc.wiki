@@ -100,7 +100,7 @@ Protótipo da função `os.open` que recebe como argumento um objeto do tipo `fi
 ```
 func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
 ```
-> Obs: A flag `func` informa que o protótipo do objeto é uma função. (somente documentação)
+> Obs: a palavra-chave `func` informa que o protótipo do objeto é uma função. (somente para documentação)
 
 Outro exemplo é o protótipo da função `time.gmtime` que recebe uma estrutura que é implementada pelo tipo `time_t`.
 
