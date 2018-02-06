@@ -405,7 +405,7 @@ func string.len <[str]exp> => [uint]
 
 source string.sh
 
-# usando a função
+# Usando a função
 echo -n 'função: '
 string.len "shell script"
 
@@ -416,7 +416,7 @@ var texto string_t
 # Armazena o texto
 texto='shell script'
 
-# chama o método
+# Chama o método
 echo -n 'método: ' 
 texto.len
 ```
@@ -426,6 +426,40 @@ texto.len
 função: 12
 método: 12
 ```
+
+Usando a função `string.repeat` que repete uma string 'count' vezes, cujo protótipo:
+
+```
+func string.repeat <[str]exp> <[uint]count> => [str]
+```
+
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source string.sh
+
+# Usando a função
+echo -n 'funcao: '
+string.repeat "LINUX-" 5
+
+# Implementa 'texto' com o tipo 'string_t'
+var texto string_t
+
+# Texto
+texto='LINUX-'
+
+# Chama o método
+echo -n 'método: ' 
+texto.repeat 5
+```
+**Saída:**
+```
+funcao: LINUX-LINUX-LINUX-LINUX-LINUX-
+método: LINUX-LINUX-LINUX-LINUX-LINUX-
+```
+
 
 ### Biblioteca builtin.sh
 
