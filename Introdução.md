@@ -439,6 +439,8 @@ Usando a função `string.repeat` que repete uma string 'count' vezes.
 **Protótipo:**
 ```
 func string.repeat <[str]exp> <[uint]count> => [str]
+                       |
+                       $1
 ```
 
 **Por implementação**
@@ -455,7 +457,6 @@ var texto string_t
 texto='LINUX-'
 
 # Chama o método
-echo -n 'método: ' 
 texto.repeat 5
 
 ```
@@ -463,7 +464,6 @@ texto.repeat 5
 ```
 LINUX-LINUX-LINUX-LINUX-LINUX-
 ```
-
 
 ### Biblioteca builtin.sh
 
