@@ -24,8 +24,9 @@ Argumentos obrigatórios para opções longas também são para opções curtas.
 
 Utilize o parâmetro `[-d, --doc]` para listar a documentação  de  uma  função  específica
 cuja  informações  descrevem  o protótipo de declaração, argumentos, tipos e retorno da
-função. Exemplos simples e práticos também estão presentes para melhor  entendimento  e
-aplicação.
+função.
+
+Exemplos práticos também estão presentes para melhor entendimento.
 
 ```
 Sintaxe: `bashsrc --doc <srcname>.<funcname>`
