@@ -1,5 +1,6 @@
 * Inicio
     * [Home](https://github.com/shellscriptx/bashsrc/wiki/home)
+         * [Dependências](https://github.com/shellscriptx/bashsrc/wiki#depend%C3%AAncias)
     * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
          * [Importando biblioteca](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#importando-biblioteca)
          * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
