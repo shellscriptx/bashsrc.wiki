@@ -45,7 +45,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |
   |__ Identificador válido da função.
 ```
-
+> `object_t` é um tipo de objeto que pode ser implementado.
 O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`.
 
 |Flag type|Descrição|
