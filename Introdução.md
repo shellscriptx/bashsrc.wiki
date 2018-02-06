@@ -305,7 +305,7 @@ fnmap distro string.repeat 3
 SSSLLLAAACCCKKKWWWAAARRREEE
 ```
 
-> Note que todos os caracteres da expressão foram triplicados, pois o número `3` refere-se ao argumento da função iteração.
+> Note que todos os caracteres da expressão foram triplicados, pois o número `3` refere-se ao argumento da função de iteração.
 
 **Flag types (var, array, map, func e object_t)**
 
