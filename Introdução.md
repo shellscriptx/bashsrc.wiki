@@ -335,7 +335,7 @@ declare -A meu_map=()
 map.list meu_map
 ```
 
-### Implementando tipos (var)
+### Implementação de tipos (var)
 
 **Shell script** não possui orientação a objetos, métodos ou heranças. Porém, como qualquer outra linguagem existe o escopo de visibilidade durante a declaração de uma variável e com a abstração adequada pode-se simular a criação métodos e acesso por entidade.
 
