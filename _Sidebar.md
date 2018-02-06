@@ -2,13 +2,14 @@
     * [Home](https://github.com/shellscriptx/bashsrc/wiki/home)
          * [Dependências](https://github.com/shellscriptx/bashsrc/wiki#depend%C3%AAncias)
          * [Configuração](https://github.com/shellscriptx/bashsrc/wiki#configura%C3%A7%C3%A3o)
+         * [Utilitário de documentação](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
     * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
          * [Importando biblioteca](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#importando-biblioteca)
          * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
          * [Map](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#map)
          * [Array](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#array)
          * [Builtin](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#biblioteca-builtinsh)
-    * [Utilitário](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
+
 * Bibliotecas
      * [builtin.sh](https://github.com/shellscriptx/bashsrc/wiki/builtin)
      * [array.sh](https://github.com/shellscriptx/bashsrc/wiki/array)
