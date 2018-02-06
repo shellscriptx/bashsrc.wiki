@@ -1,6 +1,9 @@
 * Inicio
     * [Home](https://github.com/shellscriptx/bashsrc/wiki/home)
     * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
+         * [Importando biblioteca](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#importando-
+biblioteca)
+         * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
     * [Utilitário](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
 * Bibliotecas
      * [builtin.sh](https://github.com/shellscriptx/bashsrc/wiki/builtin)
