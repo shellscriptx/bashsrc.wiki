@@ -23,6 +23,8 @@ Implementa funções para geração de números pseudo aleatórios.
 |[rand.cchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.cchoice)|srand_t|S.cchoice|
 |[rand.wchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.wchoice)|srand_t|S.wchoice|
 |[rand.mchoice](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.mchoice)|mrand_t|S.mchoice|
+> 'S' é o identificador da variável implementada.
+
 ***
 ### <a name="rand.range">func rand.range</a> ###
 ```
