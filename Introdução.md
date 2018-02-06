@@ -348,7 +348,7 @@ var varname ... object_t
 ```
 > Obs: pode ser informado o nome de uma ou mais variáveis.
 
-Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código. Porém o valor da variável da entidade só pode ser acessado dentro do seu escopo de declaração. (exceto `struct_t`)
+Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código, mas, o valor da variável da entidade só pode ser acessado dentro do seu escopo de declaração. (exceto `struct_t`)
 
 **Exemplo:**
 
