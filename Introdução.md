@@ -337,7 +337,7 @@ map.list meu_map
 
 ### Implementação de tipos (var)
 
-**Shell script** não possui orientação a objetos, métodos ou heranças. Porém, como qualquer outra linguagem existe o escopo de visibilidade durante a declaração de uma variável e com a abstração adequada simular a criação métodos e acesso por entidade.
+**Shell script** não possui orientação a objetos, métodos ou heranças. Porém, como qualquer outra linguagem existe o escopo de visibilidade durante a declaração de uma variável e com a abstração adequada simular a criação de métodos e acesso por entidade.
 
 A função `var` é responsável por inicializar e implementar os métodos do objeto. Uma variável só pode ser implementada por um único objeto. (veja também: del)
 
