@@ -46,6 +46,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |__ Identificador válido da função.
 ```
 > `object_t` é um tipo de objeto que pode ser implementado.
+
 O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`.
 
 |Flag type|Descrição|
@@ -245,7 +246,7 @@ SEJA LIVRE, USE LINUX
 
 **Flag types (var, array, map, func e object_t)**
 
-Os argumentos com a flag type `var`, `array`, `map`, `func` ou `object_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
+Os argumentos com a flag type `var`, `array`, `map`, `func` ou `object_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$` (cifrão). 
 
 **Exemplo:**
 
