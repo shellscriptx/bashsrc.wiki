@@ -262,7 +262,7 @@ func fnmap <[var]name> <[func]funcname> <[str]args> ...
 ```
 > Obs: `args` é um argumento variático, ou seja, pode ser especificado um ou mais argumentos dependendo da função de iteração aplicada.
 
-A função `fnmap` lê os caracteres armazenados em `name` e cada iteração chama `funcname` passando como argumento posicional `$1` o caractere atual.
+A função `fnmap` lê os caracteres armazenados em `name` e cada iteração chama `funcname` passando como argumento o caractere atual.
 
 **Exemplo:**
 
