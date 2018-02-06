@@ -387,8 +387,7 @@ val_l =
 
 **Método/Argumento posicional**
 
-Os métodos do objeto recebem o valor da variável implementada como argumento posicional `$1` em sua chamada.
-
+Os métodos do objeto recebem o valor ou nome da variável implementada como argumento posicional `$1` em sua chamada, ou seja, qualquer método deve ser executado omitindo o primeiro argumento.
 
 Veja o protótipo da função `string.len` que calcula o comprimento de uma string.
 
@@ -406,25 +405,33 @@ func string.len <[str]exp> => [uint]
 source string.sh
 
 # Usando a função
-echo -n 'função: '
 string.len "shell script"
+```
+**Saída:**
+```
+12
+```
 
+**Por implementação:**
 
-# Implementa 'texto' com o tipo 'string_t'
+```
+#!/bin/bash
+
+source string.sh
+
+# Implementa texto com o tipo 'string_t'.
 var texto string_t
 
 # Armazena o texto
 texto='shell script'
 
 # Chama o método
-echo -n 'método: ' 
 texto.len
 ```
 
 **Saída:**
 ```
-função: 12
-método: 12
+12
 ```
 
 Usando a função `string.repeat` que repete uma string 'count' vezes.
