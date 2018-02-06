@@ -243,6 +243,55 @@ string.replace "$(string.toupper "$texto")" "<SO>" "LINUX" 1
 SEJA LIVRE, USE LINUX
 ```
 
+**Função como argumento:**
+
+Existem funções que recebem como argumento uma função que é executada a cada iteração e que recebe como argumento posicional `$1` o argumento tratado na função chamadora que por sua vez trata o valor de retorno da função de iteração.
+
+Veja o protótipo da função `fnmap` da biblioteca `builtin.sh`.
+
+```
+                                          (opcional)
+                                              |
+                     (função de iteração)[argumentos]
+                              |               |
+func fnmap <[var]name> <[func]funcname> <[str]args> ...
+                |             |
+            (variável)
+```
+
+A função `fnmap` lê os caracteres armazenados em 'name' e cada iteração chama 'funcname' passando no argumento posicional `$1` o caractere atual.
+
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source string.sh
+
+palavra='SLACKWARE'
+
+colunas(){
+    # Retorna para 'fnmap' o caractere modificado.
+    echo "[$1]"
+}
+
+fnmap palavra colunas
+```
+**Saída:**
+```
+[S][L][A][C][K][W][A][R][E]
+```
+
+
+
+
+
+
+
+
+
+
+
 > Obs: a prioridade de expansão acontece de dentro para fora, ou seja, ocorre do sub-shell mais interno para o externo subsequente.
 
 **Flag types (var, array, map, func e object_t)**
