@@ -1,8 +1,10 @@
 O propósito do projeto **bashsrc** é manter o estilo de programação funcional do **bash** adicionando uma implementação genérica de tipos e métodos em paralelo com a programação `pipe line` padrão.
 
-As bibliotecas disponíveis no projeto foram desenvolvidas em **shell script** utilizando apenas recursos `builtin` e `coreutils`. Cada biblioteca é composta por variáveis, tipos e funções com uma interface de implementação simples e funcional.
+As bibliotecas disponíveis no projeto foram desenvolvidas em **shell script** utilizando apenas recursos `builtin` e `coreutils`. Cada biblioteca é composta por variáveis, tipos e funções que fornecem uma interface para manipulação de texto, regex, leitura e gravação de arquivos, informações do sistema entre outras.
 
-O texto a seguir é um guia rápido e introdutório para utilização dos recursos da ferramenta e suas funções.
+O projeto foi desenvolvido com o objetivo de ser escalável, isto é, permite o usuário criar suas próprias bibliotecas com `funções`, `métodos` e `tipos` de forma simples e eficiente.
+
+O texto a seguir é um guia rápido e introdutório de como utilizar esses recursos e explorar suas funcionalidades.
 
 ### Importando biblioteca
 
@@ -25,7 +27,7 @@ A importação carrega na memória as funções, tipos e variáveis declaradas, 
 
 ### Funções
 
-A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a qual pertence (exceto `builtin.sh`).
+A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a qual pertence (exceto `builtin`).
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
@@ -39,7 +41,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
   |        |     |
   |        |     |__ Nome do argumento posicional.
   |        |
-  |        |__ Tipo do dado suportado pelo argumento (Flag type).
+  |        |__ Tipo do dado suportado pelo argumento (Flag type ou object_t).
   |
   |__ Identificador válido da função.
 ```
@@ -241,9 +243,9 @@ SEJA LIVRE, USE LINUX
 
 > Obs: a prioridade de expansão acontece de dentro para fora, ou seja, ocorre do sub-shell mais interno para o externo subsequente.
 
-**Flag types (var, array, map, func e tipos_t)**
+**Flag types (var, array, map, func e object_t)**
 
-Os argumentos com a flag type `var`, `array`, `map`, `func` ou `tipos_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
+Os argumentos com a flag type `var`, `array`, `map`, `func` ou `object_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$`. 
 
 **Exemplo:**
 
