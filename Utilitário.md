@@ -28,8 +28,9 @@ função.
 
 Exemplos práticos também estão presentes para melhor entendimento.
 
+**Sintaxe:**
 ```
-Sintaxe: `bashsrc --doc <srcname>.<funcname>`
+bashsrc --doc <srcname>.<funcname>
 ```
 
 **Exemplo:**
