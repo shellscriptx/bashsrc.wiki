@@ -346,12 +346,15 @@ A função `var` é responsável por inicializar e implementar os métodos do ti
 ```
 var varname ... object_t
 ```
-> Pode ser especificada uma ou mais variáveis.
+> Obs: pode ser informado o nome de uma ou mais variáveis.
 
-Todo o "objeto" implementado é **global**, ou seja, seus métodos são visíveis por todo o código. Porém o seu valor só pode ser acessado dentro do seu escopo de declaração. (exceto `struct_t`)
+Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código. Porém o valor da variável da entidade só pode ser acessado dentro do seu escopo de declaração. (exceto `struct_t`)
 
 **Exemplo:**
 
+```
+
+```
 ### Biblioteca builtin.sh
 
 A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. 
