@@ -441,18 +441,14 @@ Usando a função `string.repeat` que repete uma string 'count' vezes.
 func string.repeat <[str]exp> <[uint]count> => [str]
 ```
 
-**Exemplo:**
+**Por implementação**
 
 ```
 #!/bin/bash
 
 source string.sh
 
-# Usando a função
-echo -n 'funcao: '
-string.repeat "LINUX-" 5
-
-# Implementa 'texto' com o tipo 'string_t'
+# Implementa 'texto'.
 var texto string_t
 
 # Texto
@@ -461,11 +457,11 @@ texto='LINUX-'
 # Chama o método
 echo -n 'método: ' 
 texto.repeat 5
+
 ```
 **Saída:**
 ```
-funcao: LINUX-LINUX-LINUX-LINUX-LINUX-
-método: LINUX-LINUX-LINUX-LINUX-LINUX-
+LINUX-LINUX-LINUX-LINUX-LINUX-
 ```
 
 
