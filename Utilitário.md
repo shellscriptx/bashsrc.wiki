@@ -44,7 +44,7 @@ func regex.ismatch <[str]pattern> <[str]exp> <[uint]flag> => [bool]
 
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
-Se  ‘funcname’  for  omitida,  é  exibido  o  protótipo de todas as funções e variáveis disponíveis.
+Se `funcname`  for  omitida,  é  exibido  o  protótipo de todas as funções e variáveis disponíveis.
 
 **Exemplo:**
 ```
@@ -63,11 +63,36 @@ func regex.groups <[str]pattern> <[str]exp> <[uint]flag> => [str]
 func regex.savegroups <[str]pattern> <[str]exp> <[uint]flag> <[array]name>
 func regex.replace <[str]pattern> <[str]exp> <[str]new>  <[int]count>  <[uint]flag>  =>
 [str]
-func  regex.nreplace <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[uint]flag> =>
+func regex.nreplace <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[uint]flag> =>
 [str]
-func   regex.fnreplace   <[str]pattern>   <[str]exp>   <[func]funcname>    <[int]count>
+func regex.fnreplace <[str]pattern> <[str]exp> <[func]funcname> <[int]count>
 <[uint]flag> => [str]
-func   regex.fnnreplace   <[str]pattern>   <[str]exp>   <[func]funcname>  <[uint]match>
-<[uint]flag> => [str]
-...
+func regex.fnnreplace <[str]pattern> <[str]exp> <[func]funcname> <[uint]match> <[uint]flag> => [str]
+```
+Exibindo os métodos de implementação de um tipo.
+
+```
+bashsrc --doc regex.regex_t
+type regex_t
+
+Implementa o(s) método(s) do objeto 'regex_t'.
+
+Métodos:
+
+S.findall
+S.fullmatch
+S.match
+S.search
+S.split
+S.ismatch
+S.groups
+S.fngroups
+S.fnngroups
+S.savegroups
+S.replace
+S.nreplace
+S.fnreplace
+S.fnnreplace
+
+'S' é o identificador da variável implementada.
 ```
