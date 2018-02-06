@@ -341,6 +341,8 @@ A biblioteca `builtin` contém as funções básicas para declaração de tipos,
 
 Por padrão ela é carregada automaticamente sempre que uma biblioteca é importada em seu projeto. Ao contrário das outras funções, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
 
+`funcao`
+
 > Obs: somente na consulta da documentação o prefixo `builtin.funcao` é requerido.
 
 **Exemplo:**
