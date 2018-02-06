@@ -442,6 +442,20 @@ func string.repeat <[str]exp> <[uint]count> => [str]
                        |
                        $1
 ```
+**Função:**
+```
+#!/bin/bash
+
+source string.sh
+
+# Chama a função
+texto.repeat 'LINUX-' 5
+
+```
+**Saída:**
+```
+LINUX-LINUX-LINUX-LINUX-LINUX-
+```
 
 **Método**
 
@@ -464,6 +478,7 @@ texto.repeat 5
 ```
 LINUX-LINUX-LINUX-LINUX-LINUX-
 ```
+
 
 ### Biblioteca builtin.sh
 
