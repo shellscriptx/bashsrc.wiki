@@ -1,8 +1,8 @@
 * Inicio
-    * [Home](https://github.com/shellscriptx/bashsrc/wiki/home)
-         * [Dependências](https://github.com/shellscriptx/bashsrc/wiki#depend%C3%AAncias)
-         * [Configuração](https://github.com/shellscriptx/bashsrc/wiki#configura%C3%A7%C3%A3o)
-         * [Utilitário de documentação](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
+    * [Sobre](https://github.com/shellscriptx/bashsrc/wiki#sobre)
+    * [Dependências](https://github.com/shellscriptx/bashsrc/wiki#depend%C3%AAncias)
+    * [Configuração](https://github.com/shellscriptx/bashsrc/wiki#configura%C3%A7%C3%A3o)
+    * [Utilitário de documentação](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
     * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
          * [Importando biblioteca](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#importando-biblioteca)
          * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
