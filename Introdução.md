@@ -335,6 +335,9 @@ declare -A meu_map=()
 map.list meu_map
 ```
 
+**Implementando tipos**
+
+A implementação 
 ### Biblioteca builtin.sh
 
 A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. 
