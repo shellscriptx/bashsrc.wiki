@@ -387,7 +387,7 @@ val_l =
 
 **Método/Argumento posicional**
 
-Os métodos do objeto recebem o valor ou nome da variável implementada como argumento posicional `$1` em sua chamada, ou seja, qualquer método deve ser executado omitindo o primeiro argumento.
+Os métodos do objeto recebem o valor ou nome da variável implementada como argumento posicional `$1` em sua chamada, ou seja, qualquer método deve ser chamado omitindo o primeiro argumento.
 
 Veja o protótipo da função `string.len` que calcula o comprimento de uma string.
 
