@@ -3,6 +3,8 @@
     * [Introdução](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o)
          * [Importando biblioteca](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#importando-biblioteca)
          * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
+         * [Map](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#map)
+         * [Array](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#array)
     * [Utilitário](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio)
 * Bibliotecas
      * [builtin.sh](https://github.com/shellscriptx/bashsrc/wiki/builtin)
