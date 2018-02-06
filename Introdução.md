@@ -353,7 +353,34 @@ Todo o `objeto` implementado é **global**, ou seja, seus métodos são visívei
 **Exemplo:**
 
 ```
+!/bin/bash
 
+source string.sh
+
+# Implementa os objetos.
+var var_g string_t
+var var_l string_t
+
+var_p='Linux'
+
+funcao(){
+    # declara como local
+    local var_l
+    var_l='Windows'
+}
+
+# Chama 'funcao' para atribuir o valor de 'val_l'.
+funcao
+
+# Executa os métodos
+echo "var_g = $(var_g.toupper)"
+echo "val_l = $(var_l.toupper)"
+
+```
+**Saída:**
+```
+var_p = LINUX
+val_l = 
 ```
 ### Biblioteca builtin.sh
 
