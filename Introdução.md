@@ -389,6 +389,8 @@ val_l =
 
 Os métodos do objeto recebem o valor ou o identificador da variável implementada como argumento posicional `$1` em sua chamada, dependendo do tipo da função pode ser por valor ou referência. De qualquer modo o método deve ser chamado omitindo o seu primeiro argumento.
 
+**Exemplo 1:**
+
 Veja o protótipo da função `string.len` que calcula o comprimento de uma string.
 
 ```
