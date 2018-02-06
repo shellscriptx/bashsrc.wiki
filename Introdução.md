@@ -33,17 +33,17 @@ O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos
 
 **Protótipo:**
 ```
-funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
-  |        |     |                  |       |
-  |        |     |                  |       |___ Tipo do dado de retorno da função.
-  |        |     |                  |
-  |        |     |                  |__ argumentos variáticos (aceita um ou mais argumentos).
-  |        |     |
-  |        |     |__ Nome do argumento posicional.
-  |        |
-  |        |__ Tipo do dado suportado pelo argumento (Flag type ou object_t).
-  |
-  |__ Identificador válido da função.
+func funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
+       |        |     |                  |       |
+       |        |     |                  |       |___ Tipo do dado de retorno da função.
+       |        |     |                  |
+       |        |     |                  |__ argumentos variáticos (aceita um ou mais argumentos).
+       |        |     |
+       |        |     |__ Nome do argumento posicional.
+       |        |
+       |        |__ Tipo do dado suportado pelo argumento (Flag type ou object_t).
+       |
+       |__ Identificador válido da função.
 ```
 > `object_t` é um tipo de objeto que pode ser implementado.
 
