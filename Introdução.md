@@ -300,7 +300,7 @@ var=(item1 item2 ...)
 var[10]='item10'
 ```
 
-### Inicializando (array/map)
+**Inicializando (array/map)**
 
 Funções com argumentos do tipo `array` ou `map` precisam ser previamente instanciadas antes passá-las na função.
 
