@@ -269,20 +269,40 @@ A função `fnmap` lê os caracteres armazenados em `name` e cada iteração cha
 ```
 #!/bin/bash
 
-source string.sh
+source builtin.sh
 
-palavra='SLACKWARE'
+# variável
+distro='SLACKWARE'
 
+# função de iteração.
 colunas(){
     # Retorna para 'fnmap' o caractere modificado.
     echo "[$1]"
 }
 
-fnmap palavra colunas
+fnmap distro colunas
 ```
 **Saída:**
 ```
 [S][L][A][C][K][W][A][R][E]
+```
+
+Usando o mesmo exemplo, porém aplicando `string.repeat` como função de iteração.
+
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source string.sh
+
+distro='SLACKWARE'
+
+fnmap distro string.repeat 3
+```
+**Saída:**
+```
+SSSLLLAAACCCKKKWWWAAARRREEE
 ```
 
 **Flag types (var, array, map, func e object_t)**
