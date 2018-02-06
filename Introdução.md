@@ -1,4 +1,6 @@
-O **bashsrc** fornece um estilo de programação funcional semelhante ao cenário **C-like**, porém com implementação genérica de tipos e métodos, sem perder o estilo da programação pipe line padrão do **shell**.
+O propósito do projeto **bashsrc** é manter o estilo de programação funcional do **bash** adicionando uma implementação genérica de tipos e métodos em paralelo com a programação `pipe line` padrão.
+
+As bibliotecas disponíveis no projeto foram desenvolvidas em **shell script** utilizando apenas recursos `builtin` e `coreutils`. Cada biblioteca é composta por variáveis, tipos e funções com uma interface de implementação simples e funcional.
 
 O texto a seguir é um guia rápido e introdutório para utilização dos recursos da ferramenta e suas funções.
 
