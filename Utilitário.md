@@ -72,7 +72,7 @@ func regex.fnnreplace <[str]pattern> <[str]exp> <[func]funcname> <[uint]match> <
 Exibindo os métodos de implementação de um tipo.
 
 ```
-bashsrc --doc regex.regex_t
+$ bashsrc --doc regex.regex_t
 type regex_t
 
 Implementa o(s) método(s) do objeto 'regex_t'.
