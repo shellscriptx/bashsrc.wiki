@@ -399,7 +399,7 @@ func string.len <[str]exp> => [uint]
                      $1
 ```
 
-Usando a função:
+**Usando a função:**
 
 ```
 #!/bin/bash
@@ -414,7 +414,7 @@ string.len "shell script"
 12
 ```
 
-Usando o método:
+**Usando o método:**
 
 ```
 #!/bin/bash
@@ -446,7 +446,7 @@ func string.repeat <[str]exp> <[uint]count> => [str]
                        |
                        $1
 ```
-Usando a função:
+**Usando a função:**
 ```
 #!/bin/bash
 
@@ -461,7 +461,7 @@ texto.repeat 'LINUX-' 5
 LINUX-LINUX-LINUX-LINUX-LINUX-
 ```
 
-Usando o método:
+**Usando o método:**
 
 ```
 #!/bin/bash
