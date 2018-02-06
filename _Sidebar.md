@@ -8,7 +8,9 @@
          * [Funções](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#fun%C3%A7%C3%B5es)
          * [Map](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#map)
          * [Array](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#array)
+         * [Implementação de tipos](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#implementa%C3%A7%C3%A3o-de-tipos-var)
          * [Builtin](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#biblioteca-builtinsh)
+
 
 * Bibliotecas
      * [builtin.sh](https://github.com/shellscriptx/bashsrc/wiki/builtin)
