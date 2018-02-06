@@ -427,8 +427,9 @@ função: 12
 método: 12
 ```
 
-Usando a função `string.repeat` que repete uma string 'count' vezes, cujo protótipo:
+Usando a função `string.repeat` que repete uma string 'count' vezes.
 
+**Protótipo:**
 ```
 func string.repeat <[str]exp> <[uint]count> => [str]
 ```
