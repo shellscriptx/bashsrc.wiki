@@ -364,7 +364,7 @@ var var_l string_t
 var_p='Linux'
 
 funcao(){
-    # declara como local
+    # declara 'var_l' como local
     local var_l
     var_l='Windows'
 }
@@ -372,7 +372,7 @@ funcao(){
 # Chama 'funcao' para atribuir o valor de 'val_l'.
 funcao
 
-# Executa os métodos
+# Executa o método 'toupper' dos objetos implementados.
 echo "var_g = $(var_g.toupper)"
 echo "val_l = $(var_l.toupper)"
 
@@ -382,6 +382,8 @@ echo "val_l = $(var_l.toupper)"
 var_p = LINUX
 val_l = 
 ```
+> Note que apesar do método `val_l.toupper` ter sido executado com sucesso, nenhum valor foi retornado.
+
 ### Biblioteca builtin.sh
 
 A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. 
