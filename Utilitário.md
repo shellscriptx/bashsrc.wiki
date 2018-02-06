@@ -77,6 +77,8 @@ type regex_t
 
 Implementa o(s) método(s) do objeto 'regex_t'.
 
+'S' é o identificador da variável implementada.
+
 Métodos:
 
 S.findall
@@ -93,6 +95,4 @@ S.replace
 S.nreplace
 S.fnreplace
 S.fnnreplace
-
-'S' é o identificador da variável implementada.
 ```
