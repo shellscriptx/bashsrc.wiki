@@ -24,6 +24,7 @@
      * [time.sh](https://github.com/shellscriptx/bashsrc/wiki/time)
      * [getopt.sh](https://github.com/shellscriptx/bashsrc/wiki/getopt)
      * [sort.sh](https://github.com/shellscriptx/bashsrc/wiki/sort)
+     * [rand.sh](https://github.com/shellscriptx/bashsrc/wiki/rand)
 * Tipos
      * [builtin_t](https://github.com/shellscriptx/bashsrc/wiki/builtin#fun%C3%A7%C3%B5estipos)
      * [array_t](https://github.com/shellscriptx/bashsrc/wiki/array#fun%C3%A7%C3%B5estipos)
@@ -40,3 +41,6 @@
      * [asort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
      * [szsort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
      * [sort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
+     * [arand_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
+     * [mrand_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
+     * [srand_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
