@@ -337,8 +337,11 @@ map.list meu_map
 
 ### Biblioteca builtin.sh
 
-O  **bashsrc** dispõe de uma biblioteca padrão chamada `builtin.sh` que é carregada automaticamente pelas demais bibliotecas quando importadas e que é de suma importância para o funcionamento de todo o projeto. Ao contrário suas funções não possuem uma composição 'biblioteca.funcao', sendo chamadas utilizando apenas seu nome curto.
-> Obs: somente na consulta da documentação o prefixo é requerido.
+A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. 
+
+Por padrão ela é carregada automaticamente sempre que uma biblioteca é importada em seu projeto. Ao contrário das outras funções, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
+
+> Obs: somente na consulta da documentação o prefixo `builtin.funcao` é requerido.
 
 **Exemplo:**
 
