@@ -339,16 +339,17 @@ map.list meu_map
 
 **Shell script** não possui orientação a objetos, métodos ou heranças. Porém, como qualquer outra linguagem existe o escopo de visibilidade durante a declaração de uma variável e com a abstração adequada simular a criação métodos e acesso por entidade.
 
-A função `var` é responsável por inicializar e implementar os métodos do tipo especificado.
+A função `var` é responsável por inicializar e implementar os métodos do objeto. Uma variável só pode ser implementada por um único objeto. (veja também: del)
 
 **Protótipo:**
 
 ```
 var varname ... object_t
 ```
-> Obs: pode ser informado o nome de uma ou mais variáveis.
+> `varname` nome da variável a ser implementada.
+> 'object_' nome do objeto de implementação.
 
-Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código, mas, o valor da variável da entidade só pode ser acessado dentro do seu escopo de declaração. (exceto `struct_t`)
+Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código, exceto o valor da variável da entidade que só pode ser acessada dentro do seu escopo de declaração. (exceto `struct_t`)
 
 **Exemplo:**
 
@@ -383,6 +384,48 @@ var_p = LINUX
 val_l = 
 ```
 > Note que apesar do método `val_l.toupper` ter sido executado com sucesso, nenhum valor foi retornado.
+
+**Método/Argumento posicional**
+
+Os métodos do objeto recebem o valor da variável implementada como argumento posicional `$1` em sua chamada.
+
+
+Veja o protótipo da função `string.len` que calcula o comprimento de uma string.
+
+```
+func string.len <[str]exp> => [uint]
+                     |
+                     $1
+```
+
+**Exemplo:**
+
+```
+#!/bin/bash
+
+source string.sh
+
+# usando a função
+echo -n 'função: '
+string.len "shell script"
+
+
+# Implementa 'texto' com o tipo 'string_t'
+var texto string_t
+
+# Armazena o texto
+texto='shell script'
+
+# chama o método
+echo -n 'método: ' 
+texto.len
+```
+
+**Saída:**
+```
+função: 12
+método: 12
+```
 
 ### Biblioteca builtin.sh
 
