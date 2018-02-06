@@ -397,7 +397,7 @@ func string.len <[str]exp> => [uint]
                      $1
 ```
 
-**Exemplo:**
+**Função:**
 
 ```
 #!/bin/bash
@@ -412,7 +412,7 @@ string.len "shell script"
 12
 ```
 
-**Por implementação:**
+**Método**
 
 ```
 #!/bin/bash
@@ -443,7 +443,7 @@ func string.repeat <[str]exp> <[uint]count> => [str]
                        $1
 ```
 
-**Por implementação**
+**Método**
 
 ```
 #!/bin/bash
