@@ -15,7 +15,7 @@ são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evi
 
 ### Documentação
 
-A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando e distribuída junto ao  projeto.
+A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário [bashsrc](https://github.com/shellscriptx/bashsrc/wiki/Utilit%C3%A1rio) via linha de comando e distribuída junto ao  projeto.
 
 ### Configuração
 
