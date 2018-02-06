@@ -1,5 +1,10 @@
-### Source: [sort.sh]
+### Biblioteca: [sort.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/sort.sh)
+***
+### Descrição:
 
+Implementa funções para ordenação numérica e lexical. 
+
+***
 ### Funções/Tipos:
 
 |tipo|
