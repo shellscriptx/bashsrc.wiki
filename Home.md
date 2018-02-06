@@ -19,10 +19,6 @@ são  desenvolvidas  utilizando  apenas  recursos  `built-in` e `coreutils`, evi
 
 A  documentação  padrão  está disponível no arquivo fonte de cada biblioteca e que pode ser acessada pela utilitário `bashsrc` via linha de comando e distribuída junto ao  projeto.
 
-### Ambiente
-
-Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
-
 ### Configuração
 
 Realizando download do projeto:
@@ -37,8 +33,11 @@ Por padrão utilize o `$HOME` do seu usuário.
 ```
 $ cp -r bashsrc/ ~
 ```
-Defina  as  variáveis de ambiente inserindo-as no arquivo `~/.bashrc` ou `~/.profile`
-as linhas abaixo:
+**Ambiente:**
+
+Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O bashsrc  utiliza  a variável `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
+
+Defina  as  variáveis de ambiente inserindo-as no arquivo `~/.bashrc` ou `~/.profile` as linhas abaixo:
 ```
 export BASHSRC_PATH=$HOME/bashsrc
 export PATH=$PATH:$BASHSRC_PATH/src
