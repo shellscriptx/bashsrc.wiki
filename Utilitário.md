@@ -27,9 +27,11 @@ cuja  informações  descrevem  o protótipo de declaração, argumentos, tipos 
 função. Exemplos simples e práticos também estão presentes para melhor  entendimento  e
 aplicação.
 
+```
 Sintaxe: `bashsrc --doc <srcname>.<funcname>`
+```
 
-Exemplo:
+**Exemplo:**
 
 Exibindo a documentação da função ‘ismatch’ na biblioteca ‘regex’.
 
@@ -40,10 +42,9 @@ func regex.ismatch <[str]pattern> <[str]exp> <[uint]flag> => [bool]
 
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
-Se  ‘funcname’  for  omitida,  é  exibido  o  protótipo de todas as funções e variáveis
-disponíveis.
+Se  ‘funcname’  for  omitida,  é  exibido  o  protótipo de todas as funções e variáveis disponíveis.
 
-Exemplo:
+**Exemplo:**
 ```
 $ bashsrc --doc regex
 readonly REG_ICASE=2 # [flag] - considera a diferença entre caracteres  maiúsuculos  e
