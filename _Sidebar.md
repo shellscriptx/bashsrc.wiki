@@ -37,5 +37,5 @@
      * [group_t](https://github.com/shellscriptx/bashsrc/wiki/group#fun%C3%A7%C3%B5estipos)
      * [time_t](https://github.com/shellscriptx/bashsrc/wiki/time#fun%C3%A7%C3%B5estipos)
      * [asort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
-     * [ssort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
      * [szsort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
+     * [sort_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
