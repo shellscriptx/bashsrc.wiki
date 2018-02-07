@@ -287,7 +287,7 @@ fnmap distro colunas
 [S][L][A][C][K][W][A][R][E]
 ```
 
-Utilizando o mesmo exemplo, porém aplicando `string.repeat` como função de iteração e com a passagem de um argumento.
+Também é possível passar argumentos para a função de iteração. Veja o exemplo abaixo utilizando a função `string.repeat` para triplicar os caracteres contidos na expressão.
 
 **Exemplo:**
 
@@ -304,8 +304,6 @@ fnmap distro string.repeat 3
 ```
 SSSLLLAAACCCKKKWWWAAARRREEE
 ```
-
-> Note que todos os caracteres da expressão foram triplicados, pois o número `3` refere-se ao argumento da função de iteração.
 
 **Flag types (var, array, map, func e object_t)**
 
