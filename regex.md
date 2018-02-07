@@ -36,9 +36,7 @@ func regex.findall <[str]pattern> <[str]exp> <[uint]flag> => [str]|[str] ...
 
 Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
 
-Se um ou mais grupos de captura estiverem presentes no padrão, é retornado
-
-uma lista de grupos no seguinte padrão: `fullmatch|group1|group2|...`
+Se um ou mais grupos de captura estiverem presentes no padrão, é retornado uma lista de grupos no seguinte padrão: `fullmatch|group1|group2|...`
 
 ### <a name="regex.fullmatch">func regex.fullmatch</a> ###
 ```
@@ -46,7 +44,6 @@ func regex.fullmatch <[str]pattern> <[str]exp> <[uint]flag> => [uint|uint|str]
 ```
 
 Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a string da ocorrência. 
-
 
 ### <a name="regex.match">func regex.match</a> ###
 ```
@@ -71,9 +68,7 @@ A correspondência é retornada no seguinte padrão: `start|end|match`
 func regex.split <[str]pattern> <[str]exp> <[uint]flag> => [str]
 ```
 
-Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes.
-
-Exemplo: `substring1|substring2|substring3|...`
+Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes, no seguinte padrão: `substring1|substring2|substring3|...`
 
 ### <a name="regex.ismatch">func regex.ismatch</a> ###
 ```
@@ -97,7 +92,7 @@ func regex.fngroups <[str]pattern> <[str]exp> <[str]new> <[int]count> <[uint]fla
 Substitui os retrovisores dos grupos de captura em 'new' pelo retorno de 'funcname' em 'count' ocorrências. 
 Se 'count' for igual a '-1' realiza a substituição em todas as ocorrências.
 
-Chama 'funcname' passando como argumento posicional '$1' o grupo de captura se presente com 'N'args (opcional) a cada ocorrência de 'pattern' em 'exp', subsituindo os retrovisores  \1, \2, \3 ... pelo retorno da função.
+Chama 'funcname' passando como argumento posicional '$1' o grupo de captura se presente com 'N'args (opcional) a cada ocorrência de 'pattern' em 'exp', substituindo os retrovisores  \1, \2, \3 ... pelo retorno da função.
 
 Toda a ocorrência incluindo os grupos de captura são representados pelo caractere '&' e que também é passado como argumento.
 
@@ -115,10 +110,10 @@ source regex.sh
 nums='num: 4, num: 10, num: 50'
 
 dobrar(){
-arg=$1
+    arg=$1
 
-# Efetua a operação se 'arg' for um número, caso contrário retorna o padrão.
-__isnum__ arg && echo $(($1 * 2)) || echo $1
+    # Efetua a operação se 'arg' for um número, caso contrário retorna o padrão.
+    __isnum__ arg && echo $(($1 * 2)) || echo $1
 }
 
 echo -n "Antes: "
@@ -202,7 +197,7 @@ func regex.replace <[str]pattern> <[str]exp> <[str]new> <[int]count> <[uint]flag
 
 Substitui 'count' vezes o padrão em 'pattern' por 'new'. Se 'count' for igual à '-1', aplica a substituição em todas as ocorrências. 
 
-A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), podendo utilizar retrovisores '&, \\1, \\2, \\3 ...' em 'new' se grupos de captura estiverem presentes entre parenteses '(...)'.
+A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), podendo utilizar retrovisores '&, \1, \2, \3 ...' em 'new' se grupos de captura estiverem presentes entre parênteses '(...)'.
 
 **Exemplo:**
 
