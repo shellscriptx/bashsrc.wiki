@@ -247,7 +247,7 @@ SEJA LIVRE, USE LINUX
 
 **Função como argumento:**
 
-Existem funções que recebem como argumento uma outra função que é executada a cada iteração e que recebe como argumento posicional `$1` o elemento atual, anexando o valor de retorno da função de iteração.
+Uma função que recebe como argumento outra função que é executada a cada iteração e que recebe como argumento posicional `$1` o elemento atual, anexando o valor de retorno da função de iteração.
 
 Veja o protótipo da função `fnmap` da biblioteca `builtin.sh`.
 
