@@ -16,6 +16,7 @@ Implementa estrutura de dados.
 |[struct.\_\_members\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__members__)|struct\_t|S.\_\_members\_\_|
 |[struct.\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__len__)|struct\_t|S.\_\_len\_\_|
 |[struct.\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__type__)|struct\_t|S.\_\_type\_\_|
+|[struct.\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/struct#func-struct__attr__)|struct\_t|S.\_\_attr\_\_|
 
 > 'S' é o identificador da variável implementada.
 ***
@@ -220,3 +221,12 @@ func struct.__type__ <[struct_t]name> => [str]
 ```
 
 Retorna o tipo do objeto.
+
+### <a name="struct.\_\_attr\_\_">func struct.\_\_attr\_\_</a> ###
+```
+func struct.__attr__ <[struct_t]name> => [str|str]
+```
+
+Retorna o atributo dos membros da estrutura.
+
+padrão: `membro|tipo`
