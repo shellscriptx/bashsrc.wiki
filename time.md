@@ -46,17 +46,17 @@ Implementa funções para chamada de data e hora do sistema.
 ***
 ### <a name="time\_t">struct time_t</a> ###
 
-|membro|Descrição|
-|-|-|
-|tm\_sec|Segundos|
-|tm\_min|Minuto|
-|tm\_hour|Horas|
-|tm\_mday|Dia do mês|
-|tm\_mon|Mês|
-|tm\_year|Ano|
-|tm\_wday|Dia da semana|
-|tm\_yday|Dia do ano|
-|tm\_isdst|Fuso horário|
+|membro|Tipo|Descrição|
+|-|-|-|
+|tm\_sec|uint|Segundos|
+|tm\_min|uint|Minuto|
+|tm\_hour|uint|Horas|
+|tm\_mday|uint|Dia do mês|
+|tm\_mon|uint|Mês|
+|tm\_year|uint|Ano|
+|tm\_wday|uint|Dia da semana|
+|tm\_yday|uint|Dia do ano|
+|tm\_isdst|zone|Fuso horário|
 
 ### <a name="time.today">func time.today</a> ###
 ```
