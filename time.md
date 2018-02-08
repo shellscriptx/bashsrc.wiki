@@ -275,7 +275,7 @@ Retorna um inteiro positivo representando os segundos desde:
 
 ### <a name="time.ctime">func time.ctime</a> ###
 ```
-func time.ctime => [str]
+func time.ctime <[uint]seconds> => [str]
 ```
 
 Converte o tempo em segundos para uma string data e hora local.
