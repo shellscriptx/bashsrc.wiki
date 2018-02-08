@@ -89,6 +89,7 @@ O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  
 |file|Arquivo padrão.|
 |path|Caminho válido.|
 |fd|Inteiro positivo que representa um descritor de arquivo.|
+|flag|Uma sequência de caracteres [a-zA-Z].|
 
 
 Além da `Flag type` as funções também suportam tipos de objetos implementados que contém o sufixo `_t` ou `_T` em sua nomenclatura.
