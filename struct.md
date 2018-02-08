@@ -56,20 +56,20 @@ var nome_ struct_t
 ```
 > Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
 
-Após a declaração o objeto se torna um **tipo válido** que deve ser implementado por outro objeto para atribuição do valor dos membros da estrutura.
+Após a declaração ele se torna um **objeto_t** que deve ser implementado para atribuição do valor dos membros da estrutura.
 
 **Exemplo:**
 ```
 # Implementando o tipo 'struct_t'
-var tipo_t struct_t
+var objeto_t struct_t
 
-# adicionando os membros de 'tipo_t'.
-tipo_t.__add__ membro1 uint \
-               membro2 uint \
-               membro3 uint
+# adicionando os membros da estrutura.
+objeto_t.__add__ membro1 uint \
+                 membro2 uint \
+                 membro3 uint
 
-# Implementando 'st' com 'tipo_t'
-var st tipo_t
+# Implementando 'st' com 'objeto_t'
+var st objeto_t
 
 # Atribuindo valores
 st.membro1 = 1
