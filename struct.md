@@ -98,7 +98,7 @@ estrutura.membro = "valor"     # Atribuição.
 
 A **composição de estruturas** é quando um membro é instanciado como um tipo `struct_t`, herdando os membros da estrutura especificada.
 
-Para realizar uma **composição** é necessário especificar o nome da estrutura precedida pelo caractere `*` (asterisco), seguido pelo nome do membro que irá compor a estrutura especificada.
+Para realizar uma **composição** é necessário especificar o nome da estrutura que irá compor na passagem do tipo.
 
 **Protótipo:**
 ```
