@@ -22,7 +22,19 @@ Implementa estrutura de dados.
 
 ### Sinopse:
 
-A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas previamente definidas e referenciadas em um `map` do objeto implementado para leitura e escrita.
+A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas e tipos previamente definidos e referenciados em um `map` do objeto implementado para leitura e escrita.
+
+**Protótipo:**
+```
+estrutura.__add__ membro1 tipo \
+                  membro2 tipo \
+                  membro3 tipo
+```
+ou
+```
+estrutura.__add__ membro1 tipo membro2 tipo membro3 tipo
+```
+> `tipo` pode ser uma `flag type` ou um `objeto_t` válido.
 
 O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador cuja nomenclatura de declaração requer o sufixo `_t` ou `_T`.
 
@@ -52,17 +64,17 @@ Após a declaração o objeto se torna um **tipo válido** que deve ser implemen
 var tipo_t struct_t
 
 # adicionando os membros de 'tipo_t'.
-tipo_t.__add__ membro1 \
-               membro2 \
-               membro3
+tipo_t.__add__ membro1 uint \
+               membro2 uint \
+               membro3 uint
 
 # Implementando 'st' com 'tipo_t'
 var st tipo_t
 
 # Atribuindo valores
-st.membro1 = "1"
-st.membro2 = "2"
-st.membro3 = "3"
+st.membro1 = 1
+st.membro2 = 2
+st.membro3 = 3
 ```
 
 **Leitura e gravação**
@@ -91,8 +103,8 @@ Para realizar uma **composição** é necessário especificar o nome da estrutur
 **Protótipo:**
 ```
 struct.__add__ estrutura1 \
-               *estrutura2 membro1 \
-               *estrutura3 membro2
+               membro1 estrutura2\
+               membro2 estrutura3
 ```
 **Estrutura**
 ```
@@ -111,22 +123,22 @@ source struct.sh
 var cliente_t local_t info_t struct_t
 
 # info_t
-info_t.__add__  sexo \
-                cor \
-                civil
+info_t.__add__  sexo str \
+                cor str \
+                civil str
 
 # local_t
-local_t.__add__ endereco \
-                cidade \
-                cep
+local_t.__add__ endereco  str \
+                cidade str \
+                cep uint
 
 # client_t
 # Compõe as estruturas local_t e info_t.
-cliente_t.__add__   nome \
-                    sobrenome \
-                    idade \
-                    *local_t local \
-                    *info_t info
+cliente_t.__add__   nome str \
+                    sobrenome str \
+                    idade uint \
+                    local local_t \
+                    info info_t
 
 
 # Implementa 'cliente' com o tipo 'client_t'
@@ -143,7 +155,7 @@ cliente.info.civil = 'Solteira'
 
 cliente.local.endereco = 'Rua imaginária N 000 Apt -1'
 cliente.local.cidade = 'Aiuruoca'
-cliente.local.cep = '11111-111'
+cliente.local.cep = '11111111'
 ***
 ```
 ### <a name="struct.\_\_add\_\_">func struct.\_\_add\_\_</a> ###
@@ -166,7 +178,9 @@ source struct.sh
 var user_t struct_t
 
 # Adicionando os membros da estrutura.
-user_t.__add__ name username home
+user_t.__add__ name str \
+               username str \
+               home str
 
 # Implementa 'user' 
 var user user_t
