@@ -5,16 +5,12 @@
 Implementa funções para registro de log's.
 
 ***
-### Tipos:
-
 |Tipo|
 |-|
 |[log_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-log_t)|
 |[logfile_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-logfile_t)|
 ***
-### Constantes:
-
-|Nome|Valor|Descrição|
+|Constante|Valor|Descrição|
 |-|-|-|
 |LOG_LDATE|1|Data e hora no formato longo.|
 |LOG_SDATE|2|Data e hora no formato curto.|
@@ -23,8 +19,6 @@ Implementa funções para registro de log's.
 |LOG_SDT|5|Representação curta de data e hora no formato: 'ddmmYYhhmmss'.|
 |LOG_SECS|6|Segundos decorridos desde '1970-01-01 00:00:00'.|
 ***
-### Estruturas:
-
 ### <a name="log\_t">struct log_t</a> ###
 
 |Membro|Tipo|Descrição|
@@ -41,7 +35,6 @@ Implementa funções para registro de log's.
 |file|str|Arquivo de log. Caminho completo do arquivo onde será gravado os registros.|
 
 ***
-### Funções:
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[log.format](https://github.com/shellscriptx/bashsrc/wiki/log#log.format)|-|-|
