@@ -28,6 +28,7 @@
      * [sort.sh](https://github.com/shellscriptx/bashsrc/wiki/sort)
      * [rand.sh](https://github.com/shellscriptx/bashsrc/wiki/rand)
      * [error.sh](https://github.com/shellscriptx/bashsrc/wiki/error)
+     * [log.sh](https://github.com/shellscriptx/bashsrc/wiki/log)
 * Tipos
      * [builtin_t](https://github.com/shellscriptx/bashsrc/wiki/builtin#fun%C3%A7%C3%B5estipos)
      * [array_t](https://github.com/shellscriptx/bashsrc/wiki/array#fun%C3%A7%C3%B5estipos)
