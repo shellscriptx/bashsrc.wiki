@@ -5,14 +5,12 @@
 Implementa funções para geração de números pseudo aleatórios.
 
 ***
-### Funções/Tipos:
-
 |Type|
 |-|
 |arand_t|
 |mrand_t|
 |srand_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[rand.range](https://github.com/shellscriptx/bashsrc/wiki/rand#rand.range)|-|-|
