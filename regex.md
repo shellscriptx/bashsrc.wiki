@@ -5,12 +5,10 @@
 Funções para implementação de expressões regulares estendidas (ERE).
 
 ***
-### Funções/Tipos:
-
 |Tipo|
 |-|
 |regex_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[regex.findall](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.findall)|regex_t|S.findall|
