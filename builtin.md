@@ -9,6 +9,7 @@ Implementa as funções padrão da biblioteca
 |Tipo|
 |--|
 |builtin_t|
+|object_t|
 
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -70,6 +71,9 @@ Implementa as funções padrão da biblioteca
 |[\_\_append\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__append__)|builtin_t|S.\_\_append\_\_|
 |[\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__)|builtin_t|S.\_\_fnmap\_\_|
 |[\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|builtin_t|S.\_\_iter\_\_|
+|[\_\_typeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeof__)|object_t|S.\_\_typeof\_\_|
+|[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|object_t|S.\_\_sizeof\_\_|
+|[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|object_t|S.\_\_imp\_\_|
 > 'S' é o identificador da variável.
 ***
 ## <a name="has">func has</a> ##
@@ -995,3 +999,22 @@ depende do tipo da variável.
 |-|-|
 |var|Retorna um caractere por linha.|
 |array e map|Retorna um elemento por linha.|
+
+## <a name="\_\_typeof\_\_">func \_\_typeof\_\_</a> ##
+```
+func __typeof__  <[var]varname> => [str]
+```
+Retorna o tipo do objeto implementado.
+
+## <a name="\_\_sizeof\_\_">func \_\_sizeof\_\_</a> ##
+```
+func __sizeof__  <[var]varname> => [str]
+```
+Retorna o tamanho do objeto implementado.
+
+## <a name="\_\_imp\_\_">func \_\_imp\_\_</a> ##
+```
+func __imp__  <[var]varname> => [str]
+```
+Retorna os métodos de implementação do objeto.
+
