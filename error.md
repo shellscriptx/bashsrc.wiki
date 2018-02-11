@@ -9,7 +9,7 @@ Implementa funções para manipulação de ocorrências de erro.
 
 |Tipo|
 |-|
-|[error_t](https://github.com/shellscriptx/bashsrc/wiki/error/_edit#struct-error_t)|
+|[error_t](https://github.com/shellscriptx/bashsrc/wiki/error#struct-error_t)|
 
 |Função|Tipo|Implementa 'S' com os métodos|
 |-|-|-|
