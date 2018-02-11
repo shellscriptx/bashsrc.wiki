@@ -5,14 +5,12 @@
 Implementa funções para ordenação numérica e lexical. 
 
 ***
-### Funções/Tipos:
-
 |tipo|
 |-|
 |sort_t|
 |szsort_t|
 |asort_t|
-
+***
 |Função|Tipo|Implementa 'S' com os métodos|
 |-|-|-|
 |[sort.array.int](https://github.com/shellscriptx/bashsrc/wiki/sort#sort.array.int)|asort_t|S.int|
