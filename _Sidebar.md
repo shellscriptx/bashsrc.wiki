@@ -49,3 +49,5 @@
      * [mrand_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
      * [srand_t](https://github.com/shellscriptx/bashsrc/wiki/sort#fun%C3%A7%C3%B5estipos)
      * [error_t](https://github.com/shellscriptx/bashsrc/wiki/error#fun%C3%A7%C3%B5estipos)
+     * [log_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-log_t)
+     * [logfile_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-logfile_t)
