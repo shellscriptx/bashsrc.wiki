@@ -5,12 +5,10 @@
 Implementa funções para chamada de data e hora do sistema.
 
 ***
-### Funções/Tipos:
-
 |Tipo|
 |-|
 |[time\_t](https://github.com/shellscriptx/bashsrc/wiki/time#struct-time\_t)|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[time.today](https://github.com/shellscriptx/bashsrc/wiki/time#time.today)|-|-|
