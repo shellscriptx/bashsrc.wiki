@@ -3,12 +3,11 @@
 ### Descrição:
 Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 ***
-### Funções/Tipos:
 |Tipos|
 |-|
 |path_t|
 |fileinfo_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[filepath.ext](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.ext)|path_t|S.ext|
