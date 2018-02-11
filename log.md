@@ -9,8 +9,8 @@ Implementa funções para registro de log's.
 
 |Tipo|
 |-|
-|[log_t](https://github.com/shellscriptx/bashsrc/wiki/error#struct-log_t)|
-|[logfile_t](https://github.com/shellscriptx/bashsrc/wiki/error#struct-logfile_t)|
+|[log_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-log_t)|
+|[logfile_t](https://github.com/shellscriptx/bashsrc/wiki/log#struct-logfile_t)|
 
 ### Constantes:
 
