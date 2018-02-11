@@ -20,7 +20,7 @@ Implementa funções para registro de log's.
 |LOG_SDATE|2|Data e hora no formato curto.|
 |LOG_HOUR|3|Hora do formato '%H:%M:%S'.|
 |LOG_DATE|4|Data no formato '%d/%m/%Y'.|
-|LOG_LONG|5|Representação curta de data e hora no formato: 'ddmmYYhhmmss'.|
+|LOG_SDT|5|Representação curta de data e hora no formato: 'ddmmYYhhmmss'.|
 |LOG_SECS|6|Segundos decorridos desde '1970-01-01 00:00:00'.|
 ***
 ### Estruturas:
