@@ -5,12 +5,10 @@
 Implementa funções para manipulação de elementos em um array indexado.
 
 ***
-### Funções/Tipos:
-
 |Tipo|
 |-|
 |array_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[array.append](https://github.com/shellscriptx/bashsrc/wiki/array#array.append)|array_t|S.append|
