@@ -9,7 +9,7 @@ Implementa funções para manipulação de ocorrências de erro.
 
 |Tipo|
 |-|
-|error_t|
+|[error_t](https://github.com/shellscriptx/bashsrc/wiki/error/_edit#struct-error_t)|
 
 |Função|Tipo|Implementa 'S' com os métodos|
 |-|-|-|
@@ -29,7 +29,16 @@ Implementa funções para manipulação de ocorrências de erro.
 |[error.func](https://github.com/shellscriptx/bashsrc/wiki/error#error.func)|-|-|
 |[error.line](https://github.com/shellscriptx/bashsrc/wiki/error#error.line)|-|-|
 |[error.args](https://github.com/shellscriptx/bashsrc/wiki/error#error.args)|-|-|
+> 'S' é o identificador da variável implementada.
+***
+### <a name="error\_t">struct error_t</a> ###
 
+|Membro|Tipo|Descrição|
+|-|-|-|
+|code|uint|Código do erro.|
+|line|uint|Número da linha.|
+|func|str|Nome da função que disparou o erro.|
+|error|str|Mensagem de erro.|
 
 ### <a name="error.resume">func error.resume</a> ###
 ```
