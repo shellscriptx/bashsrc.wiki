@@ -5,12 +5,10 @@
 Implementa funções para manipulação de elementos em um array associativo.
 
 ***
-### Funções/Tipos:
-
 |Tipo|
 |-|
 |map_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[map.clone](https://github.com/shellscriptx/bashsrc/wiki/map#map.clone)|map_t|S.clone|
