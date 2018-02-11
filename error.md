@@ -5,12 +5,10 @@ func error.resume <[bool]option>
 
 Habilita/Desabilita a rotina para tratamento de erro em tempo de execução.
 
-Flags:
-
-false - Se ocorrer um erro, uma mensagem é exibida contendo as informações da
-pilha de rastreamento e a execução do script é interrompida (padrão).
-
-true - Nâo interrompe a execução em caso de erro.
+|Option|Descrição|
+|-|-|
+|false|Se ocorrer um erro, uma mensagem é exibida contendo as informações da pilha de rastreamento e a execução do script é interrompida (padrão).|
+|true|Nâo interrompe a execução em caso de erro.|
 
 **Exemplo:**
 ``` 
