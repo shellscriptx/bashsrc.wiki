@@ -1,3 +1,16 @@
+### Biblioteca: [error.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/error.sh)
+***
+### Descrição:
+
+Implementa funções para manipulação de ocorrências de erro.
+
+***
+### Funções/Tipos:
+
+|Tipo|
+|-|
+|error_t|
+
 |Função|Tipo|Implementa 'S' com os métodos|
 |-|-|-|
 |[error.resume](https://github.com/shellscriptx/bashsrc/wiki/error#error.resume)|-|-|
