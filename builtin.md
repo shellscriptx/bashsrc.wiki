@@ -76,6 +76,7 @@ _Todos os objetos são implementados por **object_t**._
 |[\_\_typeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeof__)|object_t|S.\_\_typeof\_\_|
 |[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|object_t|S.\_\_sizeof\_\_|
 |[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|object_t|S.\_\_imp\_\_|
+|[\_\_del\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__del__)|object_t|S.\_\_del\_\_|
 > 'S' é o identificador da variável.
 ***
 ## <a name="has">func has</a> ##
