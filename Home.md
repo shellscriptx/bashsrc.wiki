@@ -1,5 +1,7 @@
 ## bashsrc 1.0.0
 
+![bashsrc](https://github.com/shellscriptx/bashsrc/blob/dev/bashsrc.png)
+
 ### Sobre
 
 O  **bashsrc**  é  um  projeto open source distribuído em uma coleção de bibliotecas desenvolvidas em shell script contendo um conjunto de funções úteis que  oferece  ao  desenvolvedor um estilo de programação funcional com implementação de tipos. 
