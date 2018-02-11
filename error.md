@@ -1,3 +1,23 @@
+|Função|Tipo|Implementa 'S' com os métodos|
+|-|-|-|
+|[error.resume](https://github.com/shellscriptx/bashsrc/wiki/error#error.resume)|-|-|
+|[error.strerror](https://github.com/shellscriptx/bashsrc/wiki/error#error.strerror)|-|-|
+|[error.warn](https://github.com/shellscriptx/bashsrc/wiki/error#error.warn)|-|-|
+|[error.format](https://github.com/shellscriptx/bashsrc/wiki/error#error.format)|-|-|
+|[error.errort](https://github.com/shellscriptx/bashsrc/wiki/error#error.errort)|-|-|
+|[error.errortf](https://github.com/shellscriptx/bashsrc/wiki/error#error.errortf)|-|-|
+|[error.trace](https://github.com/shellscriptx/bashsrc/wiki/error#error.trace)|-|-|
+|[error.code](https://github.com/shellscriptx/bashsrc/wiki/error#error.code)|-|-|
+|[error.stack](https://github.com/shellscriptx/bashsrc/wiki/error#error.stack)|-|-|
+|[error.arg](https://github.com/shellscriptx/bashsrc/wiki/error#error.arg)|-|-|
+|[error.type](https://github.com/shellscriptx/bashsrc/wiki/error#error.type)|-|-|
+|[error.value](https://github.com/shellscriptx/bashsrc/wiki/error#error.value)|-|-|
+|[error.msg](https://github.com/shellscriptx/bashsrc/wiki/error#error.msg)|-|-|
+|[error.func](https://github.com/shellscriptx/bashsrc/wiki/error#error.func)|-|-|
+|[error.line](https://github.com/shellscriptx/bashsrc/wiki/error#error.line)|-|-|
+|[error.args](https://github.com/shellscriptx/bashsrc/wiki/error#error.args)|-|-|
+
+
 ### <a name="error.resume">func error.resume</a> ###
 ```
 func error.resume <[bool]option>
