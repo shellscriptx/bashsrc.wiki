@@ -11,6 +11,8 @@ Implementa as funções padrão da biblioteca
 |builtin_t|
 |object_t|
 
+_Todos os objetos são implementados por **object_t**._
+
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[has](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)|-|-|
