@@ -5,12 +5,10 @@
 Implementa funções para operações no sistema operacional.
 
 ***
-### Funções/Tipos:
-
 |Tipo|
 |-|
 |file_t|
-
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[os.chdir](https://github.com/shellscriptx/bashsrc/wiki/os#os.chdir)|-|-|
