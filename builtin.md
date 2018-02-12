@@ -76,6 +76,7 @@ _Todos os objetos são implementados por **object_t**._
 |[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|object_t|S.\_\_sizeof\_\_|
 |[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|object_t|S.\_\_imp\_\_|
 |[\_\_del\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__del__)|object_t|S.\_\_del\_\_|
+|[\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__attr__)|object_t|S.\_\_attr\_\_|
 > 'S' é o identificador da variável.
 ***
 ## <a name="has">func has</a> ##
@@ -1020,3 +1021,8 @@ func __imp__  <[var]varname> => [str]
 ```
 Retorna os métodos de implementação do objeto.
 
+## <a name="\_\_imp\_\_">func \_\_imp\_\_</a> ##
+```
+func __attr__  <[var]varname> => [str]
+```
+Retorna o atributo do objeto implementado.
