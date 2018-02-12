@@ -546,13 +546,15 @@ LINUX-LINUX-LINUX-LINUX-LINUX-
 
 ### Biblioteca builtin.sh
 
-A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. 
+A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. Além disso contém os recursos principais e fundamentais para o eco sistema `bashsrc`, cuja importação deve **preceder  qualquer outra biblioteca**.
 
-Por padrão ela é carregada automaticamente sempre que uma biblioteca é importada em seu projeto. Ao contrário das outras funções, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
+Ao contrário das outras funções, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
 
 **Protótipo:**
 
-```funcao```
+```
+funcao
+```
 
 > Obs: somente na consulta da documentação o prefixo `builtin.funcao` é requerido.
 
