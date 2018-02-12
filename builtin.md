@@ -84,11 +84,25 @@ _A variável implementada por **ptr_r** é um ponteiro, ou seja, as alterações
 ***
 ## <a name="var">func var</a> ##
 ```
-func var varname ... <[type]object_t> 
+func var varname ... <[type]object_t> => [bool]
 ```
 Inicializa 'varname' implementando os métodos de 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
+
+**Exemplo:**
+
+Implementando o tipo `string_t`
+
+```
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+var v1 v2 v3 string_t
+```
+```
 
 ## <a name="has">func has</a> ##
 ```
