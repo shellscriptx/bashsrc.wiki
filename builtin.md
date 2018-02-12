@@ -16,6 +16,7 @@ _A variável implementada por **ptr_r** é um ponteiro, ou seja, as alterações
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
+|[var](https://github.com/shellscriptx/bashsrc/wiki/builtin#var)|-|-|
 |[has](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)|-|-|
 |[swap](https://github.com/shellscriptx/bashsrc/wiki/builtin#swap)|-|-|
 |[sum](https://github.com/shellscriptx/bashsrc/wiki/builtin#sum)|-|-|
@@ -81,6 +82,14 @@ _A variável implementada por **ptr_r** é um ponteiro, ou seja, as alterações
 |[\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__attr__)|object_t|S.\_\_attr\_\_|
 > 'S' é o identificador da variável.
 ***
+## <a name="var">func var</a> ##
+```
+func var varname ... <[type]object_t> 
+```
+Inicializa 'varname' implementando os métodos de 'object_t'
+
+Pode ser especificada uma ou mais variáveis.
+
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
