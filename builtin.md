@@ -101,8 +101,22 @@ source builtin.sh
 source string.sh
 
 var v1 v2 v3 string_t
+
+v1='foo'
+v2='FOO'
+V3='foo'
+
+v1.toupper
+v2.tolower
+v3.reverse
 ```
+
+**Saída:**
 ```
+FOO
+foo
+oof
+``` 
 
 ## <a name="has">func has</a> ##
 ```
