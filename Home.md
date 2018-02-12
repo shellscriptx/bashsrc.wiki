@@ -33,7 +33,7 @@ Por padrão utilize o `$HOME` do seu usuário.
 ```
 $ cp -r bashsrc/ ~
 ```
-**Ambiente:**
+### Ambiente
 
 Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O **bashsrc** utiliza a variável de ambiente `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
 
