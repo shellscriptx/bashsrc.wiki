@@ -69,6 +69,7 @@ func user.getlogin <[user_t]struct> <[str]username> => [bool]
 ```
 
 Salva em 'struct' as informações do usuário especificado.
+
 Retorna 'true' para sucesso, caso contrário 'false'.
 
 
