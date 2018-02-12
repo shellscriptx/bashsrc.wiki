@@ -6,7 +6,8 @@ Implementa as funções padrão da biblioteca
 ***
 |Tipo|
 |--|
-|builtin_t|
+|var_t|
+|ptr_t|
 |object_t|
 
 _Todos os objetos são implementados por **object_t**._
@@ -46,31 +47,31 @@ _Todos os objetos são implementados por **object_t**._
 |[all](https://github.com/shellscriptx/bashsrc/wiki/builtin#all)|-|-|
 |[any](https://github.com/shellscriptx/bashsrc/wiki/builtin#any)|-|-|
 |[del](https://github.com/shellscriptx/bashsrc/wiki/builtin#del)|-|-|
-|[\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__type__)|builtin_t|S.\_\_type\_\_|
-|[\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__len__)|builtin_t|S.\_\_len\_\_|
-|[\_\_quote\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__quote__)|builtin_t|S.\_\_quote\_\_|
-|[\_\_typeval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeval__)|builtin_t|S.\_\_typeval\_\_|
-|[\_\_isnum\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnum__)|builtin_t|S.\_\_isnum\_\_|
-|[\_\_isnull\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnull__)|builtin_t|S.\_\_isnull\_\_|
-|[\_\_in\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__in__)|builtin_t|S.\_\_in\_\_|
-|[\_\_dec\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__dec__)|builtin_t|S.\_\_dec\_\_|
-|[\_\_eq\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__eq__)|builtin_t|S.\_\_eq\_\_|
-|[\_\_ne\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ne__)|builtin_t|S.\_\_ne\_\_|
-|[\_\_gt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__gt__)|builtin_t|S.\_\_gt\_\_|
-|[\_\_ge\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ge__)|builtin_t|S.\_\_ge\_\_|
-|[\_\_lt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lt__)|builtin_t|S.\_\_lt\_\_|
-|[\_\_le\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__le__)|builtin_t|S.\_\_le\_\_|
-|[\_\_float\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__float__)|builtin_t|S.\_\_float\_\_|
-|[\_\_upper\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__upper__)|builtin_t|S.\_\_upper\_\_|
-|[\_\_lower\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lower__)|builtin_t|S.\_\_lower\_\_|
-|[\_\_swapcase\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__swapcase__)|builtin_t|S.\_\_swapcase\_\_|
-|[\_\_rev\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rev__)|builtin_t|S.\_\_rev\_\_|
-|[\_\_repl\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__repl__)|builtin_t|S.\_\_repl\_\_|
-|[\_\_rm\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rm__)|builtin_t|S.\_\_rm\_\_|
-|[\_\_insert\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__insert__)|builtin_t|S.\_\_insert\_\_|
-|[\_\_append\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__append__)|builtin_t|S.\_\_append\_\_|
-|[\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__)|builtin_t|S.\_\_fnmap\_\_|
-|[\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|builtin_t|S.\_\_iter\_\_|
+|[\_\_type\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__type__)|var_t|S.\_\_type\_\_|
+|[\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__len__)|var_t|S.\_\_len\_\_|
+|[\_\_quote\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__quote__)|var_t|S.\_\_quote\_\_|
+|[\_\_typeval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeval__)|var_t|S.\_\_typeval\_\_|
+|[\_\_isnum\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnum__)|var_t|S.\_\_isnum\_\_|
+|[\_\_isnull\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnull__)|var_t|S.\_\_isnull\_\_|
+|[\_\_in\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__in__)|var_t|S.\_\_in\_\_|
+|[\_\_dec\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__dec__)|var_t|S.\_\_dec\_\_|
+|[\_\_eq\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__eq__)|var_t|S.\_\_eq\_\_|
+|[\_\_ne\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ne__)|var_t|S.\_\_ne\_\_|
+|[\_\_gt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__gt__)|var_t|S.\_\_gt\_\_|
+|[\_\_ge\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ge__)|var_t|S.\_\_ge\_\_|
+|[\_\_lt\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lt__)|var_t|S.\_\_lt\_\_|
+|[\_\_le\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__le__)|var_t|S.\_\_le\_\_|
+|[\_\_float\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__float__)|var_t, ptr_t|S.\_\_float\_\_|
+|[\_\_upper\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__upper__)|var_t, ptr_t|S.\_\_upper\_\_|
+|[\_\_lower\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__lower__)|var_t, ptr_t|S.\_\_lower\_\_|
+|[\_\_swapcase\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__swapcase__)|var_t, ptr_t|S.\_\_swapcase\_\_|
+|[\_\_rev\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rev__)|var_t, ptr_t|S.\_\_rev\_\_|
+|[\_\_repl\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__repl__)|var_t, ptr_t|S.\_\_repl\_\_|
+|[\_\_rm\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__rm__)|var_t, ptr_t|S.\_\_rm\_\_|
+|[\_\_ins\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__ins__)|var_t, ptr_t|S.\_\_insert\_\_|
+|[\_\_app\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__app__)|var_t, ptr_t|S.\_\_append\_\_|
+|[\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__)|var_t, ptr_t|S.\_\_fnmap\_\_|
+|[\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|var_t|S.\_\_iter\_\_|
 |[\_\_typeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeof__)|object_t|S.\_\_typeof\_\_|
 |[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|object_t|S.\_\_sizeof\_\_|
 |[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|object_t|S.\_\_imp\_\_|
