@@ -544,7 +544,7 @@ texto.repeat 5
 LINUX-LINUX-LINUX-LINUX-LINUX-
 ```
 
-### Biblioteca builtin.sh
+### builtin.sh
 
 A biblioteca `builtin` contém as funções básicas para declaração de tipos, iteração de elementos, loops e etc. Além disso contém os recursos principais e fundamentais para o eco sistema `bashsrc`, cuja importação deve **preceder  qualquer outra biblioteca**.
 
