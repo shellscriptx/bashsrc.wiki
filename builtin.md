@@ -11,6 +11,8 @@ Implementa as funções padrão da biblioteca
 |object_t|
 
 _Todos os objetos são implementados por **object_t**._
+
+_As variáveis implementados por **ptr_r** são ponteiros, ou seja, as alterações ocorrem diretamente no objeto._
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
