@@ -7,7 +7,7 @@ Implementa funções para consulta de usuários do sistema.
 ***
 |Tipo|
 |-|
-|file_t|
+|file\_t|(https://github.com/shellscriptx/bashsrc/wiki/time#struct-file\_t)|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -19,4 +19,3 @@ Implementa funções para consulta de usuários do sistema.
 |[user.getuser](https://github.com/shellscriptx/bashsrc/wiki/user#user.getuser)|-|-|
 > 'S' é o identificador da variável implementada.
 ***
-
