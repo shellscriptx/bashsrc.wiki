@@ -7,7 +7,7 @@ Implementa funções para obter informações do processador.
 ***
 |Tipo|
 |-|
-|cpuinfo_t|
+|[cpuinfo_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-cpuinfo_t)|
 ***
 ### <a name="cpuinfo\_t">struct cpuinfo_t</a> ###
 
