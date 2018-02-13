@@ -2,7 +2,7 @@
 ***
 ### Descrição:
 
-Implementa as funções de loop, listas, implementação de tipos e etc.
+Biblioteca padrão para implementação e tratamento de "tipos", manipulação de listas, loops, conversão e etc.
 ***
 |Tipo|
 |--|
