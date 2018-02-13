@@ -1060,6 +1060,12 @@ func __imp__  <[var]varname> => [str]
 ```
 Retorna os métodos de implementação do objeto.
 
+## <a name="\_\_del\_\_">func \_\_del\_\_</a> ##
+```
+func __del__  <[var]varname> ... => [bool]
+```
+Apaga da memória os objetos implementados e seus elementos inclusive (somente array).
+
 ## <a name="\_\_attr\_\_">func \_\_attr\_\_</a> ##
 ```
 func __attr__  <[var]varname> => [str]
