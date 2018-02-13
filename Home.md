@@ -43,6 +43,8 @@ export BASHSRC_PATH=$HOME/bashsrc
 export PATH=$PATH:$BASHSRC_PATH/src
 export PATH=$PATH:$BASHSRC_PATH/bin
 ```
+> Caso tenha selecionado um diretório diferente para o projeto, substitua a variável '$HOME' pela localização designada.
+
 Carregando as configurações:
 ```
 $ . ~/.bashrc
