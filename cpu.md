@@ -40,10 +40,12 @@ Implementa funções para obter informações do processador.
 
 ### <a name="cpu.getinfo">func cpu.getinfo</a> ###
 ```
-func cpu.getinfo <[cpuinfo_t[]]struct> => [uint]
+func cpu.getinfo <[cpuinfo_t[]]struct> => [bool]
 ```
 
 Obtem as informações da cpu e salva no array implementado por 'cpuinfo_t'
+
+Retorna 'true' para sucesso, caso contrário 'false.'
 
 **Exemplo:**
 ```
