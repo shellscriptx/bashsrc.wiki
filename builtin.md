@@ -2,7 +2,7 @@
 ***
 ### Descrição:
 
-Implementa as funções padrão da biblioteca
+Implementa as funções de loop, listas, implementação de tipos e etc.
 ***
 |Tipo|
 |--|
