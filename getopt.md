@@ -88,7 +88,6 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
 |path|Caminho válido.|
-|fd|Inteiro positivo que representa um descritor de arquivo.|
 
 **Exemplo 1:**
 
