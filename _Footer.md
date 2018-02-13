@@ -4,7 +4,7 @@
 
 ### Desenvolvedor
 
-* Juliano Santos [SHAMAN]
+* Juliano Santos [(SHAMAN)](https://t.me/x_SHAMAN_x)
 
 ### Comunidades
 
