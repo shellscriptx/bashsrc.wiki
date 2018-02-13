@@ -46,9 +46,9 @@ Implementa funções para chamada de data e hora do sistema.
 
 |membro|Tipo|Descrição|
 |-|-|-|
-|tm\_sec|uint|Segundos|
+|tm\_sec|uint|Segundo|
 |tm\_min|uint|Minuto|
-|tm\_hour|uint|Horas|
+|tm\_hour|uint|Hora|
 |tm\_mday|uint|Dia do mês|
 |tm\_mon|uint|Mês|
 |tm\_year|uint|Ano|
