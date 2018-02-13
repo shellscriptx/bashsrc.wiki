@@ -2,7 +2,7 @@
 ***
 ### Descrição:
 
-Implementa funções para manipulação de elementos em um array associativo.
+Implementa funções para obter informações do processador.
 
 ***
 |Tipo|
