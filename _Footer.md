@@ -2,11 +2,11 @@
 
 * E-mail: shellscriptx@gmail.com
 
-**Autor**
+### Desenvolvedor
 
 * Juliano Santos [SHAMAN]
 
-**Comunidade**
+### Comunidades
 
 * [Telegram (grupo)](https://t.me/shellscript_x)
 
