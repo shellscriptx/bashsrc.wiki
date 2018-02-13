@@ -35,7 +35,7 @@ $ cp -r bashsrc/ ~
 ```
 ### Ambiente
 
-Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O **bashsrc** utiliza a variável de ambiente `BASHSRC_PATH` onde é definido o diretório padrão contendo as bibliotecas/binários.
+Para utilizar quaisquer bibliotecas é necessário configurar previamente o  ambiente.  O **bashsrc** utiliza a variável `BASHSRC_PATH` para definir o diretório padrão contendo as bibliotecas/binários.
 
 Insira os valores das variáveis abaixo no arquivo `~/.bashrc` ou `~/.profile`:
 ```
