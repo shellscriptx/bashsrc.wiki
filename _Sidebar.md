@@ -29,3 +29,4 @@
      * [rand.sh](https://github.com/shellscriptx/bashsrc/wiki/rand)
      * [error.sh](https://github.com/shellscriptx/bashsrc/wiki/error)
      * [log.sh](https://github.com/shellscriptx/bashsrc/wiki/log)
+     * [cpu.sh](https://github.com/shellscriptx/bashsrc/wiki/cpu)
