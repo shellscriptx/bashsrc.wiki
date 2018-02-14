@@ -29,7 +29,7 @@ A importação carrega na memória as funções, tipos e variáveis declaradas, 
 
 A biblioteca `builtin` é composta por funções básicas para declaração de tipos, iteração de elementos, loops e etc. Todavia é de suma importância e imprescindível para o funcionamento do eco sistema do bashsrc e cuja **importação deve preceder qualquer outra biblioteca**.
 
-Ao contrário das demais funções, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
+Ao contrário das funções das demais bibliotecas, as funções `builtin` não possuem o prefixo da biblioteca, sendo referenciadas apenas por seu identificador curto.
 
 **Protótipo:**
 
