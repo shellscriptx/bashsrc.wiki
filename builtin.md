@@ -1064,7 +1064,7 @@ Retorna os métodos de implementação do objeto.
 ```
 func __del__  <[var]varname> ... => [bool]
 ```
-Apaga da memória os objetos implementados e seus elementos inclusive (somente array).
+Apaga da memória os objetos implementados.
 
 ## <a name="\_\_attr\_\_">func \_\_attr\_\_</a> ##
 ```
