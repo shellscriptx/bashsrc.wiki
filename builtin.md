@@ -8,9 +8,9 @@ Biblioteca padrão para implementação e tratamento de "tipos", manipulação d
 |--|
 |var_t|
 |ptr_t|
-|object_t|
+|obj_t|
 
-_Todos os objetos são implementados por **object_t**._
+_Todos os objetos são implementados por **obj_t**._
 
 _A variável implementada por **ptr_r** é um ponteiro, ou seja, as alterações realizadas pelos métodos refletem diretamente no objeto._
 ***
