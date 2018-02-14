@@ -12,7 +12,7 @@ Biblioteca padrão para implementação e tratamento de "tipos", manipulação d
 
 _Todos os objetos são implementados por **obj_t**._
 
-_A variável implementada por **ptr_r** é um ponteiro, ou seja, as alterações realizadas pelos métodos refletem diretamente no objeto._
+_A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações realizadas pelos métodos refletem diretamente no objeto._
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
