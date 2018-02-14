@@ -8,7 +8,7 @@ O texto a seguir é um guia rápido e introdutório de como utilizar esses recur
 
 ### Importando biblioteca
 
-Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome da biblioteca.
+Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome.
 
 **Exemplo:**
 ```
