@@ -94,7 +94,7 @@ Pode ser especificada uma ou mais variáveis.
 
 Implementando o tipo `string_t`
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -133,7 +133,7 @@ func swap  <[var]name1> <[var]name2>
 **Exemplo:**
 
 Troca os valores entre 'var1' e 'var2'.
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -195,7 +195,7 @@ O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
 
 Filtrando somente os números pares de um array.
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -224,7 +224,7 @@ filter nums par
 
 Utilizando a função 'string.isupper' para listar somente os caracteres maiúsculos.
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -285,7 +285,7 @@ Converte para inteiro a base hexadecimal em 'base'.
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -327,7 +327,7 @@ Retorna o comprimento de 'name'.
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -362,7 +362,7 @@ a partir de 'min' até 'max' com 'step' intervalos.
 
 Contagem regressiva de '2' até '-2'.
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -382,7 +382,7 @@ range 2 -2 -1
 
 Imprimindo somente os números pares de '1' à '10'.
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -409,7 +409,7 @@ atual do elemento como argumento posicional '$1' com 'N'args (opcional).
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -499,7 +499,7 @@ A nomenclatura original da função é mantida, podendo ser chamada diretamente.
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -556,7 +556,7 @@ Se o objeto for do tipo map, a chave é ignorada e somente o elemento é copiado
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -601,7 +601,7 @@ Retorna uma lista iterável de elementos únicos contidos em 'source', emitindo 
 Pode ser especificado um ou mais objetos do tipo var, array ou map.
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -659,7 +659,7 @@ Considere o conteúdo do arquivo `cores.txt` a seguir:
 8 - laranja
 ```
 **Código:**
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -720,7 +720,7 @@ Retorna o resultado e o resto da divisão de 'x' pelo divisor 'y'.
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -752,7 +752,7 @@ São suportados todos os operadores condicionais do comando 'if'
 
 Listando somente os números maiores que '10' e menores que '20' em um determinado arquivo.
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -783,7 +783,7 @@ dirs.txt
 /home/usuario/.bashrc
 ```
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
