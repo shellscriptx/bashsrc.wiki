@@ -11,13 +11,13 @@ O texto a seguir é um guia rápido e introdutório de como utilizar esses recur
 Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome.
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source biblioteca.sh
 ```
 ou
-```
+```bash
 #!/bin/bash
 
 . biblioteca.sh
@@ -43,7 +43,7 @@ funcao
 
 Utilizando uma função `builtin` para converter um número inteiro para binário (base 2).
 
-```
+```bash
 #!/bin/bash
 
 # Importando
@@ -149,7 +149,7 @@ Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor
 
 Utilizando a função `str.compare` para comparar duas strings e que retorna '0' se forem iguais ou '1' para diferentes.
 
-```
+```bash
 # Comparando as strings.
 str.compare "shell script" "SHELL SCRIPT"
 echo $?
@@ -163,7 +163,7 @@ Também é possível verificar o status da função executando-a diretamente em 
 
 **Exemplo:**
 
-```
+```bash
 if str.compare "shell" "shell"; then
     echo "Iguais"
 else
@@ -173,7 +173,7 @@ fi
 
 ou
 
-```
+```bash
 str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 ```
 
@@ -208,7 +208,7 @@ string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
 
 Utilizando a função acima para realizar a substituição de uma string por outra em uma expressão.
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -226,12 +226,12 @@ Programar em [shell script] é vida.
 
 Para capturar o retorno de uma função é necessário chamá-la em um sub-shell utilizando o conjunto de expansão `$(...)`.
 
-```
+```bash
 var=$(funcao arg1 arg2 ...)
 ```
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -260,7 +260,7 @@ funcao1 "$(funcao2 "$(funcao 3)")"
 ```
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -299,7 +299,7 @@ A função `fnmap` lê os caracteres armazenados em `name` e cada iteração cha
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -324,7 +324,7 @@ Também é possível passar argumentos para a função de iteração. Veja o exe
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -352,7 +352,7 @@ func swap <[var]name1> <[var]name2>
 ```
 
 **Código:**
-```
+```bash
 # Variáveis
 var1=10
 var2=20
@@ -372,7 +372,7 @@ Um `map` é um **array associativo** que possui uma estrutura de dados composta 
 Para declarar um array associativo utilize os comandos `local` ou `declare` com parâmetro `-A` seguido pelo identificador da variável.
 
 **Exemplo:**
-```
+```bash
 local -A var=()
 declare -A var=()
 ```
@@ -386,7 +386,7 @@ Array é uma estrutura de dados que armazena uma coleção de elementos que são
 Para declarar um array indexado utilize os comandos `local` ou `declare` com o parâmetro `-a` seguido pelo identificador da variável.
 
 **Exemplo:**
-```
+```bash
 local -a var=()
 declare -a var=()
 ```
@@ -394,7 +394,7 @@ declare -a var=()
 Uma variável também pode ser considerada como um `array indexado` podendo ser referenciada diretamente sem uma declaração explicita.
 
 **Exemplo:**
-```
+```bash
 var=(item1 item2 ...)
 var[10]='item10'
 ```
@@ -412,7 +412,7 @@ func map.list <[map]name> => [key|object]
 ```
 
 **Código:**
-```
+```bash
 /* INCORRETO */
 # Não é um tipo 'map'
 meu_map=''
@@ -446,7 +446,7 @@ Todo o `objeto` implementado é **global**, ou seja, seus métodos são visívei
 
 **Exemplo:**
 
-```
+```bash
 !/bin/bash
 
 source string.sh
@@ -494,7 +494,7 @@ func string.len <[str]exp> => [uint]
 
 **Usando a função:**
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -509,7 +509,7 @@ string.len "shell script"
 
 **Usando o método:**
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -540,7 +540,7 @@ func string.repeat <[str]exp> <[uint]count> => [str]
                        $1
 ```
 **Usando a função:**
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -556,7 +556,7 @@ LINUX-LINUX-LINUX-LINUX-LINUX-
 
 **Usando o método:**
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
