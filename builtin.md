@@ -130,24 +130,9 @@ Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
 ```
 func swap  <[var]name1> <[var]name2>
 ```
+Troca o valor de 'name1' pelo valor de 'name2'.
 
-**Exemplo:**
-
-Troca os valores entre 'var1' e 'var2'.
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-var1=10
-var2=30
-
-swap var1 var2
-echo $var1
-30
-echo $var2
-10
-```
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#swap)
 
 ## <a name="sum">func sum</a> ##
 ```
