@@ -5,5 +5,20 @@ _Essa página tem como objetivo divulgar exemplos de códigos e aplicações pr�
 ```bash
 #!/bin/bash
 
-sum 10 20 30
+source builtin.sh
+source string.sh
+
+sum $(string.len "$(< arquivo)")
+```
+
+ou
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+texto=$(< arquivo)
+
+len texto
 ```
