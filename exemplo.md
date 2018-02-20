@@ -1,7 +1,8 @@
 _Essa página tem como propósito divulgar exemplos de códigos e aplicações práticas no uso das funções disponíveis nas bibliotecas do **BASHSRC**._
 
-### has 
+## has 
 
+**Código:**
 ```bash
 #!/bin/bash
 
@@ -15,4 +16,8 @@ if has 'mundo' on "$texto"; then
 else
     echo "Não contém"
 fi
+```
+**Saída:**
+```
+Contém
 ```
