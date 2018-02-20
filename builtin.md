@@ -122,8 +122,9 @@ oof
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
 ```
-
 Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
+
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#has)
 
 ## <a name="swap">func swap</a> ##
 ```
