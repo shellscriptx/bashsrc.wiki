@@ -106,7 +106,7 @@ func swap  <[var]name1> <[var]name2>
 ```
 Troca o valor de 'name1' pelo valor de 'name2'.
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#builtin)
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#swap)
 
 ## <a name="sum">func sum</a> ##
 ```
@@ -194,19 +194,7 @@ func htoi  <[hex]base> => [int]
 
 Converte para inteiro a base hexadecimal em 'base'.
 
-**Exemplo:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-htoi 0xfc3
-```
-**Saída:**
-```
-4035
-```
-
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#htoi)
 
 ## <a name="btoi">func btoi</a> ##
 ```
@@ -1105,4 +1093,19 @@ filter letras string.isupper
 **Saída:**
 ```
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
+```
+
+## htoi
+
+**Código:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+htoi 0xfc3
+```
+**Saída:**
+```
+4035
 ```
