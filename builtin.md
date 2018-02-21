@@ -4,11 +4,6 @@
 
 Biblioteca padrão para implementação e tratamento de "tipos", manipulação de listas, loops, conversão e etc.
 ***
-#### Exemplos:
-* [has](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)
-* [swap](https://github.com/shellscriptx/bashsrc/wiki/builtin#swap)
-
-***
 |Tipo|
 |--|
 |var_t|
@@ -95,33 +90,7 @@ Inicializa 'varname' implementando os métodos de 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
 
-**Exemplo:**
-
-Implementando o tipo `string_t`
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source string.sh
-
-var v1 v2 v3 string_t
-
-v1='foo'
-v2='FOO'
-V3='foo'
-
-v1.toupper
-v2.tolower
-v3.reverse
-```
-
-**Saída:**
-```
-FOO
-foo
-oof
-``` 
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#var)
 
 ## <a name="has">func has</a> ##
 ```
@@ -129,7 +98,7 @@ func has  <[str]exp1> on <[str]exp2> => [bool]
 ```
 Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#has)
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)
 
 ## <a name="swap">func swap</a> ##
 ```
@@ -137,7 +106,7 @@ func swap  <[var]name1> <[var]name2>
 ```
 Troca o valor de 'name1' pelo valor de 'name2'.
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#swap)
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#builtin)
 
 ## <a name="sum">func sum</a> ##
 ```
@@ -1063,7 +1032,35 @@ func __attr__  <[var]varname> => [str]
 ```
 Retorna o atributo do objeto implementado.
 ***
-# Exemplos
+## Exemplos
+
+## var
+**Código:**
+
+Implementando o tipo `string_t`
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+var v1 v2 v3 string_t
+
+v1='foo'
+v2='FOO'
+V3='foo'
+
+v1.toupper
+v2.tolower
+v3.reverse
+```
+**Saída:**
+```
+FOO
+foo
+oof
+``` 
 
 ## has 
 
