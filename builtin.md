@@ -90,23 +90,17 @@ Inicializa 'varname' implementando os métodos de 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#var)
-
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
 ```
 Retorna 'true' se 'exp2' contém 'exp1'. Caso contrário 'false'
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)
-
 ## <a name="swap">func swap</a> ##
 ```
 func swap  <[var]name1> <[var]name2>
 ```
 Troca o valor de 'name1' pelo valor de 'name2'.
-
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#swap)
 
 ## <a name="sum">func sum</a> ##
 ```
@@ -151,7 +145,6 @@ O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
 |map|Lê as chaves de map.|
 |array|Lê os elementos contidos no array.|
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#filter)
 ## <a name="chr">func chr</a> ##
 ```
 func chr  <[uint]code> => [char]
@@ -193,8 +186,6 @@ func htoi  <[hex]base> => [int]
 ```
 
 Converte para inteiro a base hexadecimal em 'base'.
-
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#htoi)
 
 ## <a name="btoi">func btoi</a> ##
 ```
@@ -970,142 +961,3 @@ Apaga da memória os objetos implementados.
 func __attr__  <[var]varname> => [str]
 ```
 Retorna o atributo do objeto implementado.
-***
-## Exemplos
-
-## var
-**Código:**
-
-Implementando o tipo `string_t`
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source string.sh
-
-var v1 v2 v3 string_t
-
-v1='foo'
-v2='FOO'
-V3='foo'
-
-v1.toupper
-v2.tolower
-v3.reverse
-```
-**Saída:**
-```
-FOO
-foo
-oof
-``` 
-
-## has 
-
-**Código:**
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-texto='Melhor ser livre como um pássaro do que ver um mundo por uma janela.'
-
-# Verifica se 'texto' contém a expressão 'mundo'.
-if has 'mundo' on "$texto"; then
-    echo "Contém"
-else
-    echo "Não contém"
-fi
-```
-**Saída:**
-```
-Contém
-```
-
-## swap
-
-**Código:**
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-so1=LINUX
-so2=MAC
-
-# Troca os valores
-swap so1 so2
-
-echo $so1
-echo $so2
-```
-**Saída:**
-```
-MAC
-LINUX
-```
-
-## filter
-
-Filtrando somente os números pares de um array.
-
-**Código:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-nums=(1 2 3 4 5 6 7 8 9 10)
-
-par(){
-    # retornando o resto da divisão. Se for '0' é par,
-    # caso contrário é impar.
-   return $(($1%2))
-}
-
-filter nums par
-````
-**Saída:**
-```
-2
-4
-6
-8
-10
-```
-
-Utilizando a função 'string.isupper' para listar somente os caracteres maiúsculos.
-
-**Código:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source string.sh
-
-letras="aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ"
-
-filter letras string.isupper
-```
-**Saída:**
-```
-ABCDEFGHIJKLMNOPQRSTUVWXYZ
-```
-
-## htoi
-
-**Código:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-htoi 0xfc3
-```
-**Saída:**
-```
-4035
-```
