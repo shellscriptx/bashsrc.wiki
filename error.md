@@ -53,7 +53,7 @@ Habilita/Desabilita a rotina para tratamento de erro em tempo de execução.
 |true|Nâo interrompe a execução em caso de erro.|
 
 **Exemplo:**
-``` 
+```bash
 #!/bin/bash
 
 source os.sh
