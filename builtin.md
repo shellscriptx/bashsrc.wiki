@@ -151,56 +151,7 @@ O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
 |map|Lê as chaves de map.|
 |array|Lê os elementos contidos no array.|
 
-**Exemplo 1:**
-
-Filtrando somente os números pares de um array.
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-nums=(1 2 3 4 5 6 7 8 9 10)
-
-par(){
-    # retornando o resto da divisão. Se for '0' é par,
-    # caso contrário é impar.
-   return $(($1%2))
-}
-
-filter nums par
-````
-
-**Saída:**
-```
-2
-4
-6
-8
-10
-```
-
-**Exemplo 2:**
-
-Utilizando a função 'string.isupper' para listar somente os caracteres maiúsculos.
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source string.sh
-
-letras="aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ"
-
-filter letras string.isupper
-```
-
-**Saída:**
-
-```
-ABCDEFGHIJKLMNOPQRSTUVWXYZ
-```
-
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#filter)
 ## <a name="chr">func chr</a> ##
 ```
 func chr  <[uint]code> => [char]
@@ -1105,4 +1056,53 @@ echo $so2
 ```
 MAC
 LINUX
+```
+
+## filter
+
+Filtrando somente os números pares de um array.
+
+**Código:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+nums=(1 2 3 4 5 6 7 8 9 10)
+
+par(){
+    # retornando o resto da divisão. Se for '0' é par,
+    # caso contrário é impar.
+   return $(($1%2))
+}
+
+filter nums par
+````
+**Saída:**
+```
+2
+4
+6
+8
+10
+```
+
+Utilizando a função 'string.isupper' para listar somente os caracteres maiúsculos.
+
+**Código:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+letras="aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ"
+
+filter letras string.isupper
+```
+**Saída:**
+```
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ```
