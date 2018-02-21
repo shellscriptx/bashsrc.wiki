@@ -151,7 +151,7 @@ O comportamento da iteração irá depender do tipo de objeto passado em 'var'.
 |map|Lê as chaves de map.|
 |array|Lê os elementos contidos no array.|
 
-[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/exemplo#filter)
+[Exemplo](https://github.com/shellscriptx/bashsrc/wiki/builtin#filter)
 ## <a name="chr">func chr</a> ##
 ```
 func chr  <[uint]code> => [char]
