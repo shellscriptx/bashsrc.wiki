@@ -1,4 +1,4 @@
-## bashsrc
+## BASHSRC
 
 ![bashsrc](https://github.com/shellscriptx/bashsrc/blob/dev/bashsrc.png)
 
