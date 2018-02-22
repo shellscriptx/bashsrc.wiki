@@ -7,7 +7,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |-|
 |path_t|
 |fileinfo_t|
-|stat_t|
+|[stat_t](https://github.com/shellscriptx/bashsrc/wiki/filepath#struct-stat_t)|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -188,7 +188,7 @@ func filepath.exists <[str]path> => [bool]
 
 Retorna 'true' se o caminho em 'path' existe, caso contrário 'false'.
 
-### func filepath.fnglob
+### <a name="filepath.fnglob">func filepath.fnglob</a>
 ```
 func filepath.fnglob <[str]pattern> <[func]funcname> <[str]args> ...
 ```
