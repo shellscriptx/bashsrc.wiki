@@ -31,7 +31,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.copy](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.copy)|path_t|S.copy|
 |[filepath.diff](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.diff)|path_t|S.diff|
 |[filepath.equal](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.equal)|path_t|S.equal|
-|[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#func-filepath.stat)|-|-|
+|[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.stat)|-|-|
 |[filepath.fileinfo.name](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.name)|fileinfo_t|S.name|
 |[filepath.fileinfo.size](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.size)|fileinfo_t|S.size|
 |[filepath.fileinfo.mode](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.mode)|fileinfo_t|S.mode|
@@ -347,7 +347,7 @@ func filepath.equal <[file]file1> <[file]file2> => [bool]
 
 Retorna 'true' se 'file1' é igual a 'file2'. Caso contrário 'false'.
 
-### func filepath.stat
+### <a name="filepath.stat">func filepath.stat</a>
 ```
 func filepath.stat <[path]filename> <[stat_t]struct> => [bool]
 ```
