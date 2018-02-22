@@ -7,9 +7,9 @@ Implementa funções para obter informações do processador.
 ***
 |Tipo|
 |-|
-|[cpuinfo_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-cpuinfo_t)|
+|[cpu_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-cpu_t)|
 ***
-### <a name="cpuinfo\_t">struct cpuinfo_t</a> ###
+### <a name="cpu\_t">struct cpu_t</a> ###
 
 |membro|Tipo|Descrição|
 |-|-|-|
@@ -40,7 +40,7 @@ Implementa funções para obter informações do processador.
 
 ### <a name="cpu.getinfo">func cpu.getinfo</a> ###
 ```
-func cpu.getinfo <[cpuinfo_t[]]struct> => [bool]
+func cpu.getinfo <[cpu_t[]]struct> => [bool]
 ```
 
 Obtem as informações da cpu e salva no array implementado por 'cpuinfo_t'
@@ -55,7 +55,7 @@ source cpu.sh
 
 # Implementa um array de 4 elementos com 'cpuinfo_t' para
 # armazenar as informações dos 4 núcleos do processador.
-var info[4] cpuinfo_t
+var info[4] cpu_t
 
 Obtem as informações.
 cpu.getinfo info
