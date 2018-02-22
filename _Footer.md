@@ -14,5 +14,5 @@
 
 * [Facebook (grupo)](https://fb.com/groups/1849108781988115)
 
-* [BLOG](https://www.shellscriptx.blogspot.com.br)
+* [Blog](https://www.shellscriptx.blogspot.com.br)
 
