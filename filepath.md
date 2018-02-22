@@ -7,6 +7,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |-|
 |path_t|
 |fileinfo_t|
+|stat_t|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
@@ -22,6 +23,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.match](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.match)|path_t|S.match|
 |[filepath.exists](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.exists)|path_t|S.exists|
 |[filepath.glob](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.glob)|path_t|S.glob|
+|[filepath.fnglob](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fnglob)|path_t|S.fnglob|
 |[filepath.listdir](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.listdir)|path_t|S.listdir|
 |[filepath.scandir](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.scandir)|path_t|S.scandir|
 |[filepath.fnscandir](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fnscandir)|path_t|S.fnscandir|
@@ -29,6 +31,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.copy](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.copy)|path_t|S.copy|
 |[filepath.diff](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.diff)|path_t|S.diff|
 |[filepath.equal](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.equal)|path_t|S.equal|
+|[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.stat)|-|-|
 |[filepath.fileinfo.name](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.name)|fileinfo_t|S.name|
 |[filepath.fileinfo.size](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.size)|fileinfo_t|S.size|
 |[filepath.fileinfo.mode](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.mode)|fileinfo_t|S.mode|
@@ -44,6 +47,22 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.fileinfo.group](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.group)|fileinfo_t|S.group|
 |[filepath.fileinfo.uid](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.uid)|fileinfo_t|S.uid|
 |[filepath.fileinfo.user](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.user)|fileinfo_t|S.user|
+***
+### struct stat_t
+|Membro|Tipo|
+|-|-|
+|dev|uint|
+|inode|uint|
+|mode|hex|
+|nlink|uint|
+|uid|uint|
+|gid|uint|
+|size|uint|
+|blksize|uint|
+|blkcnt|uint|
+|atime|uint|
+|mtime|uint|
+|ctime|uint|
 ***
 ### <a name="filepath.ext">func filepath.ext</a> ###
 ```
@@ -169,6 +188,12 @@ func filepath.exists <[str]path> => [bool]
 
 Retorna 'true' se o caminho em 'path' existe, caso contrário 'false'.
 
+### func filepath.fnglob
+```
+func filepath.fnglob <[str]pattern> <[func]funcname> <[str]args> ...
+```
+
+Chama 'funcname' a cada iteração, passando o padrão casado como argumento posicional '$1'.
 
 ### <a name="filepath.glob">func filepath.glob</a> ###
 ```
