@@ -347,6 +347,12 @@ func filepath.equal <[file]file1> <[file]file2> => [bool]
 
 Retorna 'true' se 'file1' é igual a 'file2'. Caso contrário 'false'.
 
+### func filepath.stat
+```
+func filepath.stat <[path]filename> <[stat_t]struct> => [bool]
+```
+
+Retorna as informações de 'filename' e salva em 'struct'.
 
 ### <a name="filepath.fileinfo.name">func filepath.fileinfo.name</a> ###
 ```
