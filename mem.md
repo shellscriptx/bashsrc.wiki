@@ -86,6 +86,7 @@ func mem.stats <[memstat_t]struct> => [bool]
 ```
 
 Obtem as estatisticas de uso da memória do sistema e salva na estrutura 'memstat_t'.
+
 Retorna 'true' para sucesso, caso contrário 'false'.
 
 
@@ -95,6 +96,7 @@ func mem.physical <[mem_t]struct> => [bool]
 ```
 
 Obtem informações da memória física e salva na estrutura 'mem_t'.
+
 Retorna 'true' para sucesso, caso contrário 'false'.
 
 
@@ -104,4 +106,5 @@ func mem.swap <[swap_t]struct> => [bool]
 ```
 
 Obtem informações da memória virtual e salva na estrutura 'swap_t'.
+
 Retorna 'true' para sucesso, caso contrário 'false'.
