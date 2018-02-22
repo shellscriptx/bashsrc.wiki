@@ -7,16 +7,16 @@ Implementa funções para obter informações do uso da memória no sistema.
 ***
 |Tipo|
 |-|
-|[memstat_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-memstat_t)|
-|[mem_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-mem_t)|
-|[swap_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-swap_t)|
+|[memstat_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-memstat_t)|
+|[mem_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-mem_t)|
+|[swap_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-swap_t)|
 ***
 ### <a name="memstat\_t">struct memstat_t</a> ###
 
 |membro|Tipo|
 |-|-|
-|mem|[mem_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-mem_t)|
-|swap|[swap_t](https://github.com/shellscriptx/bashsrc/wiki/cpu#struct-swap_t)|
+|mem|[mem_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-mem_t)|
+|swap|[swap_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-swap_t)|
 |buffers|uint|
 |cached|uint|
 |active|uint|
