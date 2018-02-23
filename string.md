@@ -9,17 +9,17 @@ Implementa funções para manipulação de cadeia de caracteres.
 |----|
 |string_t|
 ***
-|Constante|Valor|Descrição|
-|-|-|-|
-|STR_LOWERCASE|abcdefghijklmnopqrstuvwxyz|-|
-|STR_UPPERCASE|ABCDEFGHIJKLMNOPQRSTUVWXYZ|-|
-|STR_LETTERS|${STR_LOWERCASE}${STR_UPPERCASE|-|
-|STR_DIGITS|0123456789|-|
-|STR_HEX_DIGITS|0123456789abcdefABCDEF|-|
-|STR_OCT_DIGITS|01234567|-|
+|Variável|Valor|
+|-|-|
+|STR_LOWERCASE|abcdefghijklmnopqrstuvwxyz|
+|STR_UPPERCASE|ABCDEFGHIJKLMNOPQRSTUVWXYZ|
+|STR_LETTERS|${STR_LOWERCASE}${STR_UPPERCASE|
+|STR_DIGITS|0123456789|
+|STR_HEX_DIGITS|0123456789abcdefABCDEF|
+|STR_OCT_DIGITS|01234567|
 |STR_PUNCTUATION|!"#$%&()*+,-./:;<=>?@[\]^_`{\|}~'
-|STR_WHITESPACE| \t\n\r\x0b\x0c|-|
-|STR_PRINTABLE|${STR_DIGITS}${STR_LETTERS}${STR_PUNCTUATION}${STR_WHITESPACE}|-|
+|STR_WHITESPACE| \t\n\r\x0b\x0c|
+|STR_PRINTABLE|${STR_DIGITS}${STR_LETTERS}${STR_PUNCTUATION}${STR_WHITESPACE}|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |--------|--|--|
