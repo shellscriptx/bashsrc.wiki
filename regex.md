@@ -9,6 +9,11 @@ Funções para implementação de expressões regulares estendidas (ERE).
 |-|
 |regex_t|
 ***
+|Variável|Valor|
+|-|-|
+|REG_CASE|0|
+|REG_ICASE|2|
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[regex.findall](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.findall)|regex_t|S.findall|
