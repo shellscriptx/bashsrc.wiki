@@ -9,6 +9,18 @@ Implementa funções para operações no sistema operacional.
 |-|
 |file_t|
 ***
+|Variável|Valor|
+|-|-|
+|STDIN|/dev/stdin|
+|STDOUT|/dev/stdout|
+|STDERR|/dev/stderr|
+|O_RDONLY|0|
+|O_WRONLY|1|
+|O_RDWR|2|
+|SEEK_SET|0|
+|SEEK_CUR|1|
+|SEEK_END|2|
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[os.chdir](https://github.com/shellscriptx/bashsrc/wiki/os#os.chdir)|-|-|
