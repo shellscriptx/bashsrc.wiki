@@ -14,6 +14,10 @@ _Todos os objetos são implementados por **obj_t**._
 
 _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações realizadas pelos métodos refletem diretamente no objeto._
 ***
+|Variável|Valor|
+|-|-|
+|NULL|0|
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[var](https://github.com/shellscriptx/bashsrc/wiki/builtin#var)|-|-|
