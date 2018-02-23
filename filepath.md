@@ -32,6 +32,7 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.diff](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.diff)|path_t|S.diff|
 |[filepath.equal](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.equal)|path_t|S.equal|
 |[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.stat)|-|-|
+|[filepath.access](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.access)|-|-|
 |[filepath.fileinfo.name](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.name)|fileinfo_t|S.name|
 |[filepath.fileinfo.size](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.size)|fileinfo_t|S.size|
 |[filepath.fileinfo.mode](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.mode)|fileinfo_t|S.mode|
@@ -354,13 +355,20 @@ func filepath.stat <[path]filename> <[stat_t]struct> => [bool]
 
 Retorna as informações de 'filename' e salva em 'struct'.
 
+### <a name="filepath.access">func filepath.access</a>
+```
+func filepath.access <[path]filepath> <[uint]mode> => [bool]
+```
+Verifica as permissões do usuário para o arquivo especificado em 'filepath'.
+
+Retorna 'true' se o usuário possui as permissões em 'mode', caso contrário 'false'.
+
 ### <a name="filepath.fileinfo.name">func filepath.fileinfo.name</a> ###
 ```
 func filepath.fileinfo.name <[path]path> => [str]
 ```
 
 Retorna o nome do arquivo no componente 'path'.
-
 
 ### <a name="filepath.fileinfo.size">func filepath.fileinfo.size</a> ###
 ```
