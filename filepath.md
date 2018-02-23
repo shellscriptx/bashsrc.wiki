@@ -9,6 +9,13 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |fileinfo_t|
 |[stat_t](https://github.com/shellscriptx/bashsrc/wiki/filepath#struct-stat_t)|
 ***
+|Variável|Valor|
+|-|-|
+|F_OK|0|
+|X_OK|1|
+|W_OK|2|
+|R_OK|4|
+***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[filepath.ext](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.ext)|path_t|S.ext|
