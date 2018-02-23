@@ -26,3 +26,24 @@ Implementa funções para obter informações do sistema.
 |[sys.gethostname](https://github.com/shellscriptx/bashsrc/wiki/sys#sys.gethostname)|-|-|
 |[sys.getdomainname](https://github.com/shellscriptx/bashsrc/wiki/sys#sys.getdomainname)|-|-|
 ***
+### <a name="sys.uname">func sys.uname</a> ###
+```
+func sys.uname <[utsname_t]buf> => [bool]
+```
+Retorna as informações do sistema e salva na estrutura apontada por 'buf'.
+
+Retorna 'true' para sucesso, caso contrário 'false'.
+
+### <a name="sys.gethostname">func sys.gethostname</a> ###
+```
+func sys.gethostname => [str]
+```
+
+Retorna o nome da máquina.
+
+### <a name="sys.getdomainname">func sys.getdomainname</a> ###
+```
+func sys.getdomainname => [str]
+```
+
+Retorna o domínio atual.
