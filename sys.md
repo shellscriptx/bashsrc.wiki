@@ -7,7 +7,7 @@ Implementa funções para obter informações do sistema.
 ***
 |Tipo|
 |-|
-|[utsname_t](https://github.com/shellscriptx/bashsrc/wiki/mem#struct-utsname_t)|
+|[utsname_t](https://github.com/shellscriptx/bashsrc/wiki/sys#struct-utsname_t)|
 ***
 ### <a name="utsname\_t">struct utsname_t</a> ###
 
