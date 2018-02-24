@@ -38,8 +38,8 @@ Implementa rotinas para manipulação de diretórios e arquivos do sistema.
 |[filepath.copy](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.copy)|path_t|S.copy|
 |[filepath.diff](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.diff)|path_t|S.diff|
 |[filepath.equal](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.equal)|path_t|S.equal|
-|[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.stat)|-|-|
-|[filepath.access](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.access)|-|-|
+|[filepath.stat](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.stat)|path_t|S.stat|
+|[filepath.access](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.access)|path_t|S.access|
 |[filepath.fileinfo.name](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.name)|fileinfo_t|S.name|
 |[filepath.fileinfo.size](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.size)|fileinfo_t|S.size|
 |[filepath.fileinfo.mode](https://github.com/shellscriptx/bashsrc/wiki/filepath#filepath.fileinfo.mode)|fileinfo_t|S.mode|
