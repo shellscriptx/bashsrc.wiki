@@ -55,3 +55,45 @@ Implementa funções para obter informações da interface de rede.
 |mask|ipv6|
 |vlan|uint|
 ***
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[net.getifaces](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaces)|-|-|
+|[net.getifaddrs](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddrs)|-|-|
+|[net.getifstats](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifstats)|-|-|
+|[net.getifaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr)|-|-|
+|[net.getifaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr6)|-|-|
+***
+### <a name="net.getifaces">func net.getifaces</a> ###
+```
+func net.getifaces => [str]
+```
+Retorna as interfaces de rede do sistema.
+
+### <a name="net.getifaddrs">func net.getifaddrs</a> ###
+```
+func net.getifaddrs <[str]iface> <[iface_t]ifa> => [bool]
+```
+
+Lê as informações da interface 'iface' e salva na estrutura apontada por 'ifa'.
+
+### <a name="net.getifstats">func net.getifstats</a> ###
+```
+func net.getifstats <[str]iface> <[ifacestat_t]ifa> => [bool]
+```
+
+Lê os dados de estatísticas da interface 'iface' e salva na estrutura apontada por 'ifa'.
+
+### <a name="net.getifaddr">func net.getifaddr</a> ###
+```
+func net.getifaddr <[str]iface> <[inet_t]ifa> => [bool]
+```
+
+Obtem o endereço ipv4 da interface 'iface' e salva na estrtura apontada por 'ifa'.
+
+
+### <a name="net.getifaddr6">func net.getifaddr6</a> ###
+```
+func net.getifaddr6 <[str]iface> <[inet6_t]ifa> => [bool]
+```
+
+Obtem o endereço ipv6 da interface 'iface' e salva na estrtura apontada por 'ifa'.
