@@ -88,6 +88,7 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
 |path|Caminho válido.|
+|flag|Sequência de caracteres [a-zA-Z_].|
 
 **Exemplo 1:**
 
