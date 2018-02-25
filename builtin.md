@@ -309,6 +309,9 @@ atual do elemento como argumento posicional '$1' com 'N'args (opcional).
 source builtin.sh
 source array.sh
 
+# Inicializa array
+lista=()
+
 # Elementos do array
 array.append lista "item1"
 array.append lista "item2"
@@ -439,7 +442,7 @@ Pode ser especificado uma ou mais variáveis do tipo var, array ou map.
 
 ## <a name="list">func list</a> ##
 ```
-func list  <[var]list> <[var]source> ...
+func list <[var]list> <[var]source> ...
 ```
 
 Cria uma lista indexada contendo os elementos de 'source'.
@@ -458,11 +461,13 @@ source array.sh
 source map.sh	
 
 # map
-declare -A so
+declare -A so=()
+
 map.add so unix "Linux"
 map.add so nt "Windows"
 
 # array
+proc=()
 array.append proc "Intel"
 array.append proc "AMD"
 
@@ -505,6 +510,7 @@ source array.sh
 distro='Debian Slackware CentOS RedHat'
 
 # array
+arr_dist=()
 array.append arr_dist 'Ubuntu'
 array.append arr_dist 'Debian'
 array.append arr_dist 'Slackware'
