@@ -80,11 +80,11 @@ _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações
 |[\_\_app\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__app__)|var_t, ptr_t|S.\_\_append\_\_|
 |[\_\_fnmap\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__fnmap__)|var_t, ptr_t|S.\_\_fnmap\_\_|
 |[\_\_iter\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__iter__)|var_t|S.\_\_iter\_\_|
-|[\_\_typeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeof__)|object_t|S.\_\_typeof\_\_|
-|[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|object_t|S.\_\_sizeof\_\_|
-|[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|object_t|S.\_\_imp\_\_|
-|[\_\_del\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__del__)|object_t|S.\_\_del\_\_|
-|[\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__attr__)|object_t|S.\_\_attr\_\_|
+|[\_\_typeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeof__)|obj_t|S.\_\_typeof\_\_|
+|[\_\_sizeof\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__sizeof__)|obj_t|S.\_\_sizeof\_\_|
+|[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|obj_t|S.\_\_imp\_\_|
+|[\_\_del\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__del__)|obj_t|S.\_\_del\_\_|
+|[\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__attr__)|obj_t|S.\_\_attr\_\_|
 > 'S' é o identificador da variável.
 ***
 ## <a name="var">func var</a> ##
