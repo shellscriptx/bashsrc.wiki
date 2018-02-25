@@ -39,56 +39,9 @@ A configuração do argumento posicional é uma string contendo 4 parâmetros de
 |Parâmetro|Descrição|
 |-|-|
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
-|type|O tipo de dado suportado pelo argumento. Pode ser uma `flag type` ou `objeto` de implementação válido.|
+|type|O tipo de dado suportado pelo argumento. Pode ser uma `flag type` ou `objeto` de implementação válido. Veja: [Flag type](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-type)|
 |flag|Atributo de prioridade que especifica se o argumento é obrigatório ou opcional ([-\|+]). Use '-' (hífen) para opcional ou '+' para obrigatório.|
 |$N|Argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
-
-#### Flag type ####
-
-O Flag type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
-
-A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
-
-|Flag type|Critérios|
-|-|-|
-|uint|Inteiro sem sinal.|
-|int|Inteiro com sinal.|
-|zone|Fuso horário.|
-|char|Caractere único.|
-|str|Uma cadeia de caracteres.|
-|bool|Booleano (true ou false).|
-|var|Identificador de uma variável válida.|
-|array|Array indexado.|
-|map|Array associativo.|
-|funcname|Nomenclatura de função válida.|
-|func|Identificador de uma função válida.|
-|bin|Número binário (base 2).|
-|hex|Número hexadecimal (base 16).|
-|oct|Número octal (base 8).|
-|size|Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)|
-|12h|Hora no formato 12 horas. (HH:MM -> 1..12)|
-|24h|Hora no formato 24 horas. (HH:MM -> 0..23)|
-|date|Data no formato. (DD/MM/YYYY)|
-|hour|Hora. (0..23)|
-|min|Minutos. (0..59)|
-|sec|Segundos. (0..59)|
-|mday|Dia do mês. (1..31)|
-|mon|Dia da semana. (1..12)|
-|year|Ano. inteiro positivo com 4 ou mais dígitos.
-|yday|Dias do ano. (1..366)|
-|wday|Dias da semana. (1..7)|
-|url|Endereço web. (http|https|ftp|smtp)://....|
-|email|Endereço de email.|
-|ipv4|protocolo ipv4 (32 bits)|
-|ipv6|protocolo ipv6 (128 bits)|
-|mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
-|slice|Intervalo numérico. ([-]N:[-]N)|
-|uslice|Intervalo numérico positivo (N:N)|
-|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
-|dir|Diretório válido.|
-|file|Arquivo padrão.|
-|path|Caminho válido.|
-|flag|Sequência de caracteres [a-zA-Z_].|
 
 **Exemplo 1:**
 
