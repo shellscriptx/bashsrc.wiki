@@ -69,6 +69,36 @@ func net.getifaces => [str]
 ```
 Retorna as interfaces de rede do sistema.
 
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+var rede iface_t
+
+# Lista as interfaces.
+for iface in $(net.getifaces); do
+    # Obtem as informações.
+    net.getifaddrs "$iface" rede
+    echo "Nome:" $(rede.name)
+    echo "Status:" $(rede.state)
+    echo
+done
+```
+**Saída:**
+```
+Nome: enp3s0
+Status: down
+
+Nome: lo
+Status: unknown
+
+Nome: wlx001a3f8329f2
+Status: up
+```
 ### <a name="net.getifaddrs">func net.getifaddrs</a> ###
 ```
 func net.getifaddrs <[str]iface> <[iface_t]ifa> => [bool]
