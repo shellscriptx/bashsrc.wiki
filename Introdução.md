@@ -83,9 +83,9 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 
 O Flag type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
 
-A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
+A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
 
-|Flag type|Critérios|
+|Flag|Critérios|
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
@@ -94,8 +94,8 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 |str|Uma cadeia de caracteres.|
 |bool|Booleano (true ou false).|
 |var|Identificador de uma variável válida.|
-|array|Array indexado.|
-|map|Array associativo.|
+|array|Array indexado. (inicializado)|
+|map|Array associativo. (inicializado)|
 |funcname|Nomenclatura de função válida.|
 |func|Identificador de uma função válida.|
 |bin|Número binário (base 2).|
