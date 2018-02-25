@@ -60,7 +60,12 @@ var nome_ struct_t
 Após a declaração ele se torna um **objeto_t** que deve ser implementado para atribuição do valor dos membros da estrutura.
 
 **Exemplo:**
-```
+```bash
+#!/bin/bash
+
+source builtin.sh
+source struct.sh
+
 # Implementando o tipo 'struct_t'
 var objeto_t struct_t
 
@@ -114,7 +119,7 @@ estrutura1.membro2.estrutura3_membro
 ```
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
@@ -170,7 +175,7 @@ Adiciona 'N'membros a estrutura 'name'.
 
 Criando uma estrutura 'user' para armazenar as informações do usuário.
 
-```
+```bash
 #!/bin/bash
 
 source struct.sh
