@@ -142,7 +142,7 @@ idade2 ->           # /* NULO */
 
 **Exemplo 2:**
 
-Criando uma pilha de input's, conectando o status de retorno com `&&` e `||` para validação dos campos em série.
+Criando uma pilha de input's conectando o status de retorno com `&&` e `||` para validação dos campos em série.
 
 ```bash
 source builtin.sh
@@ -170,7 +170,7 @@ Data de nascimento: 10/13/1984          # /* DATA INVÁLIDA - MÊS */
 
 O(s) campo(s) contém dados inválidos.
 ```
-> A mensagem de erro é exibida após a inserção do dado inválido e a execução do script é interrompida.
+> A mensagem de erro é exibida após a inserção do dado inválido e a execução do script é interrompida e o último input não é executado.
 ```
 ## <a name="has">func has</a> ##
 ```
