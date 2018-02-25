@@ -101,7 +101,9 @@ func input <[flag]type> <[str]prompt> <[var]varname> => [bool]
 ```
 Exibe o 'prompt' de inserção e salva em 'varname' os dados da entrada padrão.
 
-Retorna 'true' se o valor inserido for do tipo especificado em [type](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-types)', caso contrário retorna 'false' e o valor de 'varname' é definido como nulo.
+Retorna 'true' se o valor inserido for do tipo especificado em type, caso contrário retorna 'false' e o valor de 'varname' é definido como nulo.
+
+Flag é o tipo do dado suportado, veja: [Flag types](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-types)
 
 **Exemplo 1:**
 ```bash
