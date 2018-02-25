@@ -139,6 +139,37 @@ idade1 -> 21
 nome2 -> Fernanda
 idade2 ->           # /* NULO */
 ```
+
+**Exemplo 2:**
+
+Criando uma pilha de input's, conectando o status de retorno com `&&` e `||` para validação dos campos em série.
+
+```bash
+source builtin.sh
+
+# Entrada de dados
+input str 'Nome: ' nome &&
+input uint 'Idade: ' idade &&
+input email 'E-mail: ' email &&
+input date 'Data de nascimento: ' ndata || {
+    echo -e "** ERRO **\n"
+    echo "O(s) campo(s) contém dados inválidos."
+    # Finaliza o script
+    exit 1
+}
+```
+**Entrada:**
+```
+Nome: Willian
+Idade: 30
+E-mail: willimg@gmail.com
+Data de nascimento: 31/13/1984    # /* DATA INVÁLIDA */
+** ERRO **
+
+O(s) campo(s) contém dados inválidos.
+```
+> A mensagem de erro é retornada e a execução do script é interrompida.
+```
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
