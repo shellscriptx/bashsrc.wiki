@@ -200,6 +200,31 @@ O(s) campo(s) contém dados inválidos.
 ```
 > A mensagem de erro é exibida após a inserção do dado inválido e a execução do script é interrompida e o último input não é executado.
 
+**Exemplo 3:**
+
+Utilizando o operador `<<<` para redirecionar o valor armazenado na variável de volta para o input validar o tipo especificado e retornar a mensagem adequada.
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+# IP's
+ip1=192.168.1.10
+ip2=192.168.260.300
+
+# Validando
+echo -n "$ip1 -> "
+input ipv4 '' ip1 <<< $ip1 && echo OK || echo INVÁLIDO
+
+echo -n "$ip2 -> "
+input ipv4 '' ip2 <<< $ip2 && echo OK || echo INVÁLIDO
+```
+**Saída:**
+```
+192.168.1.10 -> OK
+192.168.260.300 -> INVÁLIDO
+```
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
