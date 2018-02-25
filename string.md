@@ -158,6 +158,7 @@ Utilizando a função `string.hasprefix` para verificar se o arquivo contém o p
 ```bash
 #!/bin/bash
 
+source builtin.sh
 source string.sh
 
 echo -n "arq1.txt: "
