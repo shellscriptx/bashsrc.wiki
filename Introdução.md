@@ -79,11 +79,13 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 ```
 > `object_t` é um tipo de objeto que pode ser implementado.
 
-### Flag types
+### Flag type
 
-O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`.
+O Flag type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
 
-|Flag|Descrição|
+A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
+
+|Flag type|Critérios|
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
@@ -94,10 +96,10 @@ O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  
 |var|Identificador de uma variável válida.|
 |array|Array indexado.|
 |map|Array associativo.|
-|funcname|Nomenclatura de função válida.| 
+|funcname|Nomenclatura de função válida.|
 |func|Identificador de uma função válida.|
-|bin|Número binário. (base 2)|
-|hex|Número hexadecimal. (base 16)|
+|bin|Número binário (base 2).|
+|hex|Número hexadecimal (base 16).|
 |oct|Número octal (base 8).|
 |size|Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)|
 |12h|Hora no formato 12 horas. (HH:MM -> 1..12)|
@@ -108,22 +110,21 @@ O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  
 |sec|Segundos. (0..59)|
 |mday|Dia do mês. (1..31)|
 |mon|Dia da semana. (1..12)|
-|year|Ano. inteiro positivo com 4 ou mais dígitos.|
+|year|Ano. inteiro positivo com 4 ou mais dígitos.
 |yday|Dias do ano. (1..366)|
-|wday||Dias da semana. (1..7)|
-|url|Endereço web. (http|https|ftp|smtp)://...|
+|wday|Dias da semana. (1..7)|
+|url|Endereço web. (http|https|ftp|smtp)://....|
 |email|Endereço de email.|
-|ipv4|Protocolo ipv4. (32 bits)|
-|ipv6|Protocolo ipv6. (128 bits)|
-|mac|Endereço MAC Address. (xx:xx:xx:xx:xx:xx)|
+|ipv4|protocolo ipv4 (32 bits)|
+|ipv6|protocolo ipv6 (128 bits)|
+|mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
 |slice|Intervalo numérico. ([-]N:[-]N)|
 |uslice|Intervalo numérico positivo (N:N)|
 |keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
 |path|Caminho válido.|
-|fd|Inteiro positivo que representa um descritor de arquivo.|
-|flag|Uma sequência de caracteres [a-zA-Z_].|
+|flag|Sequência de caracteres [a-zA-Z_].|
 
 Além da `Flag type` as funções também suportam tipos de objetos implementados que contém o sufixo `_t` ou `_T` em sua nomenclatura.
 
