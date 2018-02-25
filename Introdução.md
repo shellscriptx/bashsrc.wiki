@@ -113,7 +113,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |year|Ano. inteiro positivo com 4 ou mais dígitos.
 |yday|Dias do ano. (1..366)|
 |wday|Dias da semana. (1..7)|
-|url|Endereço web. (http|https|ftp|smtp)://....|
+|url|Endereço web. (http\|https\|ftp\|smtp)://www?...|
 |email|Endereço de email.|
 |ipv4|protocolo ipv4 (32 bits)|
 |ipv6|protocolo ipv6 (128 bits)|
