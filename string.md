@@ -91,7 +91,7 @@ Utilizando a função `string.len` para obter o comprimento total de uma sequên
 
 **Código:**
 
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -154,7 +154,7 @@ vermelho verde azul
 Utilizando a função `string.hasprefix` para verificar se o arquivo contém o prefixo `ver`.
 
 **Código:**
-```
+```bash
 #!/bin/bash
 
 source string.sh
@@ -454,33 +454,44 @@ com N'args' (opcional). Se 'count' for igual '-1' chama a função em todas as o
 
 **Exemplo 1:**
 
-```
-$ source string.sh
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
 
 # Função que converte para maiúsculo.
-$ upper()
+upper()
 {
-# retorno da função
-string.toupper "$1"
+    # retorno da função
+    string.toupper "$1"
 }
 
-$ source string.sh
-$ frase='Viva o linux, linux é vida, linux é o futuro !!!'
+frase='Viva o linux, linux é vida, linux é o futuro !!!'
 
-$ string.fnreplace "$frase" "linux" -1 upper
+string.fnreplace "$frase" "linux" -1 upper
+```
+**Saída:**
+```
 Viva o LINUX, LINUX é vida, LINUX é o futuro !!!
 ```
 
 **Exemplo 2:**
 
-```
-$ source string.sh
+```bash
+#!/bin/bash
 
-$ texto='laranja, azul e vermelho'
+source builtin.sh
+source string.sh
+
+texto='laranja, azul e vermelho'
 
 # Passando argumento na função 'string.repeat' para triplicar todas
 # as ocorrências de 'a' no texto.
-$ string.fnreplace "$texto" 'a' -1 string.repeat 3
+string.fnreplace "$texto" 'a' -1 string.repeat 3
+```
+**Saída:**
+```
 laaaraaanjaaa, aaazul e vermelho
 ```
 
@@ -504,13 +515,19 @@ A função é chamada em N'match' passando a ocorrência como argumento posicion
 
 **Exemplo:**
 
-```
-# Utilizando a função 'string.toupper' para converter para maiúsculo a primeira
-# ocorrência de 'linux' encontrada.
+Utilizando a função 'string.toupper' para converter para maiúsculo a primeira ocorrência de 'linux' encontrada.
 
-$ source string.sh
-$ frase='Viva o linux, linux é vida !!!'
-$ tr.fnnreplace "$frase" "linux" 1 string.toupper
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+frase='Viva o linux, linux é vida !!!'
+tr.fnnreplace "$frase" "linux" 1 string.toupper
+```
+**Saída:**
+```
 Viva o LINUX, linux é vida !!!
 ```
 
@@ -600,21 +617,33 @@ a função de mapeamento.
 
 **Exemplo 1:**
 
-```
-$ source string.sh
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
 
 # Duplicando todos os caractere. 
-$ string.fnmap 'Linux' string.repeat 2
+string.fnmap 'Linux' string.repeat 2
+```
+**Saída:**
+```
 LLiinnuuxx
 ```
 
 **Exemplo 2:**
 
-```
-$ source string.sh
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
 
 # Adicionado um zero a cada digito.
 $ string.fnmap '11111' string.zfill 2
+```
+**Saída:**
+```
 0101010101
 ```
 
@@ -635,22 +664,48 @@ O slice é um argumento variável podendo conter um ou mais intervalos determina
 
 **Exemplo:**
 
-```
-$ texto='Programar em Shell Script é vida'
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+texto='Programar em Shell Script é vida'
 
 # Capturando a expressão 'Shell Script'
-
-$ string.slice "$texto" 13:12
+string.slice "$texto" 13:12
+```
+**Saída:**
+```
 Shell Script
+```
 
-# O mesmo efeito combinando dois slices
+O mesmo efeito combinando dois slices.
 
-$ string.slice "$texto" 13: :-6
+```bash
+
+source builtin.sh
+source string.sh
+
+string.slice "$texto" 13: :-6
+```
+**Sáida:**
+```
 Shell Script
+```
 
-# Lendo os primeiros 25 caracteres
+Lendo os primeiros 25 caracteres
 
-$ string.slice "$texto" :25
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+string.slice "$texto" :25
+```
+**Saída:**
+```
 Programar em Shell Script
 ```
 
@@ -681,13 +736,19 @@ Mais de uma 'flag' pode ser informada.
 |space|todos os espaços e tabulações.|
 
 **Exemplo:**
-```
+```bash
+#!/bin/bash
 
-$ source string.sh
-$ texto='Linux nasceu em 1991 e o pai da criança é Linus Torvalds.'
+source builtin.sh
+source string.sh
+
+texto='Linux nasceu em 1991 e o pai da criança é Linus Torvalds.'
 
 # Somente os digitos e letras maiúsculas.
-$ string.filter "$texto" digit upper
+string.filter "$texto" digit upper
+```
+**Saída:**
+```
 L1991LT
 ```
 
@@ -701,21 +762,27 @@ Retorna 'N' campo(s) delimitado(s) por 'sep' em 'exp', onde campo inicia a parti
 Utilize notação negativa para leitura reversa, onde '-1' refere-se ao último campo, '-2' penúltimo e assim por diante.
 
 **Exemplo:**
-```
+```bash
+#!/bin/bash
+
 source builtin.sh
+source string.sh
 
 texto='Debian,Slackware,CentOS,ArchLinux,Ubuntu,Fedora'
 
 # Somente o primeiro campo
-$ string.field "$texto" ',' 1
-Debian
+string.field "$texto" ',' 1
 
 # Os três primeiros
 $ string.field "$texto" ',' {1..3}
-Debian Slackware CentOS
 
-Todos os campos exceto 'CentOS'
+# Todos os campos exceto 'CentOS'
 $ string.field "$texto" ',' {1..2} {4..6}
+```
+**Saída:**
+```
+Debian
+Debian Slackware CentOS
 Debian Slackware ArchLinux Ubuntu Fedora
 ```
 
