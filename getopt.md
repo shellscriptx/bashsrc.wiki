@@ -39,7 +39,7 @@ A configuração do argumento posicional é uma string contendo 4 parâmetros de
 |Parâmetro|Descrição|
 |-|-|
 |name|Nomenclatura do argumento. Caracteres suportados. [a-zA-Z0-9_=+-]|
-|type|O tipo de dado suportado pelo argumento. Pode ser uma `flag type` ou `objeto` de implementação válido. Veja: [Flag type](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-type)|
+|type|O tipo de dado suportado pelo argumento. Pode ser uma [Flag type](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-type) ou `objeto` de implementação válido.|
 |flag|Atributo de prioridade que especifica se o argumento é obrigatório ou opcional ([-\|+]). Use '-' (hífen) para opcional ou '+' para obrigatório.|
 |$N|Argumento posicional ($1, $2, $3 ...) cujo valor será verificado com base no tipo especificado.|
 
