@@ -105,9 +105,10 @@ A função é chamada somente se o grupo de captura estiver presente ou '&' for 
 
 Dobrando o valor do último número contido na expressão.
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source regex.sh
 
 nums='num: 4, num: 10, num: 50'
@@ -154,10 +155,11 @@ func regex.savegroups <[str]pattern> <[str]exp> <[uint]flag> <[array]name>
 
 Salva os grupos de captura ou ocorrências casadas em array 'name'.
 
-```
+```bash
 #!/bin/bash
 # script: regroup.sh
 
+source builtin.sh
 source regex.sh
 source array.sh
 
@@ -204,9 +206,10 @@ A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), poden
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source regex.sh
 
 texto='O Linux tem 26 anos de idade, criado em 1991 por Linus Torvalds.'
@@ -244,9 +247,10 @@ Substitui 'pattern' por 'new' em 'match' ocorrência. A expressão em 'pattern' 
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source regex.sh
 
 texto='A Informática é uma ciência exotérica'
@@ -289,9 +293,10 @@ A expressão em 'pattern' pode ser uma ERE (expressão regular estendida).
 
 **Exemplo:**
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source regex.sh
 
 texto="Contagem regressiva: 5, 4, 3, 2, 1"
@@ -351,9 +356,10 @@ Substitui o padrão em 'pattern' pelo retorno de 'funcname' em 'match' ocorrênc
 A expressão em 'pattern' pode ser uma ERE (expressão regular estendida).
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source regex.sh
 source string.sh
 
@@ -361,23 +367,23 @@ texto='Slackware é uma distro Linux lançada em 16/7/1993'
 
 mes_nome(){
 # Verifica o número do mês e atribui o nome.
-case ${1////} in
-1) mes='janeiro';;
-2) mes='fevereiro';;
-3) mes='março';;
-4) mes='abril';;
-5) mes='maio';;
-6) mes='junho';;
-7) mes='julho';;
-8) mes='agosto';;
-9) mes='setembro';;
-10) mes='outubro';;
-11) mes='novembro';;
-12) mes='dezembro';;
-esac
+    case ${1////} in
+        1) mes='janeiro';;
+        2) mes='fevereiro';;
+        3) mes='março';;
+        4) mes='abril';;
+        5) mes='maio';;
+        6) mes='junho';;
+        7) mes='julho';;
+        8) mes='agosto';;
+        9) mes='setembro';;
+       10) mes='outubro';;
+       11) mes='novembro';;
+       12) mes='dezembro';;
+    esac
 
-# Retorna a expressão com o nome.
-echo " $mes de "
+    # Retorna a expressão com o nome.
+    echo " $mes de "
 }
 
 maiusculo(){
