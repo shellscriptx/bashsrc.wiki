@@ -83,7 +83,7 @@ funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
 
 O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  argumentos posicionais passados na chamada da função, denominados de `Flag types`.
 
-|Flag type|Descrição|
+|Flag|Descrição|
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
