@@ -151,24 +151,26 @@ source builtin.sh
 input str 'Nome: ' nome &&
 input uint 'Idade: ' idade &&
 input email 'E-mail: ' email &&
-input date 'Data de nascimento: ' ndata || {
+input date 'Data de nascimento: ' ndata &&
+input url 'Homepage: ' site || {
     echo -e "** ERRO **\n"
     echo "O(s) campo(s) contém dados inválidos."
     # Finaliza o script
     exit 1
 }
+
 ```
 **Entrada:**
 ```
-Nome: Willian
-Idade: 30
-E-mail: willimg@gmail.com
-Data de nascimento: 31/13/1984    # /* DATA INVÁLIDA */
+Nome: Maria
+Idade: 37
+E-mail: mariafnades_rj@gmail.com
+Data de nascimento: 10/13/1984          # /* DATA INVÁLIDA - MÊS */
 ** ERRO **
 
 O(s) campo(s) contém dados inválidos.
 ```
-> A mensagem de erro é retornada e a execução do script é interrompida.
+> A mensagem de erro é exibida após a inserção do dado inválido e a execução do script é interrompida.
 ```
 ## <a name="has">func has</a> ##
 ```
