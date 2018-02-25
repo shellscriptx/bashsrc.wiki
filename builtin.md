@@ -95,6 +95,32 @@ Inicializa 'varname' implementando os métodos de 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
 
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+# Implementando multiplas variáveis.
+var v1 v2 v3 var_t
+
+# Valores
+v1='linux'
+v2='Windows'
+v3='shell script'
+
+# Executando os métodos do tipo implementado.
+v1.__upper__
+v2.__repl__ 'W' 'Ru'
+v3.__rev__
+```
+**Saída:**
+```
+LINUX
+Ruindows
+tpircs llehs
+```
+
 ## <a name="input">func input</a> ##
 ```
 func input <[flag]type> <[str]prompt> <[var]varname> => [bool]
