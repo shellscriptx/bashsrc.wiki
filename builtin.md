@@ -165,13 +165,13 @@ input url 'Homepage: ' site || {
 Nome: Maria
 Idade: 37
 E-mail: mariafnades_rj@gmail.com
-Data de nascimento: 10/13/1984          # /* DATA INVÁLIDA - MÊS */
+Data de nascimento: 10/13/1984          # /* DATA INVÁLIDA */
 ** ERRO **
 
 O(s) campo(s) contém dados inválidos.
 ```
 > A mensagem de erro é exibida após a inserção do dado inválido e a execução do script é interrompida e o último input não é executado.
-```
+
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
