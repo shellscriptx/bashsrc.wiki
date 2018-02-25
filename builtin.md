@@ -129,7 +129,7 @@ Exibe o 'prompt' de inserção e salva em 'varname' os dados da entrada padrão.
 
 Retorna 'true' se o valor inserido for do tipo especificado em 'type', caso contrário retorna 'false' e o valor de 'varname' é definido como nulo.
 
-Flag é o tipo do dado suportado, veja: [Flag types](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-type)
+Flag é o tipo do dado suportado, veja: [Flag type](https://github.com/shellscriptx/bashsrc/wiki/Introdu%C3%A7%C3%A3o#flag-type)
 
 **Exemplo 1:**
 ```bash
