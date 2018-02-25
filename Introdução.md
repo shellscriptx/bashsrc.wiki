@@ -111,7 +111,7 @@ O **bashsrc** utiliza expressões regulares para validar os tipos de dados dos  
 |year|Ano. inteiro positivo com 4 ou mais dígitos.|
 |yday|Dias do ano. (1..366)|
 |wday||Dias da semana. (1..7)|
-|url|Endereço web. (http https ftp smtp)://....|
+|url|Endereço web. (http|https|ftp|smtp)://...|
 |email|Endereço de email.|
 |ipv4|Protocolo ipv4. (32 bits)|
 |ipv6|Protocolo ipv6. (128 bits)|
