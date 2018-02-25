@@ -76,6 +76,42 @@ func net.getifaddrs <[str]iface> <[iface_t]ifa> => [bool]
 
 Lê as informações da interface 'iface' e salva na estrutura apontada por 'ifa'.
 
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Implementa a estrutura 'iface_t'.
+var rede iface_t
+
+# Obtem as informações da interface e salva na estrutura 'rede'.
+net.getifaddrs enp3s0 rede
+
+# Informações.
+echo "== Interface =="
+echo "Nome: $(rede.name)"
+echo "IP:" $(rede.ipv4.addr)
+echo "Máscara:" $(rede.ipv4.mask)
+echo "Mac:" $(rede.hwaddr)
+echo "== Bytes =="
+echo "Enviados:" $(rede.data.tx_bytes)
+echo "Recebidos:" $(rede.data.rx_bytes)
+```
+**Saída:**
+```
+== Interface ==
+Nome: enp3s0
+IP: 192.168.12.6
+Máscara: 255.255.255.0
+Mac: ff:5c:3f:9f:29:d2
+== Bytes ==
+Enviados: 37532989
+Recebidos: 308191597
+```
+
 ### <a name="net.getifstats">func net.getifstats</a> ###
 ```
 func net.getifstats <[str]iface> <[ifacestat_t]ifa> => [bool]
