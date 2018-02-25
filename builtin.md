@@ -21,6 +21,7 @@ _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[var](https://github.com/shellscriptx/bashsrc/wiki/builtin#var)|-|-|
+|[input](https://github.com/shellscriptx/bashsrc/wiki/builtin#input)|-|-|
 |[has](https://github.com/shellscriptx/bashsrc/wiki/builtin#has)|-|-|
 |[swap](https://github.com/shellscriptx/bashsrc/wiki/builtin#swap)|-|-|
 |[sum](https://github.com/shellscriptx/bashsrc/wiki/builtin#sum)|-|-|
@@ -94,6 +95,50 @@ Inicializa 'varname' implementando os métodos de 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
 
+## <a name="input">func input</a> ##
+```
+func input <[flag]type> <[str]prompt> <[var]varname> => [bool]
+```
+Exibe o 'prompt' de inserção e salva em 'varname' os dados da entrada padrão.
+
+Retorna 'true' se o valor inserido for do tipo especificado em 'type', caso contrário retorna 'false' e o valor de 'varname' é definido como nulo.
+
+**Exemplo 1:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+# Entrada de dados
+input str 'Nome1: ' nome1
+input uint "Idade1: " idade1
+input str 'Nome2: ' nome2
+input uint "Idade2: " idade2
+
+# Imprime os valores
+echo -e '\n==== DADOS ===='
+echo "nome1 -> $nome1"
+echo "idade1 -> $idade1"
+echo ---
+echo "nome2 -> $nome2"
+echo "idade2 -> $idade2"
+```
+**Entrada:**
+```
+Nome1: Aline
+Idade1: 21
+Nome2: Fernanda
+Idade2: 32F        # /* IDADE INVÁLIDA  */
+```
+**Saída:**
+```
+==== DADOS ====
+nome1 -> Aline
+idade1 -> 21
+---
+nome2 -> Fernanda
+idade2 ->           # /* NULO */
+```
 ## <a name="has">func has</a> ##
 ```
 func has  <[str]exp1> on <[str]exp2> => [bool]
