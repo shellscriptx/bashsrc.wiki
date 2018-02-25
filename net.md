@@ -92,7 +92,7 @@ net.getifaddrs enp3s0 rede
 
 # Informações.
 echo "== Interface =="
-echo "Nome: $(rede.name)"
+echo "Nome:" $(rede.name)
 echo "IP:" $(rede.ipv4.addr)
 echo "Máscara:" $(rede.ipv4.mask)
 echo "Mac:" $(rede.hwaddr)
