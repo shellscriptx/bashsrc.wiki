@@ -94,6 +94,7 @@ Utilizando a função `string.len` para obter o comprimento total de uma sequên
 ```bash
 #!/bin/bash
 
+source builtin.sh
 source string.sh
 
 texto="Debian e\nSlackware"
