@@ -89,6 +89,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
+|float|Número de precisão separado por '.' (ponto) ou ',' (vírgula).|
 |zone|Fuso horário.|
 |char|Caractere único.|
 |str|Uma cadeia de caracteres.|
