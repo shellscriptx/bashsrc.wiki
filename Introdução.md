@@ -120,7 +120,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
 |slice|Intervalo numérico. ([-]N:[-]N)|
 |uslice|Intervalo numérico positivo (N:N)|
-|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'.|
+|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'. (somente `getopt.parse`)|
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
 |path|Caminho válido.|
