@@ -89,9 +89,9 @@ _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações
 ***
 ## <a name="var">func var</a> ##
 ```
-func var varname ... <[type]object_t> => [bool]
+func var <[var]varname> ... <[type]object_t> => [bool]
 ```
-Inicializa 'varname' implementando os métodos de 'object_t'
+Implementa 'varname' com 'object_t'
 
 Pode ser especificada uma ou mais variáveis.
 
@@ -101,7 +101,7 @@ Pode ser especificada uma ou mais variáveis.
 
 source builtin.sh
 
-# Implementando multiplas variáveis.
+# Implementando múltiplas variáveis com o tipo 'var_t'.
 var v1 v2 v3 var_t
 
 # Valores
