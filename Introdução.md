@@ -448,8 +448,9 @@ Todo o `objeto` implementado é **global**, ou seja, seus métodos são visívei
 **Exemplo:**
 
 ```bash
-!/bin/bash
+#!/bin/bash
 
+source builtin.sh
 source string.sh
 
 # Implementa os objetos.
@@ -513,6 +514,7 @@ string.len "shell script"
 ```bash
 #!/bin/bash
 
+source builtin.sh
 source string.sh
 
 # Implementa texto com o tipo 'string_t'.
@@ -544,6 +546,7 @@ func string.repeat <[str]exp> <[uint]count> => [str]
 ```bash
 #!/bin/bash
 
+source builtin.sh
 source string.sh
 
 # Chama a função
@@ -560,6 +563,7 @@ LINUX-LINUX-LINUX-LINUX-LINUX-
 ```bash
 #!/bin/bash
 
+source builtin.sh
 source string.sh
 
 # Implementa 'texto'.
