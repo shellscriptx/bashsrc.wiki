@@ -33,3 +33,4 @@
      * [cpu.sh](https://github.com/shellscriptx/bashsrc/wiki/cpu)
      * [mem.sh](https://github.com/shellscriptx/bashsrc/wiki/mem)
      * [sys.sh](https://github.com/shellscriptx/bashsrc/wiki/sys)
+     * [net.sh](https://github.com/shellscriptx/bashsrc/wiki/net)
