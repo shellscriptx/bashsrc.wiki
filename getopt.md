@@ -93,9 +93,10 @@ A nomenclatura indica o tipo de dado suportado pelo argumento cujo valor precisa
 
 Criando a função soma que recebe dois inteiros.
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source getopt.sh
 
 soma()
@@ -118,9 +119,10 @@ soma 10 20
 
 Criando uma função variática 'soma' que irá receber uma quantidade indeterminada de inteiros.
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source getopt.sh
 
 soma(){
@@ -146,9 +148,10 @@ soma 10 20 30 40 50 60 70 80
 
 Criando uma função que reverte a sequência de caracteres e que recebe como argumento um objeto implementado por 'string_t'.
 
-```
+```bash
 #!/bin/bash
 
+source builtin.sh
 source getopt.sh
 source string.sh
 
