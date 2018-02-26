@@ -95,10 +95,13 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |str|Uma cadeia de caracteres.|
 |bool|Booleano (true ou false).|
 |var|Identificador de uma variável válida.|
+|varname|Identificador válido.|
 |array|Array indexado. (inicializado)|
 |map|Array associativo. (inicializado)|
 |funcname|Nomenclatura de função válida.|
 |func|Identificador de uma função válida.|
+|srctype|Identificador de objeto de implementação terminado em _T.|
+|st_member|Identificador de membro da estrutura.|
 |bin|Número binário (base 2).|
 |hex|Número hexadecimal (base 16).|
 |oct|Número octal (base 8).|
