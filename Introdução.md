@@ -100,7 +100,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |map|Array associativo. (inicializado)|
 |funcname|Nomenclatura de função válida.|
 |func|Identificador de uma função válida.|
-|srctype|Identificador de objeto de implementação terminado em _T.|
+|srctype|Identificador de objeto de implementação terminado em _T ou _t.|
 |st_member|Identificador de membro da estrutura.|
 |bin|Número binário (base 2).|
 |hex|Número hexadecimal (base 16).|
