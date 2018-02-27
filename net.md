@@ -22,9 +22,9 @@ Implementa funções para obter informações da interface de rede.
 |broadcast|mac|Brocadcast da rede.|
 |mtu|uint|Unidade máxima de transmissão.|
 |state|str|Status da interface. (`up`, `down` ou `unknown`).|
-|ipv4|[inet_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet_t)|Estrutura ipv4.|
-|ipv6|[inet6_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet6_t)|Estrutura ipv6.|
-|data|[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|Estrutura de estatísticas.|
+|ipv4|[inet_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet_t)|struct|
+|ipv6|[inet6_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet6_t)|struct|
+|data|[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|struct|
 
 ***
 ### <a name="ifacestat\_t">struct ifacestat_t</a> ###
