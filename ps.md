@@ -91,3 +91,14 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |env_start|uint|Endereço inicial do ambiente do programa.|
 |env_end|uint|Endereço final do ambiente do programa.|
 |exit_code|int|O status de saída do thread no formulário informado por wait-pid (2).|
+***
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|
+|[ps.getallpids](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.getallpids)|-|-|
+|[ps.pidof](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.pidof)|-|-|
+|[ps.proc](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.proc)|pid_t|S.proc|
+|[ps.io](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.io)|pid_t|S.io|
+|[ps.mmap](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.mmap)|pid_t|S.mmap|
+|[ps.stats](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.stats)|pid_t|S.stats|
+> 'S' é o identificador da variável implementada.
+***
