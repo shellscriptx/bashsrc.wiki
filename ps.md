@@ -135,6 +135,29 @@ func ps.io <[uint]pid> <[psio_t]buf>
 Salva as estatísticas de leitura e escrita do processo 
 na estrutura apontada por 'buf'.
 
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source ps.sh
+
+# Implementa.
+var rw psio_t
+
+# Pega o pid do processo.
+pid=$(ps.pidof Telegram)
+
+# Lê o I/O do pid.
+ps.io $pid rw
+
+# Informação.
+echo -e 'Processo: Telegram\n'
+echo -e 'Bytes:\n'
+echo 'Leitura: ' $(rw.rchar)
+echo 'Gravação: ' $(rw.wchar)
+```
 
 ### <a name="ps.mmap">func ps.mmap</a> ###
 ```
