@@ -144,19 +144,19 @@ source builtin.sh
 source ps.sh
 
 # Implementa.
-var rw psio_t
+var tg psio_t
 
 # Pega o pid do processo.
 pid=$(ps.pidof Telegram)
 
 # Lê o I/O do pid.
-ps.io $pid rw
+ps.io $pid tg
 
 # Informação.
 echo -e 'Processo: Telegram\n'
 echo -e 'Bytes:\n'
-echo 'Leitura: ' $(rw.rchar)
-echo 'Gravação: ' $(rw.wchar)
+echo 'Leitura: ' $(tg.rchar)
+echo 'Gravação: ' $(tg.wchar)
 ```
 **Saída:**
 ```
