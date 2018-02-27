@@ -34,3 +34,4 @@
      * [mem.sh](https://github.com/shellscriptx/bashsrc/wiki/mem)
      * [sys.sh](https://github.com/shellscriptx/bashsrc/wiki/sys)
      * [net.sh](https://github.com/shellscriptx/bashsrc/wiki/net)
+     * [ps.sh](https://github.com/shellscriptx/bashsrc/wiki/ps)
