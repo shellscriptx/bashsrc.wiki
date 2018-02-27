@@ -14,31 +14,31 @@ Implementa funções para obter informações da interface de rede.
 ***
 ### <a name="iface\_t">struct iface_t</a> ###
 
-|Membro|Tipo|
-|-|-|
-|name|str|
-|dev|str|
-|hwaddr|mac|
-|broadcast|mac|
-|mtu|uint|
-|state|str|
-|ipv4|[inet_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet_t)|
-|ipv6|[inet6_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet6_t)|
-|data|[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|
+|Membro|Tipo|Descrição|
+|-|-|-|
+|name|str|Identificação do dispositivo.|
+|dev|str|Flag da interface.|
+|hwaddr|mac|Endereço MAC Address.|
+|broadcast|mac|Brocadcast da rede.|
+|mtu|uint|Unidade máxima de transmissão.|
+|state|str|Status da interface. (`up`, `down` ou `unknown`).|
+|ipv4|[inet_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet_t)|Estrutura ipv4.|
+|ipv6|[inet6_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet6_t)|Estrutura ipv6.|
+|data|[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|Estrutura de estatísticas.|
 
 ***
 ### <a name="ifacestat\_t">struct ifacestat_t</a> ###
 
-|Membro|Tipo|
-|-|-|
-|tx_packets|uint|
-|rx_packets|uint|
-|tx_bytes|uint|
-|rx_bytes|uint|
-|rx_dropped|uint|
-|tx_dropped|uint|
-|rx_errors|uint|
-|tx_errors|uint|
+|Membro|Tipo|Descrição|
+|-|-|-|
+|tx_packets|uint|Pacotes transmitidos.|
+|rx_packets|uint|Pacotes recebidos.|
+|tx_bytes|uint|Bytes transmitidos.|
+|rx_bytes|uint|Bytes recebidos.|
+|rx_dropped|uint|Bytes recebidos e descartados.|
+|tx_dropped|uint|Bytes transmitidos e descartados.|
+|rx_errors|uint|Erros recebidos.|
+|tx_errors|uint|Erros transmitidos.|
 
 ***
 ### <a name="inet\_t">struct inet_t</a> ###
