@@ -11,14 +11,14 @@ Implementa funções para obter informações do sistema.
 ***
 ### <a name="utsname\_t">struct utsname_t</a> ###
 
-|membro|Tipo|
-|-|-|
-|sysname|str|
-|nodename|str|
-|release|str|
-|version|str|
-|machine|str|
-|domainname|str|
+|membro|Tipo|Descrição|
+|-|-|-|
+|sysname|str|Nome do sistema operacional.|
+|nodename|str|Nome definido pela implementação de rede.|
+|release|str|Versão de lançamento do sistema operacional.|
+|version|str|Versão do sistema operacional.|
+|machine|str|Identificação de hardware.|
+|domainname|str|NIS ou YP nome de domínio.|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
