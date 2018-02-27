@@ -1,0 +1,93 @@
+### Biblioteca: [net.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/net.sh)
+***
+### Descrição:
+
+Implementa funções para leitura de estatísticas de processos em execução no sistema.
+
+***
+|Tipo|
+|-|
+|[ps_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-ps_t)|
+|[psio_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-psio_t)|
+|[psstat_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-psstat_t)|
+|[pid_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-pid_t)|
+***
+### <a name="ps\_t">struct ps_t</a> ###
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|pid|uint|Identificação do processo.|
+|comm|str|Nome do executável. (max. 15 caracteres).|
+|name|str|Arquivo binário.|
+|exe|str|Caminho completo do binário.|
+|cwd|str|Diretório atual de trabalho do processo.|
+|cmd|str|Contém a linha de comando completa para o processo, a menos que todo o processo tenha sido transferido para a área de troca (swap), ou seja um processo zumbi.|
+***
+### <a name="psio\_t">struct psio_t</a> ###
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|rchar|uint|Número de bytes lidos.|
+|wchar|uint|Número de bytes gravados.|
+|syscr|uint|Número de tentativas de leitura do sistema.|
+|syscw|uint|Número de tentativas de gravação do sistema.
+|rbytes|uint|Número de bytes lidos a cada chamada do processo.|
+|wbytes|uint|Número de bytes gravados a cada chamada do processo.|
+|cwbytes|uint|Bytes truncados.|
+***
+### <a name="psstat\_t">struct psstat_t</a> ###
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|pid|uint|Identificação do processo.|
+|comm|str|Nome do executável.|
+|state|char|Um caracter da cadeia "RSDZT" onde R é em execução, S é dormindo em uma espera por interrupção, D aguardando em uma espera que não pode ser interrompida ou em área de troca, Z é um zumbi e T significa paralisado (em um sinal) ou rastreado.
+|ppid|int|O PID do processo pai.|
+|pgrp|int|O ID do grupo do processo.|
+|session|int|O ID da sessão do processo.|
+|tty|int|O tty que o processo usa.|
+|tpgid|int|A ID do grupo do processo que atualmente detém o tty no qual o processo está conectado.|
+|flags|uint|Os indicadores do processo.|
+|minflt|uint|O número de pequenos erros do processo, aqueles que não requerem a carga de páginas de memória a partir do disco.|
+|cminflt|uint|O número de erros menores do processo e de seus processos filhos.|
+|majflt|uint|O número de erros maiores do processo, aqueles que requerem a carga de páginas de memória a partir do disco.|
+|cmajflt|uint|O número de erros maiores do processo e de seus processos filhos.|
+|utime|int|O número de ciclos do processador que o processo tem previsto em modo usuário.|
+|stime|int|O número de ciclos do processador que o processo tem previsto em modo kernel.|
+|cutime|int|O número de ciclos do processador que o processo e seus filhos têm previstos em modo usuário.|
+|cstime|int|O número de ciclos do processador que o processo e seus filhos têm previstos em modo kernel.|
+|priority|int|O valor padrão acrescido de 15. O valor nunca é negativo no kernel.|
+|nice|int|
+|threads|uint|
+|itrealvalue|uint|O tempo (em ciclos do processador) antes que o próximo SIGALRM seja enviado para o processo relativo a um intervalo de tempo.|
+|starttime|uint|Tempo, em ciclos do processador, que o processo iniciou após o sistema ser iniciado.|
+|vsize|uint|Tamanho da memória virtual.|
+|rss|uint|Tamanho do conjunto residente: número de páginas que o processo tem na memória real, menos 3 para uso administrativo. Estas são as páginas que contêm texto, dados ou espaço da pilha, não incluindo páginas que foram carregadas de acordo com a demanda ou que foram para a área de troca.|
+|rlim|uint|Limite em bytes do rss do processo.|
+|startcode|uint|O endereço acima do qual o texto do  programa deve ser executado.|
+|endcode|uint|O endereço abaixo do qual o texto do programa deve ser executado.|
+|startstack|uint|O endereço de início da pilha.|
+|kstkesp|uint|O valor atual de esp (ponteiro da pilha com 32 bits), conforme encontrado na pilha de páginas do kernel para o processo.|
+|kstkeip|uint|EIP atual (ponteiro da instrução com 32 bits).|
+|signal|int|O mapa de bits dos sinais pendentes (normalmente zero).|
+|blocked|int|O mapa de bits dos sinais bloqueados (normalmente 0, 2 para ambientes de trabalho).
+|sigignore|int|O mapa de bits dos sinais ignorados.|
+|sigcatch|int|O mapa de bits de sinais recebidos.|
+|wchan|uint|Este é o canal no qual o processo fica esperando. Este é o endereço da chamada ao sistema, e pode ser analisada em uma lista de nomes, caso se necessite de um nome textual.|
+|nswap|uint|Número de páginas de troca.|
+|cnswap|uint|Número de páginas de troca de processos filhos.|
+|exit_signal|int|Sinal enviado ao processo pai antes de morrer.|
+|processor|int|O número de CPU's executados anteriormente.|
+|rt_priority|uint|Prioridade de programação em tempo real, um número no intervalo de 1 a 99 para processos agendados em uma política em tempo real, ou 0 para processos não em tempo real.|
+|policy|uint|Política de agendamento.|
+|delayacct_blkio_ticks|uint|Atraso de blocos de I/O a cada clock.|
+|guest_time|uint|Tempo do convidado do processo.|
+|cguest_time|int|Tempo de convidado do processo a cada clock.|
+|start_data|uint|Endereço de inicialização do processo.|
+|end_data|uint|Endereço de finalização do processo.|
+|start_brk|uint|Endereço da pilha do programa que pode ser expandida com (brk).|
+|arg_start|uint|Endereço inicial dos argumentos da linha de comando argv.|
+|arg_end|uint|Endereço final dos argumentos da linha de comando argv.|
+|env_start|uint|Endereço inicial do ambiente do programa.|
+|env_end|uint|Endereço final do ambiente do programa.|
+|exit_code|int|O status de saída do thread no formulário informado por wait-pid (2).|
