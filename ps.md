@@ -158,7 +158,15 @@ echo -e 'Bytes:\n'
 echo 'Leitura: ' $(rw.rchar)
 echo 'Gravação: ' $(rw.wchar)
 ```
+**Saída:**
+```
+Processo: Telegram
 
+Bytes:
+
+Leitura:  5345507
+Gravação:  58862699
+```
 ### <a name="ps.mmap">func ps.mmap</a> ###
 ```
 func ps.mmap <[uint]pid> <[array]buf>
