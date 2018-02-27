@@ -126,7 +126,39 @@ func ps.proc <[uint]pid> <[ps_t]buf>
 
 Obtem os atributos do 'pid' e salva na estrutura apontada por 'buf'.
 
+**Exemplo:**
+```bash
+#!/bin/bash
 
+source builtin.sh
+source ps.sh
+
+# Implementa.
+var tg ps_t
+
+# Pega o pid do processo.
+pid=$(ps.pidof gedit)
+
+# Salva na estrutura as informações do 'pid'.
+ps.proc $pid tg
+
+# Informações
+echo 'pid:'  $(tg.pid)
+echo 'comm:' $(tg.comm)
+echo 'name:' $(tg.name)
+echo 'exe: ' $(tg.exe)
+echo 'cwd: ' $(tg.cwd)
+echo 'cmd: ' $(tg.cmd)
+```
+**Saída:**
+```
+pid: 10648
+comm: gedit
+name: gedit
+exe:  /usr/bin/gedit
+cwd:  /home/shaman
+cmd:  gedit
+```
 ### <a name="ps.io">func ps.io</a> ###
 ```
 func ps.io <[uint]pid> <[psio_t]buf>
