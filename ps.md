@@ -1,4 +1,4 @@
-### Biblioteca: [net.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/net.sh)
+### Biblioteca: [ps.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/ps.sh)
 ***
 ### Descrição:
 
@@ -93,7 +93,7 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |exit_code|int|O status de saída do thread no formulário informado por wait-pid (2).|
 ***
 |Função|Tipo|Implementa 'S' com o método|
-|-|-|
+|-|-|-|
 |[ps.getallpids](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.getallpids)|-|-|
 |[ps.pidof](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.pidof)|-|-|
 |[ps.proc](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.proc)|pid_t|S.proc|
@@ -102,3 +102,52 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |[ps.stats](https://github.com/shellscriptx/bashsrc/wiki/ps#ps.stats)|pid_t|S.stats|
 > 'S' é o identificador da variável implementada.
 ***
+### <a name="ps.getallpids">func ps.getallpids</a> ###
+```
+func ps.getallpids => [uint]
+```
+
+Retorna uma lista iterável contendo o pid de todos os
+processos em execução.
+
+
+### <a name="ps.pidof">func ps.pidof</a> ###
+```
+func ps.pidof <[str]procname> => [uint]
+```
+
+Retorna o pid do processo apontado por 'procname'.
+
+
+### <a name="ps.proc">func ps.proc</a> ###
+```
+func ps.proc <[uint]pid> <[ps_t]buf>
+```
+
+Obtem os atributos do 'pid' e salva na estrutura apontada por 'buf'.
+
+
+### <a name="ps.io">func ps.io</a> ###
+```
+func ps.io <[uint]pid> <[psio_t]buf>
+```
+
+Salva as estatísticas de leitura e escrita do processo 
+na estrutura apontada por 'buf'.
+
+
+### <a name="ps.mmap">func ps.mmap</a> ###
+```
+func ps.mmap <[uint]pid> <[array]buf>
+```
+
+Mapeia os atributos de acesso do 'pid' na memória e salva no array apontado por 'buf'.
+
+
+### <a name="ps.stats">func ps.stats</a> ###
+```
+func ps.stats <[uint]pid> <[psstat_t]buf>
+```
+
+Lê as estatíticas e propriedades do processo referênciado por 'pid' e salva na
+estrutura apontada por 'buf'.
