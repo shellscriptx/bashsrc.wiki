@@ -143,10 +143,9 @@ func ps.mmap <[uint]pid> <[array]buf>
 
 Mapeia os atributos de acesso do 'pid' na memória e salva no array apontado por 'buf'.
 
-Os elementos são armazenados em um endereço por vetor no seguinte formato:
+Os elementos são armazenados em um array indexado, sendo um endereçamento por vetor no seguinte formato:
 
 `address|perms|offset|dev|inode|pathname`
-
 
 ### <a name="ps.stats">func ps.stats</a> ###
 ```
