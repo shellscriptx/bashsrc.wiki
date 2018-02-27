@@ -121,7 +121,7 @@ Retorna o pid do processo apontado por 'procname'.
 
 ### <a name="ps.proc">func ps.proc</a> ###
 ```
-func ps.proc <[uint]pid> <[ps_t]buf>
+func ps.proc <[uint]pid> <[ps_t]buf> => [bool]
 ```
 
 Obtem os atributos do 'pid' e salva na estrutura apontada por 'buf'.
@@ -161,7 +161,7 @@ cmd:  gedit
 ```
 ### <a name="ps.io">func ps.io</a> ###
 ```
-func ps.io <[uint]pid> <[psio_t]buf>
+func ps.io <[uint]pid> <[psio_t]buf> => [bool]
 ```
 
 Salva as estatísticas de leitura e escrita do processo 
@@ -201,7 +201,7 @@ Gravação:  58862699
 ```
 ### <a name="ps.mmap">func ps.mmap</a> ###
 ```
-func ps.mmap <[uint]pid> <[array]buf>
+func ps.mmap <[uint]pid> <[array]buf> => [bool]
 ```
 
 Mapeia os atributos de acesso do 'pid' na memória e salva no array apontado por 'buf'.
@@ -212,7 +212,7 @@ Os elementos são armazenados em um array indexado, sendo um endereçamento por 
 
 ### <a name="ps.stats">func ps.stats</a> ###
 ```
-func ps.stats <[uint]pid> <[psstat_t]buf>
+func ps.stats <[uint]pid> <[psstat_t]buf> => [bool]
 ```
 
 Lê as estatíticas e propriedades do processo referênciado por 'pid' e salva na
