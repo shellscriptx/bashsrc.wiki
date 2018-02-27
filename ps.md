@@ -210,6 +210,35 @@ Os elementos são armazenados em um array indexado, sendo um endereçamento por 
 
 `address|perms|offset|dev|inode|pathname`
 
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source ps.sh
+
+# Pega o pid do processo.
+pid=$(ps.pidof Telegram)
+
+
+# Inicializa o array
+map=()
+
+# Salva os mapeamentos da memória no array 'map'.
+ps.mmap $pid map
+
+# Listando os elementos salvos.
+for mem in ${map[@]}; do
+    echo "$mem"
+done
+```
+**Saida:**
+```
+00400000-0549e000|r-xp|00000000|08:22|789364|/opt/Telegram/Telegram
+0569e000-05782000|r--p|0509e000|08:22|789364|/opt/Telegram/Telegram
+05782000-057b7000|rw-p|05182000|08:22|789364|/opt/Telegram/Telegram
+...
+```
 ### <a name="ps.stats">func ps.stats</a> ###
 ```
 func ps.stats <[uint]pid> <[psstat_t]buf> => [bool]
