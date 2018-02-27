@@ -152,7 +152,7 @@ Retorna 'true' se o caminho corresponde com o padrão em 'pattern', caso contrá
 Pattern pode ser uma expressão regular.
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source filepath.sh
@@ -236,7 +236,7 @@ Chama 'funcname' a cada iteração de arquivo em 'path' e sub-diretórios (recur
 
 Usando a função 'filepath.match' para listar somente os arquivos 'mp4', 'mp3' e 'avi' contidos em um diretório (recursivo).
 
-```
+```bash
 #!/bin/bash
 
 source filepath.sh
@@ -255,7 +255,7 @@ Chama 'funcname' a cada iteração em 'path' passando como argumento posicional 
 
 Utilizando a função 'filepath.fileinfo.perm' na chamada para exibir a permissão de cada arquivo contido no diretório '/etc'.
 
-```
+```bash
 #!/bin/bash
 
 source filepath.sh
@@ -282,7 +282,7 @@ drwxr-xr-x
 
 Implementando uma função para exibir nome e tamanho do arquivo.
 
-```
+```bash
 #!/bin/bash
 
 source filepath.sh
