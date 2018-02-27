@@ -134,21 +134,21 @@ source builtin.sh
 source ps.sh
 
 # Implementa.
-var tg ps_t
+var info ps_t
 
 # Pega o pid do processo.
 pid=$(ps.pidof gedit)
 
 # Salva na estrutura as informações do 'pid'.
-ps.proc $pid tg
+ps.proc $pid info
 
 # Informações
-echo 'pid:'  $(tg.pid)
-echo 'comm:' $(tg.comm)
-echo 'name:' $(tg.name)
-echo 'exe: ' $(tg.exe)
-echo 'cwd: ' $(tg.cwd)
-echo 'cmd: ' $(tg.cmd)
+echo 'pid:'  $(info.pid)
+echo 'comm:' $(info.comm)
+echo 'name:' $(info.name)
+echo 'exe: ' $(info.exe)
+echo 'cwd: ' $(info.cwd)
+echo 'cmd: ' $(info.cmd)
 ```
 **Saída:**
 ```
