@@ -1105,3 +1105,26 @@ Retorna 'true' se o valor de 'varname' atende aos critérios de 'type', caso con
 Se 'varname' for um array, retorna 'true' somente se todos os elementos satisfazem o tipo estabelecido.
 
 Flags suportadas: `uint, int, float, char, str, bool, zone, bin, hex, oct, size, 12h, 24, date, url, email, ipv4, ipv6 e mac`
+
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+
+# Implementa o tipo 'var_t'.
+var data1 data2 var_t
+
+data1='10/02/1982'
+data2='40/13/1999'    # /* INCORRETA */
+
+# Verificando as datas.
+data1.__isval__ date && echo 'OK' || echo 'ERRO'
+data2.__isval__ date && echo 'OK' || echo 'ERRO'
+```
+**Saída:**
+```
+Ok
+ERRO
+```
