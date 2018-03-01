@@ -86,6 +86,7 @@ _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações
 |[\_\_imp\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__imp__)|obj_t|S.\_\_imp\_\_|
 |[\_\_del\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__del__)|obj_t|S.\_\_del\_\_|
 |[\_\_attr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__attr__)|obj_t|S.\_\_attr\_\_|
+|[\_\_repr\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__repr__)|obj_t|S.\_\_repr\_\_|
 > 'S' é o identificador da variável.
 ***
 ## <a name="var">func var</a> ##
@@ -1143,4 +1144,45 @@ array                  nome|tipo|indice|valor
 map                    nome|tipo|chave|valor
 struct                 nome|tipo|membro1:valor|membro2:valor ...
 func                   nome|tipo|método1|método2 ...
+```
+
+**Exemplo:**
+```
+#!/bin/bash
+
+source builtin.sh
+source filepath.sh
+
+var st stat_t
+var path path_t
+
+# Inicializa  a estrutura 'st' com as informações do arquivo.
+filepath.stat '/etc/group' st
+
+# var
+var1='shell script'
+
+# array
+declare -a elem=(item1 item2 item3)
+
+# map
+declare -A hash=([unix]='Linux' [win]='Ruindows')
+
+# Representações
+__repr__ var1
+__repr__ elem
+__repr__ hash
+__repr__ st
+__repr__ path
+```
+**Saída:**
+```
+var1|var|shell script
+elem|array|0|item1
+elem|array|1|item2
+elem|array|2|item3
+hash|map|win|Ruindows
+hash|map|unix|Linux
+st|stat_t|dev:2082|inode:3541662|mode:81a4|nlink:1|uid:0|gid:0|size:1035|blksize:4096|blkcnt:512|atime:1519838221|mtime:1516464229|ctime:1516464229
+path|func|ext|basename|dirname|relpath|split|splitlist|slash|ismatch|match|exists|listdir|scandir|fnscandir|fnlistdir|copy|access|stat|__del__|__typeof__|__sizeof__|__imp__|__attr__|__repr__
 ```
