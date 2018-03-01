@@ -870,14 +870,6 @@ func __typeval__  <[var]name> => [str]|[str]
 
 Retorna o índice/chave e o tipo do dado armazenado na variável.
 
-Se 'name' for um array, retorna o tipo de todos os elementos.
-
-|Tipo|Descrição|
-|-|-|
-|string|cadeia de caracteres.|
-|int|número inteiro.|
-|float|número de ponto flutuante.|
-
 ## <a name="\_\_isnum\_\_">func \_\_isnum\_\_</a> ##
 ```
 func __isnum__  <[var]name> => [bool]
@@ -1102,3 +1094,15 @@ Apaga da memória os objetos implementados.
 func __attr__  <[var]varname> => [str]
 ```
 Retorna o atributo do objeto implementado.
+
+## func __isval__
+```
+func __isval__ <[var]varname> <[flag]type> => [bool]
+```
+Retorna 'true' se o valor de 'varname' atende aos critérios de 'type', caso contrário 'false'.
+
+Se 'varname' for um array, retorna 'true' somente se todos os elementos satisfazem o tipo estabelecido.
+
+Flags suportadas:
+
+uint, int, float, char, str, bool, zone, bin, hex, oct, size, 12h, 24, date, url, email, ipv4, ipv6 e mac.
