@@ -1147,7 +1147,7 @@ func                   nome|tipo|método1|método2 ...
 ```
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 
 source builtin.sh
