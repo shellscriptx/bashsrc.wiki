@@ -94,8 +94,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |char|Caractere único.|
 |str|Uma cadeia de caracteres.|
 |bool|Booleano (true ou false).|
-|var|Identificador de uma variável válida.|
-|varname|Identificador válido.|
+|var|Identificador de uma variável ou vetor válido.|
 |array|Array indexado. (inicializado)|
 |map|Array associativo. (inicializado)|
 |funcname|Nomenclatura de função válida.|
