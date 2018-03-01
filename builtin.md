@@ -1128,3 +1128,19 @@ data2.__isval__ date && echo 'OK' || echo 'ERRO'
 Ok
 ERRO
 ```
+## func \_\_repr\_\_
+```
+func __repr__ <[var]varname> => [str]
+```
+
+Retorna a representação da variável ou objeto implementado.
+
+```
+Tipo                   Retorno
+
+var                    nome|tipo|valor
+array                  nome|tipo|indice|valor
+map                    nome|tipo|chave|valor
+struct                 nome|tipo|membro1:valor|membro2:valor ...
+func                   nome|tipo|método1|método2 ...
+```
