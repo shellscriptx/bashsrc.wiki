@@ -59,6 +59,7 @@ _A variável implementada por **ptr_t** é um ponteiro, ou seja, as alterações
 |[\_\_len\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__len__)|var_t|S.\_\_len\_\_|
 |[\_\_quote\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__quote__)|var_t|S.\_\_quote\_\_|
 |[\_\_typeval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__typeval__)|var_t|S.\_\_typeval\_\_|
+|[\_\_isval\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isval__)|var_t|S.\_\_isval\_\_|
 |[\_\_isnum\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnum__)|var_t|S.\_\_isnum\_\_|
 |[\_\_isnull\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__isnull__)|var_t|S.\_\_isnull\_\_|
 |[\_\_in\_\_](https://github.com/shellscriptx/bashsrc/wiki/builtin#func-__in__)|var_t|S.\_\_in\_\_|
@@ -1097,12 +1098,10 @@ Retorna o atributo do objeto implementado.
 
 ## func __isval__
 ```
-func __isval__ <[var]varname> <[flag]type> => [bool]
+func \_\_isval\_\_ <[var]varname> <[flag]type> => [bool]
 ```
 Retorna 'true' se o valor de 'varname' atende aos critérios de 'type', caso contrário 'false'.
 
 Se 'varname' for um array, retorna 'true' somente se todos os elementos satisfazem o tipo estabelecido.
 
-Flags suportadas:
-
-uint, int, float, char, str, bool, zone, bin, hex, oct, size, 12h, 24, date, url, email, ipv4, ipv6 e mac.
+Flags suportadas: `uint, int, float, char, str, bool, zone, bin, hex, oct, size, 12h, 24, date, url, email, ipv4, ipv6 e mac`
