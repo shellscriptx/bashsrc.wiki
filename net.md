@@ -154,7 +154,7 @@ Lê os dados de estatísticas da interface 'iface' e salva na estrutura apontada
 func net.getifaddr <[str]iface> <[inet_t]ifa> => [bool]
 ```
 
-Obtem o endereço ipv4 da interface 'iface' e salva na estrtura apontada por 'ifa'.
+Obtém o endereço ipv4 da interface 'iface' e salva na estrutura apontada por 'ifa'.
 
 
 ### <a name="net.getifaddr6">func net.getifaddr6</a> ###
@@ -162,4 +162,4 @@ Obtem o endereço ipv4 da interface 'iface' e salva na estrtura apontada por 'if
 func net.getifaddr6 <[str]iface> <[inet6_t]ifa> => [bool]
 ```
 
-Obtem o endereço ipv6 da interface 'iface' e salva na estrutura apontada por 'ifa'.
+Obtém o endereço ipv6 da interface 'iface' e salva na estrutura apontada por 'ifa'.
