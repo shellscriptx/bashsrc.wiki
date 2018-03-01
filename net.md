@@ -163,3 +163,5 @@ func net.getifaddr6 <[str]iface> <[inet6_t]ifa> => [bool]
 ```
 
 Obtem o endereço ipv6 da interface 'iface' e salva na estrtura apontada por 'ifa'.
+
+[exemplo](https://gist.github.com/shellscriptx/1ff438053b129e07efae81c029662b42)
