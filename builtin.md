@@ -1096,9 +1096,9 @@ func __attr__  <[var]varname> => [str]
 ```
 Retorna o atributo do objeto implementado.
 
-## func __isval__
+## func \_\_isval\_\_
 ```
-func \_\_isval\_\_ <[var]varname> <[flag]type> => [bool]
+func __isval__ <[var]varname> <[flag]type> => [bool]
 ```
 Retorna 'true' se o valor de 'varname' atende aos critérios de 'type', caso contrário 'false'.
 
