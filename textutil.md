@@ -59,7 +59,7 @@ Implementa funções para formatação de texto.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |text|str|Texto|
-|align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
+|align|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Alinhamento do texto.|
 |attr|uint|Atributo do texto. (constantes AT_*)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 |pos|[pos_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-pos_t)|Coordenadas.|
@@ -69,9 +69,9 @@ Implementa funções para formatação de texto.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |text|str|texto.|
-|font|flag|Nome da fonte.|
+|font|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Nome da fonte.|
 |mode|flag|Modo de exibição. (`iris` ou `normal`)|
-|align|flag|Alinhamento do texto. Veja: [Flags](https://github.com/shellscriptx/bashsrc/wiki/textutil#Flags)|
+|align|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Alinhamento do texto.|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 ***
 ### Flags
