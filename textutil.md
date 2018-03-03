@@ -59,7 +59,7 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |Membro|Tipo|Descrição|
 |-|-|-|
 |text|str|Texto|
-|align|flag|Alinhamento do texto. (left, center ou right)|
+|align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
 |attr|uint|Atributo do texto. (constantes AT_*)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 |pos|[pos_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-pos_t)|Coordenadas.|
@@ -73,3 +73,5 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |mode|flag|Modo de exibição. (`iris` ou `normal`)|
 |align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
+
+***
