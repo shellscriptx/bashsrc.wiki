@@ -70,7 +70,7 @@ Implementa funções para formatação de texto.
 |-|-|-|
 |text|str|texto.|
 |font|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Nome da fonte.|
-|mode|flag|Modo de exibição. (`iris` ou `normal`)|
+|mode|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Modo de exibição.|
 |align|[flag](https://github.com/shellscriptx/bashsrc/wiki/textutil#flags)|Alinhamento do texto.|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 ***
@@ -79,6 +79,10 @@ Implementa funções para formatação de texto.
 |Align|
 |-|
 |`left`, `center`, `right`|
+
+|Mode|
+|-|
+|`iris`, `normal`|
 
 |Font|
 |-|
