@@ -8,10 +8,10 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |Tipo|
 |-|
 |textutil_t|
-|[color_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-color_t)|
-|[pos_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-pos_t)|
-|[text_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-text_t)|
-|[label_t](https://github.com/shellscriptx/bashsrc/wiki/ps#struct-label_t)|
+|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|
+|[pos_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-pos_t)|
+|[text_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-text_t)|
+|[label_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-label_t)|
 ***
 ### struct color_t
 
