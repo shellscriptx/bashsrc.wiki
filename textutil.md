@@ -69,10 +69,20 @@ Implementa funções para formatação de texto.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |text|str|texto.|
-|font|flag|Nome da fonte. (`mini`, `banner`, `big`, `block`, `bubble`, `digital`, `lean`, `standard`, `smslant`, `smshadow`, `smscript`, `small`, `slant`, `shadow` e `script`)|
+|font|flag|Nome da fonte.|
 |mode|flag|Modo de exibição. (`iris` ou `normal`)|
-|align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
+|align|flag|Alinhamento do texto. Veja: [Flags](https://github.com/shellscriptx/bashsrc/wiki/textutil#Flags)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
+***
+### Flags
+
+|Align|
+|-|
+|`left`, `center`, `right`|
+
+|Font|
+|-|
+|`mini`, `banner`, `big`, `block`, `bubble`, `digital`, `lean`, `standard`, `smslant`, `smshadow`, `smscript`, `small`, `slant`, `shadow`, `script`|
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
