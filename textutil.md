@@ -234,4 +234,4 @@ Se 'mode' for igual à 'iris' a cor definida em 'foreground' é ignorada.
 func textutil.tlabel <[label_t]labelopt> => [str]
 ```
 
-Covnerte a estrutura apontada por 'labelopt' em um letreiro.
+Converte a estrutura apontada por 'labelopt' em um letreiro.
