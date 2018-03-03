@@ -2,7 +2,7 @@
 ***
 ### Descrição:
 
-Implementa funções para leitura de estatísticas de processos em execução no sistema.
+Implementa funções para formatação de texto.
 
 ***
 |Tipo|
@@ -73,5 +73,24 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |mode|flag|Modo de exibição. (`iris` ou `normal`)|
 |align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
-
 ***
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|
+|[textutil.text](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.text)|textutil_t|S.text|
+|[textutil.index](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.index)|textutil_t|S.index|
+|[textutil.label](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.label)|textutil_t|S.label|
+|[textutil.align](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.align)|textutil_t|S.align|
+|[textutil.ttext](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.ttext)|-|-|
+|[textutil.color](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.color)|-|-|
+|[textutil.attr](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.attr)|-|-|
+|[textutil.gotoxy](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.gotoxy)|-|-|
+|[textutil.hcpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.hcpos)|-|-|
+|[textutil.scpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.scpos)|-|-|
+|[textutil.rcpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.rcpos)|-|-|
+|[textutil.cursor](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.cursor)|-|-|
+|[textutil.clrctoe](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.clrctoe)|-|-|
+|[textutil.clrbtoc](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.clrbtoc)|-|-|
+|[textutil.clrc](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.clrc)|-|-|
+|[textutil.getpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.getpos)|-|-|
+|[textutil.tlabel](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.tlabel)|-|-|
+> 'S' é o identificador da variável implementada.
