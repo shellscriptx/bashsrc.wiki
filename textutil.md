@@ -82,7 +82,7 @@ Implementa funções para formatação de texto.
 
 |Mode|
 |-|
-|`iris`, `normal`|
+|`iris`, `random`, `normal`|
 
 |Font|
 |-|
