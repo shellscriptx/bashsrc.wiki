@@ -261,7 +261,8 @@ Converte o texto em um letreiro com os atributos especificados.
 source builtin.sh
 source textutil.sh
 
-# Convertendo o texto em um label usando a fonte 'script' na cor padrão e alinhado à esquerda.
+# Convertendo o texto em um label usando a fonte 'script' 
+# na cor padrão e alinhado à esquerda.
 textutil.label 'Shell X Script' script normal left 0 0
 ```
 **Saída:**
