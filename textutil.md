@@ -253,6 +253,27 @@ func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]f
 ```
 Converte o texto em um letreiro com os atributos especificados.
 
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+
+# Convertendo o texto em um label usando a fonte 'script' na cor padrão e alinhado à esquerda.
+textutil.label 'Shell X Script' script normal left 0 0
+```
+**Saída:**
+```
+      _          _   _     _                                       
+  () | |        | | | |   (_\  /      ()            o              
+  /\ | |     _  | | | |      \/       /\  __   ,_         _  _|_   
+ /  \|/ \   |/  |/  |/       /\      /  \/    /  |  |   |/ \_ |    
+/(__/|   |_/|__/|__/|__/   _/  \_/  /(__/\___/   |_/|_/ |__/  |_/  
+                                                       /|          
+                                                       \|          
+```
 Se 'mode' for igual à 'iris' a cor definida em 'foreground' é ignorada.
 
 ### <a name="textutil.tlabel">func textutil.tlabel</a> ###
