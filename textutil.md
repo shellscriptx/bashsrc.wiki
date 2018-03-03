@@ -242,7 +242,8 @@ source textutil.sh
 textutil.align "$(< arq.txt)" center
 ```
 **Saída:**
-```                             Seja Livre, use Linux !!
+```                             
+                                Seja Livre, use Linux !!
                                      SHELL X SCRIPT
                        Não se limite vendo o mundo por uma Janela
 ```
