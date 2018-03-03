@@ -231,7 +231,7 @@ SHELL X SCRIPT
 Não se limite vendo o mundo por uma Janela
 ```
 
-Exibindo o conteúdo do arquivo centralizado.
+Exibindo o conteúdo centralizado.
 
 ```bash
 #!/bin/bash
