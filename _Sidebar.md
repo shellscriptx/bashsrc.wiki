@@ -35,3 +35,4 @@
      * [sys.sh](https://github.com/shellscriptx/bashsrc/wiki/sys)
      * [net.sh](https://github.com/shellscriptx/bashsrc/wiki/net)
      * [ps.sh](https://github.com/shellscriptx/bashsrc/wiki/ps)
+     * [textutil.sh](https://github.com/shellscriptx/bashsrc/wiki/textutil)
