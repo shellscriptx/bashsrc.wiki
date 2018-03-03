@@ -154,7 +154,7 @@ textutil.align "$(< arq.txt)" center
 ```
 func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]foreground> <[uint]background> = [str]
 ```
-Converte o texto em um letreiro com os atributos especificados.
+Converte o texto em um label com os atributos especificados.
 
 **Exemplo:**
 
