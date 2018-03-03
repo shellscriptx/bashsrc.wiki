@@ -13,12 +13,39 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |[text_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-text_t)|
 |[label_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-label_t)|
 ***
+|Constante|Valor|
+|-|-|
+|AT_RESET|0|
+|AT_BOLD|1|
+|AT_DIM|2|
+|AT_SMSO|3|
+|AT_UNDER|4|
+|AT_BLINK|5|
+|AT_REVERSE|7|
+|AT_HIDDEN|8|
+|FG_BLACK|30|
+|FG_RED|31|
+|FG_GREEN|32|
+|FG_YELLOW|33|
+|FG_BLUE|34|
+|FG_MAGENTA|35|
+|FG_CYAN|36|
+|FG_WHITE|37|
+|BG_BLACK|40|
+|BG_RED|41|
+|BG_GREEN|42|
+|BG_YELLOW|43|
+|BG_BLUE|44|
+|BG_MAGENTA|45|
+|BG_CYAN|46|
+|BG_WHITE|47|
+***
 ### struct color_t
 
 |Membro|Tipo|Descrição|
 |-|-|-|
 |fg|uint|Cor do primeiro plano.|
-|bg|uint|cor do segundo plano.|
+|bg|uint|Cor do segundo plano.|
 
 ### struct post_t
 
