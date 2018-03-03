@@ -69,7 +69,7 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |Membro|Tipo|Descrição|
 |-|-|-|
 |text|str|texto.|
-|font|flag|Nome da nome. Veja: |
+|font|flag|Nome da fonte. (`mini`, `banner`, `big`, `block`, `bubble`, `digital`, `lean`, `standard`, `smslant`, `smshadow`, `smscript`, `small`, `slant`, `shadow` e `script`)|
 |mode|flag|Modo de exibição. (`iris` ou `normal`)|
 |align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
