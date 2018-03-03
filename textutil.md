@@ -44,8 +44,8 @@ Implementa funções para leitura de estatísticas de processos em execução no
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|fg|uint|Cor do primeiro plano.|
-|bg|uint|Cor do segundo plano.|
+|fg|uint|Cor do primeiro plano. (constantes FG_*)|
+|bg|uint|Cor do segundo plano. (contantes BG_*)|
 
 ### struct post_t
 
