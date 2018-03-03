@@ -230,9 +230,43 @@ Retorna a estrutura apontada por 'textopt' aplicando os atributos definidos.
 ```
 func textutil.index <[str]list> <[uint]len> <[int]start> => [str]
 ```
-
 Retorna uma lista iterável com os elementos de 'list' no formato de índice, iniciando a partir do índice 'start' com o comprimento do campo para 'len' dígitos.
 
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+source string.sh
+
+# Implementa 'passwd'.
+var passwd string_t
+
+# Armazena o contéudo do arquivo.
+passwd=$(< /etc/passwd)
+
+# Aplica o índice somente no primeiro campo contendo o nome do usuário.
+textutil.index "$(passwd.field ':' 1)" 2 1
+```
+**Saída:**
+```
+root .....................................................................  1
+daemon ...................................................................  2
+bin ......................................................................  3
+sys ......................................................................  4
+sync .....................................................................  5
+games ....................................................................  6
+man ......................................................................  7
+lp .......................................................................  8
+mail .....................................................................  9
+news ..................................................................... 10
+uucp ..................................................................... 11
+proxy .................................................................... 12
+www-data ................................................................. 13
+backup ................................................................... 14
+list ..................................................................... 15
+```
 
 ### <a name="textutil.color">func textutil.color</a> ###
 ```
