@@ -75,7 +75,7 @@ Implementa funções para formatação de texto.
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 ***
 |Função|Tipo|Implementa 'S' com o método|
-|-|-|
+|-|-|-|
 |[textutil.text](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.text)|textutil_t|S.text|
 |[textutil.index](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.index)|textutil_t|S.index|
 |[textutil.label](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.label)|textutil_t|S.label|
