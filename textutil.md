@@ -94,3 +94,169 @@ Implementa funções para formatação de texto.
 |[textutil.getpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.getpos)|-|-|
 |[textutil.tlabel](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.tlabel)|-|-|
 > 'S' é o identificador da variável implementada.
+***
+### <a name="textutil.text">func textutil.text</a> ###
+```
+func textutil.text <[str]text> <[flag]align> <[uint]foreground> <[uint]background> <[uint]attr> => [str]
+```
+
+Retorna 'text' aplicando os atributos especificados.
+
+align - alinhamento do texto. (left, center ou right)
+
+fg    - cor do primeiro plano. (constantes 'FG_*')
+
+bg    - cor de fundo. (constantes 'BG_*')
+
+attr  - atributo do texto. (constantes 'AT_*')
+
+
+
+### <a name="textutil.ttext">func textutil.ttext</a> ###
+```
+func textutil.ttext <[text_t]textopt> => [str]
+```
+
+Retorna a estrutura apontada por 'textopt' aplicando os atributos definidos.
+
+
+### <a name="textutil.index">func textutil.index</a> ###
+```
+func textutil.index <[str]list> <[uint]len> <[int]start> => [str]
+```
+
+Retorna uma lista iterável com os elementos de 'list' no formato de índice, iniciando a partir do índice 'start' com o comprimento do campo para 'len' dígitos.
+
+
+### <a name="textutil.color">func textutil.color</a> ###
+```
+func textutil.color <[uint]foreground> <[uint]background>
+```
+
+Define a paleta de cores. (constantes 'FG_*' e 'BG_*')
+
+
+### <a name="textutil.attr">func textutil.attr</a> ###
+```
+func textutil.attr <[uint]attr>
+```
+
+Define os atributos do texto. (constantes 'AT_*')
+
+
+### <a name="textutil.gotoxy">func textutil.gotoxy</a> ###
+```
+func textutil.gotoxy <[uint]x> <[uint]>y>
+```
+
+Posiciona o cursor nas coordenadas 'x' e 'y'.
+
+
+### <a name="textutil.hcpos">func textutil.hcpos</a> ###
+```
+func textutil.hcpos
+```
+
+Posiciona o cursor na coordenada inicial '0 0'
+
+
+### <a name="textutil.scpos">func textutil.scpos</a> ###
+```
+func textutil.scpos
+```
+
+Salva a posição do cursor.
+
+
+### <a name="textutil.rcpos">func textutil.rcpos</a> ###
+```
+func textutil.rcpos
+```
+
+Restaura a posição do cursor.
+
+
+### <a name="textutil.cursor">func textutil.cursor</a> ###
+```
+func textutil.cursor <[bool]enabled>
+```
+
+Habilita/desabilita a exibição do cursor.
+
+
+### <a name="textutil.clrctoe">func textutil.clrctoe</a> ###
+```
+func textutil.clrctoe
+```
+
+Limpa partir da posição atual do cursor até o final da linha.
+
+
+### <a name="textutil.clrbtoc">func textutil.clrbtoc</a> ###
+```
+func textutil.clrbtoc
+```
+
+Limpa do inicio da linha até a posição atual do cursor.
+
+
+### <a name="textutil.clrc">func textutil.clrc</a> ###
+```
+func textutil.clrc
+```
+
+Limpa a posição atual do cursor.
+
+
+### <a name="textutil.getpos">func textutil.getpos</a> ###
+```
+func textutil.getpos <[pos_t]buf>
+```
+
+Salva na estrutura apontada por 'buf' as coordenadas do cursor.
+
+
+### <a name="textutil.align">func textutil.align</a> ###
+```
+func textutil.align <[str]text> <[flag]align> => [str]
+```
+
+Exibe 'text' aplicando o alinhamento especificado.
+
+Flag    Descrição
+
+left    alinhado à esquerda.
+
+center  centralizado.
+
+right   alinhado à direita.
+
+
+### <a name="textutil.label">func textutil.label</a> ###
+```
+func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]foreground> <[uint]background> = [str]
+```
+
+Converte o texto em um letreiro com os atributos especificados.
+
+font - fonte do texto.
+
+mode - modo de exibição da letreiro. (normal ou iris)
+
+align - alinhamento do texto. (left, center ou right)
+
+foreground - cor do primeiro plano. (constantes FG_*)
+
+backgorund - cor do segundo plano. (constantes BG_*)
+
+Se 'mode' for igual à 'iris' a cor definida em 'foreground' é ignorada.
+
+Fonts: mini, banner, big, block, bubble, digital, lean, standard, smslant, smshadow, smscript, small, slant, shadow e
+script
+
+### <a name="textutil.tlabel">func textutil.tlabel</a> ###
+```
+func textutil.tlabel <[label_t]labelopt> => [str]
+```
+
+Covnerte a estrutura apontada por 'labelopt' em um letreiro.
