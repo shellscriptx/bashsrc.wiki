@@ -116,6 +116,109 @@ func textutil.text <[str]text> <[flag]align> <[uint]foreground> <[uint]backgroun
 
 Retorna 'text' aplicando os atributos especificados.
 
+
+### <a name="textutil.align">func textutil.align</a> ###
+```
+func textutil.align <[str]text> <[flag]align> => [str]
+```
+
+Exibe 'text' aplicando o alinhamento especificado.
+
+**Exemplo 1:**
+
+Considere o conteúdo do arquivo `arq.txt` abaixo:
+
+```
+Seja Livre, use Linux !!
+SHELL X SCRIPT
+Não se limite vendo o mundo por uma Janela
+```
+
+Exibindo o conteúdo centralizado.
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+
+textutil.align "$(< arq.txt)" center
+```
+**Saída:**
+```                             
+                                Seja Livre, use Linux !!
+                                     SHELL X SCRIPT
+                       Não se limite vendo o mundo por uma Janela
+```
+### <a name="textutil.label">func textutil.label</a> ###
+```
+func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]foreground> <[uint]background> = [str]
+```
+Converte o texto em um letreiro com os atributos especificados.
+
+**Exemplo:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+
+# Convertendo o texto em um label usando a fonte 'script' 
+# na cor padrão e alinhado à esquerda.
+textutil.label 'Shell X Script' script normal left 0 0
+```
+**Saída:**
+```
+      _          _   _     _                                       
+  () | |        | | | |   (_\  /      ()            o              
+  /\ | |     _  | | | |      \/       /\  __   ,_         _  _|_   
+ /  \|/ \   |/  |/  |/       /\      /  \/    /  |  |   |/ \_ |    
+/(__/|   |_/|__/|__/|__/   _/  \_/  /(__/\___/   |_/|_/ |__/  |_/  
+                                                       /|          
+                                                       \|          
+```
+Se 'mode' for igual à 'iris' a cor definida em 'foreground' é ignorada.
+
+### <a name="textutil.tlabel">func textutil.tlabel</a> ###
+```
+func textutil.tlabel <[label_t]labelopt> => [str]
+```
+
+Converte a estrutura apontada por 'labelopt' em um label.
+
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+
+# Implementa 'letreiro'.
+var letreiro label_t
+
+# Define os atributos.
+letreiro.text = 'SHAMAN'
+letreiro.font = banner
+letreiro.mode = normal
+letreiro.align = center
+letreiro.color.fg = 0
+letreiro.color.bg = 0
+
+# Exibindo
+textutil.tlabel letreiro
+```
+**Saída:**
+```
+                               #####  #     #    #    #     #    #    #     #    
+                              #     # #     #   # #   ##   ##   # #   ##    #    
+                              #       #     #  #   #  # # # #  #   #  # #   #    
+                               #####  ####### #     # #  #  # #     # #  #  #    
+                                    # #     # ####### #     # ####### #   # #    
+                              #     # #     # #     # #     # #     # #    ##    
+                               #####  #     # #     # #     # #     # #     #    
+
+```
 ### <a name="textutil.ttext">func textutil.ttext</a> ###
 ```
 func textutil.ttext <[text_t]textopt> => [str]
@@ -213,73 +316,3 @@ func textutil.getpos <[pos_t]buf>
 ```
 
 Salva na estrutura apontada por 'buf' as coordenadas do cursor.
-
-### <a name="textutil.align">func textutil.align</a> ###
-```
-func textutil.align <[str]text> <[flag]align> => [str]
-```
-
-Exibe 'text' aplicando o alinhamento especificado.
-
-**Exemplo 1:**
-
-Considere o conteúdo do arquivo `arq.txt` abaixo:
-
-```
-Seja Livre, use Linux !!
-SHELL X SCRIPT
-Não se limite vendo o mundo por uma Janela
-```
-
-Exibindo o conteúdo centralizado.
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source textutil.sh
-
-textutil.align "$(< arq.txt)" center
-```
-**Saída:**
-```                             
-                                Seja Livre, use Linux !!
-                                     SHELL X SCRIPT
-                       Não se limite vendo o mundo por uma Janela
-```
-### <a name="textutil.label">func textutil.label</a> ###
-```
-func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]foreground> <[uint]background> = [str]
-```
-Converte o texto em um letreiro com os atributos especificados.
-
-**Exemplo:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-source textutil.sh
-
-# Convertendo o texto em um label usando a fonte 'script' 
-# na cor padrão e alinhado à esquerda.
-textutil.label 'Shell X Script' script normal left 0 0
-```
-**Saída:**
-```
-      _          _   _     _                                       
-  () | |        | | | |   (_\  /      ()            o              
-  /\ | |     _  | | | |      \/       /\  __   ,_         _  _|_   
- /  \|/ \   |/  |/  |/       /\      /  \/    /  |  |   |/ \_ |    
-/(__/|   |_/|__/|__/|__/   _/  \_/  /(__/\___/   |_/|_/ |__/  |_/  
-                                                       /|          
-                                                       \|          
-```
-Se 'mode' for igual à 'iris' a cor definida em 'foreground' é ignorada.
-
-### <a name="textutil.tlabel">func textutil.tlabel</a> ###
-```
-func textutil.tlabel <[label_t]labelopt> => [str]
-```
-
-Converte a estrutura apontada por 'labelopt' em um letreiro.
