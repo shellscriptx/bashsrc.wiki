@@ -221,6 +221,31 @@ func textutil.align <[str]text> <[flag]align> => [str]
 
 Exibe 'text' aplicando o alinhamento especificado.
 
+**Exemplo 1:**
+
+Considere o conteúdo do arquivo `arq.txt` abaixo:
+
+```
+Seja Livre, use Linux !!
+SHELL X SCRIPT
+Não se limite vendo o mundo por uma Janela
+```
+
+Exibindo o conteúdo do arquivo centralizado.
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source textutil.sh
+
+textutil.align "$(< arq.txt)" center
+```
+**Saída:**
+```                             Seja Livre, use Linux !!
+                                     SHELL X SCRIPT
+                       Não se limite vendo o mundo por uma Janela
+```
 ### <a name="textutil.label">func textutil.label</a> ###
 ```
 func textutil.label <[str]text> <[flag]font> <[flag]mode> <[flag]align> <[uint]foreground> <[uint]background> = [str]
