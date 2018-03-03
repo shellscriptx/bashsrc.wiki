@@ -47,7 +47,7 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |fg|uint|Cor do primeiro plano. (constantes FG_*)|
 |bg|uint|Cor do segundo plano. (contantes BG_*)|
 
-### struct post_t
+### struct pos_t
 
 |Membro|Tipo|Descrição|
 |-|-|-|
@@ -63,3 +63,13 @@ Implementa funções para leitura de estatísticas de processos em execução no
 |attr|uint|Atributo do texto. (constantes AT_*)|
 |color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
 |pos|[pos_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-pos_t)|Coordenadas.|
+
+### struct label_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|text|str|texto.|
+|font|flag|Nome da nome. Veja: |
+|mode|flag|Modo de exibição. (`iris` ou `normal`)|
+|align|flag|Alinhamento do texto. (`left`, `center` ou `right`)|
+|color|[color_t](https://github.com/shellscriptx/bashsrc/wiki/textutil#struct-color_t)|Paleta de cores.|
