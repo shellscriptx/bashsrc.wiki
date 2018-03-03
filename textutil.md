@@ -199,7 +199,7 @@ Habilita/desabilita a exibição do cursor.
 func textutil.clrctoe
 ```
 
-Limpa partir da posição atual do cursor até o final da linha.
+Limpa a partir da posição atual do cursor até o final da linha.
 
 
 ### <a name="textutil.clrbtoc">func textutil.clrbtoc</a> ###
