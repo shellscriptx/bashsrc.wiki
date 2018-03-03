@@ -137,7 +137,7 @@ Retorna uma lista iterável com os elementos de 'list' no formato de índice, in
 func textutil.color <[uint]foreground> <[uint]background>
 ```
 
-Define a paleta de cores. (constantes 'FG_*' e 'BG_*')
+Define a paleta de cores. (constantes FG_* e BG_*)
 
 
 ### <a name="textutil.attr">func textutil.attr</a> ###
