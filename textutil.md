@@ -95,6 +95,7 @@ Implementa funções para formatação de texto.
 |[textutil.label](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.label)|textutil_t|S.label|
 |[textutil.align](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.align)|textutil_t|S.align|
 |[textutil.ttext](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.ttext)|-|-|
+|[textutil.tlabel](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.tlabel)|-|-|
 |[textutil.color](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.color)|-|-|
 |[textutil.attr](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.attr)|-|-|
 |[textutil.gotoxy](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.gotoxy)|-|-|
@@ -106,7 +107,6 @@ Implementa funções para formatação de texto.
 |[textutil.clrbtoc](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.clrbtoc)|-|-|
 |[textutil.clrc](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.clrc)|-|-|
 |[textutil.getpos](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.getpos)|-|-|
-|[textutil.tlabel](https://github.com/shellscriptx/bashsrc/wiki/textutil#textutil.tlabel)|-|-|
 > 'S' é o identificador da variável implementada.
 ***
 ### <a name="textutil.text">func textutil.text</a> ###
