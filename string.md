@@ -53,6 +53,7 @@ Implementa funções para manipulação de cadeia de caracteres.
 |[string.rmprefix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmprefix)|string_t|S.rmprefix|
 |[string.rmsuffix](https://github.com/shellscriptx/bashsrc/wiki/string#string.rmsuffix)|string_t|S.rmsuffix|
 |[string.replace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|string_t|S.replace|
+|[string.mreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.replace)|string_t|S.mreplace|
 |[string.fnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnreplace)|string_t|S.fnreplace|
 |[string.nreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.nreplace)|string_t|S.nreplace|
 |[string.fnnreplace](https://github.com/shellscriptx/bashsrc/wiki/string#string.fnnreplace)|string_t|S.fnnreplace|
@@ -442,6 +443,13 @@ Retorna uma cópia de 'exp' substituindo 'old' por 'new' em 'count' ocorrências
 
 Se 'count' for igual à '-1' realiza a substituição em todas as ocorrências.
 
+## <a name="string.mreplace">func string.replace</a> ##
+```
+func string.mreplace <[str]exp> <[str]old> <[str]new> ... => [str]
+```
+Substitui todas as ocorrências de 'old' por 'new'.
+
+Pode ser especificado mais de conjunto de substituição.
 
 ## <a name="string.fnreplace">func string.fnreplace</a> ##
 ```
