@@ -26,7 +26,7 @@ Implementa funções para manipulação de estruturas de dados JSON (JavaScript 
 |[json.type](https://github.com/shellscriptx/bashsrc/wiki/json#func-jsontype)|json_t|S.type|
 ***
 
-_Nota: Os exemplos a seguir utilizam o arquivo modelo `arq.json` cujo conteúdo é uma estrutura de dados json válida que será manipulada durante a aplicação das funções._
+_Nota: Os exemplos a seguir utilizam o arquivo modelo `arq.json` cujo conteúdo é uma estrutura de dados json válida._ 
 
 **arq.json**
 
