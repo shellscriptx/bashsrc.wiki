@@ -1,4 +1,4 @@
-### Biblioteca: [ps.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/json.sh)
+### Biblioteca: [json.sh](https://github.com/shellscriptx/bashsrc/blob/master/src/json.sh)
 ***
 ### Descrição:
 
