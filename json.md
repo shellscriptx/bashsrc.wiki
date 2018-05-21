@@ -129,7 +129,7 @@ source builtin.sh
 source json.sh
 
 # Imprimindo o valor das chaves 'object.fruit' e 'object.point[0]'.
-json.value "$(< arq.json)" 'object.fruit' 'object.point[0]'
+json.value "$(< arq.json)" object.fruit object.point[0]
 ```
 **Saída:**
 ```
@@ -144,8 +144,31 @@ Retorna uma lista iterável com os valores das chaves do(s) tipo(s) especificado
 
 Obs: pode ser especificado um ou mais tipos.
 
-tipos: array, object, string, number ou boolean
+|Type|
+|-|
+|array|
+|object|
+|string|
+|number|
+|boolean|
 
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source json.sh
+
+# Somente números e booleanos
+json.filter "$(< arq.json)" number boolean
+```
+**Saída:**
+```
+10
+20
+17
+false
+```
 ## func json.parse
 ```
 func json.parse <[str]json> <[str]commands> => [str]
