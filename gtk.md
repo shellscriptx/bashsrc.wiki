@@ -74,6 +74,23 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |gtk_label|
 |gtk_textbox|
 
+## struct gtk_widget_column_t
 
-|Função|Tipo|Implementa 'S' com o método|
-|--------|--|--|
+|Membro|Tipo|Descrição
+|-|-|-|
+|type|flag|Tipo da coluna. Veja: gtk_widget_column_flag.|
+|label|str|Título da coluna.|
+
+#### gtk_widget_column_flag
+
+|flag|
+|-|
+|gtk_widget_column_text|
+|gtk_widget_column_number|
+|gtk_widget_column_size|
+|gtk_widget_column_float|
+|gtk_widget_column_checkbox|
+|gtk_widget_column_radiobox|
+|gtk_widget_column_progressbar|
+|gtk_widget_column_hide|
+|gtk_widget_column_tooltip|
