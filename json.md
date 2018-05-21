@@ -18,12 +18,12 @@ Implementa funções para manipulação de estruturas de dados JSON (JavaScript 
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |--------|--|--|
-|[json.values](https://github.com/shellscriptx/bashsrc/wiki/json#json.values)|json_t|S.values|
-|[json.keys](https://github.com/shellscriptx/bashsrc/wiki/json#json.keys)|json_t|S.keys|
-|[json.value](https://github.com/shellscriptx/bashsrc/wiki/json#json.value)|json_t|S.value|
-|[json.filter](https://github.com/shellscriptx/bashsrc/wiki/json#json.filter)|json_t|S.filter|
-|[json.parse](https://github.com/shellscriptx/bashsrc/wiki/json#json.parse)|json_t|S.parse|
-|[json.type](https://github.com/shellscriptx/bashsrc/wiki/json#json.type)|json_t|S.type|
+|[json.values](https://github.com/shellscriptx/bashsrc/wiki/json#func-jsonvalues)|json_t|S.values|
+|[json.keys](https://github.com/shellscriptx/bashsrc/wiki/json#func-json.keys)|json_t|S.keys|
+|[json.value](https://github.com/shellscriptx/bashsrc/wiki/json#func-json.value)|json_t|S.value|
+|[json.filter](https://github.com/shellscriptx/bashsrc/wiki/json#func-json.filter)|json_t|S.filter|
+|[json.parse](https://github.com/shellscriptx/bashsrc/wiki/json#func-json.parse)|json_t|S.parse|
+|[json.type](https://github.com/shellscriptx/bashsrc/wiki/json#func-json.type)|json_t|S.type|
 ***
 
 _Nota: Os exemplos a seguir utilizam o arquivo modelo `arq.json` cujo conteúdo é uma estrutura de dados json válida que será manipulada durante a aplicação das funções._
