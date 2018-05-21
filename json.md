@@ -150,7 +150,6 @@ tipos: array, object, string, number ou boolean
 ```
 func json.parse <[str]json> <[str]commands> => [str]
 ```
-
 Executa os comandos JavaScript Object Notation no objeto 'json'.
 
 ## func json.type
