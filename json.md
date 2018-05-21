@@ -136,3 +136,25 @@ json.value "$(< arq.json)" 'object.fruit' 'object.point[0]'
 Orange
 10
 ```
+## func json.filter
+```
+func json.filter <[str]json> <[flag]type> ... => [str]
+```
+Retorna uma lista iterável com os valores das chaves do(s) tipo(s) especificado(s).
+
+Obs: pode ser especificado um ou mais tipos.
+
+tipos: array, object, string, number ou boolean
+
+## func json.parse
+```
+func json.parse <[str]json> <[str]commands> => [str]
+```
+
+Executa os comandos JavaScript Object Notation no objeto 'json'.
+
+## func json.type
+```
+func json.type <[str]json> <[str]key> => [str]
+```
+Retorna o tipo da chave especificada contida em 'json'.
