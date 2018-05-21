@@ -118,6 +118,7 @@ sunday
 func json.value <[str]json> <[str]key> ... => [str]
 ```
 Extrai o valor de 'key'.
+
 Obs: pode ser especificado uma ou mais chaves.
 
 **Exemplo:**
