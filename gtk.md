@@ -13,7 +13,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ***
 |Tipo|
 |-|
-|[gtk_widget_t](https://github.com/shellscriptx/bashsrc/wiki/gtk/_edit#struct-gtk_widget_t)|
+|[gtk_widget_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|
 |gtk_widget_column_t|
 |gtk_widget_button_t|
 |gtk_widget_bar_t|
@@ -39,7 +39,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|type|flag|Nome do objeto a ser incorporado. Veja: [gtk_widget_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk/_edit#gtk_widget_flag)|
+|type|flag|Nome do objeto a ser incorporado. Veja: [gtk_widget_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_flag)|
 |label|str|Texto a ser exibido no objeto.|
 |icon|str|Ìcone|
 |tooltip|str|Dica apresentada sobre a ferramenta.|
