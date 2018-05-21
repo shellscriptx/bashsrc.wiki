@@ -78,7 +78,7 @@ json_file.values
 ```
 
 **Saída:**
-```bash
+```
 JP
 Orange
 10
