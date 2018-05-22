@@ -197,3 +197,16 @@ Caixa diálogo de seleção de arquivo.
 |quoted_output|bool|Ativa quote shell de saída.|
 |confirm_overwrite|str|Texto de confirmação se o arquivo já existe.|
 ***
+## struct gtk_font_t
+
+Caixa de diálogo de seleção de fonte.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|fontname|str|Fonte inicial. fontname é uma string com representação de fonte no formato `[family-list] [stilo] [tamanho]`.|
+|preview|str|Texto de pré-visualização.|
+|separate_output|bool|Saída separada da descrição de fonte selecionada.|
+|separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
+|quoted_output|bool|Os dados de saída estarão em cotações estilo shell.|
+***
