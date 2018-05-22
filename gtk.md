@@ -16,7 +16,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_widget_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|
 |[gtk_widget_column_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|
 |[gtk_widget_button_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|
-|gtk_widget_bar_t|
+|[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
 |gtk_window_t|
 |gtk_calendar_t|
 |gtk_color_t|
@@ -101,7 +101,23 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|label|str|Texto do objeto|
+|label|str|Etiqueta.|
 |tooltip|str|Dica de ferramenta|
 |icon|str|Ícone|
 |id|uint|Código de retorno|
+***
+## struct gtk_widget_bar_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|type|flag|Tipo da barra de progresso. Veja: [gtk_widget_bar_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_bar_flag)|
+|label|str|Etiqueta.|
+
+#### gtk_widget_bar_flag
+
+|Flag|
+|-|
+|gtk_widget_bar_normal|
+|gtk_widget_bar_reverse|
+|gtk_widget_bar_pulse|
+***
