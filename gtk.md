@@ -20,8 +20,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
 |[gtk_calendar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_calendar_t)|
 |[gtk_color_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_color_t)|
-|gtk_dnd_t|
-|gtk_entry_t|
+|[gtk_dnd_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_dnd_t)|
+|[gtk_entry_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_entry_t)|
 |gtk_file_t|
 |gtk_font_t|
 |gtk_form_t|
@@ -154,3 +154,30 @@ Caixa de diálogo para seleção de cores.
 |alpha|bool|Adicionar opacidade ao valor de saída da cor.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
+## struct gtk_dnd_t
+
+Caixa de diálogo drag-n-drop.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|tooltip|bool|Dica de ferramenta. (Utilizar a opção `[gtk_object].window.text`)|
+|command|str|Executar comando.|
+***
+## struct gtk_entry_t
+
+Caixa de diálogo com entrada de texto ou combo-box.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|entry_label|str|Rótulo da entrada.|
+|entry_text|str|Texto de entrada.|
+|hide_text|str|Ocultar texto de entrada.|
+|completion|bool|Use complemento ao invés de combo-box.|
+|numeric|bool|Use o botão de rotação para entrada do texto.|
+|licon|str|Ícone de entrada a esquerda.|
+|licon_action|str|Ação do Ícone entrada a esquerda.|
+|ricon|str|Ícone de entrada a direita.|
+|ricon_action|str|Ação do ícone de entrada a direita.|
+|num_output|bool|Retorna o índice do item.|
