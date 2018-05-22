@@ -43,9 +43,9 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |label|str|Texto a ser exibido no objeto.|
 |icon|str|Ìcone|
 |tooltip|str|Dica apresentada sobre a ferramenta.|
-|id|uint|Código de retorno do objeto. (somente: gtk_button)|
+|id|uint|Código de retorno do objeto. (somente: `gtk_button`)|
 |value|str|Valor ou parâmetro suportado pelo objeto.|
-|exec|str|Comando associado a um evento (somente: gtk_button)|
+|exec|str|Comando associado a um evento (somente: `gtk_button`)|
 |callback|uint|Número do campo que irá receber o retorno de `exec`|
 
 ***
