@@ -17,7 +17,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_widget_column_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|
 |[gtk_widget_button_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
-|gtk_window_t|
+|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
 |gtk_calendar_t|
 |gtk_color_t|
 |gtk_dnd_t|
@@ -75,6 +75,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ***
 ## struct gtk_window_t
 
+Por padrão a estrutura `gtk_window_t` compõe todos os objetos gtk instanciados exceto gtk_widget_*.
+
 |Membro|Tipo|Descrição|
 |-|-|-|
 |title|str|Título da janela.|
@@ -120,3 +122,4 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |print_xid|bool|Imprimir o id da janela X em stderr.| 
 |stdout|str|Redirecionar a saída padrão.|
 |stderr|str|Redirecionar a saída de erro.|
+> Obs: Por omissão os valores booleanos assumem o valor `false`.
