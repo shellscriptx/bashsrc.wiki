@@ -152,4 +152,5 @@ Caixa de diálogo para seleção de cores.
 |mode|flag|Definir modo de saída para MODE. (flags: `hex` (padrão), `rgb`)|
 |extra|bool|Use o formato #rrrrggggbbbb ao invés de #rrggbb.|
 |alpha|bool|Adicionar opacidade ao valor de saída da cor.|
+> Obs: Por omissão os valores booleanos assumem o valor `false`.
 ***
