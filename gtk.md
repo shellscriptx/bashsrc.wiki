@@ -39,7 +39,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|type|flag|Nome do objeto a ser incorporado. Veja: [gtk_widget_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_flag)|
+|type|flag|Tipo do objeto. (flags: `gtk_button`, `gtk_passwordbox`, `gtk_spin_button`, `gtk_entry`, `gtk_readonlybox`, `gtk_checkbox`, `gtk_combobox`, `gtk_combobox_edit`, `gtk_entry_complete`, `gtk_file_select`, `gtk_files_select`, `gtk_file_create`, `gtk_dir_select`, `gtk_dir_create`, `gtk_font_button`, `gtk_date_button`, `gtk_scale_button`, `gtk_color_button`, `gtk_toogle_button`, `gtk_label`, `gtk_textbox`)|
 |label|str|Texto a ser exibido no objeto.|
 |icon|str|Ìcone|
 |tooltip|str|Dica apresentada sobre a ferramenta.|
@@ -48,53 +48,13 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |exec|str|Comando associado a um evento (somente: gtk_button)|
 |callback|uint|Número do campo que irá receber o retorno de `exec`|
 
-#### gtk_widget_flag
-
-|flag|
-|-|
-|gtk_button|
-|gtk_passwordbox|
-|gtk_spin_button|
-|gtk_entry|
-|gtk_readonlybox|
-|gtk_checkbox|
-|gtk_combobox|
-|gtk_combobox_edit|
-|gtk_entry_complete|
-|gtk_file_select|
-|gtk_files_select|
-|gtk_file_create|
-|gtk_dir_select|
-|gtk_dir_create|
-|gtk_font_button|
-|gtk_date_button|
-|gtk_scale_button|
-|gtk_color_button|
-|gtk_toogle_button|
-|gtk_label|
-|gtk_textbox|
-
 ***
 ## struct gtk_widget_column_t
 
 |Membro|Tipo|Descrição
 |-|-|-|
-|type|flag|Tipo da coluna. Veja: [gtk_widget_column_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_column_flag).|
+|type|flag|Tipo da coluna. (flags: `gtk_widget_column_text`, `gtk_widget_column_number`, `gtk_widget_column_size`, `gtk_widget_column_float`, `gtk_widget_column_checkbox`, `gtk_widget_column_radiobox`, `gtk_widget_column_progressbar`, `gtk_widget_column_hide`, `gtk_widget_column_tooltip`)|
 |label|str|Título da coluna.|
-
-#### gtk_widget_column_flag
-
-|flag|
-|-|
-|gtk_widget_column_text|
-|gtk_widget_column_number|
-|gtk_widget_column_size|
-|gtk_widget_column_float|
-|gtk_widget_column_checkbox|
-|gtk_widget_column_radiobox|
-|gtk_widget_column_progressbar|
-|gtk_widget_column_hide|
-|gtk_widget_column_tooltip|
 
 ***
 ## struct gtk_widget_button_t
