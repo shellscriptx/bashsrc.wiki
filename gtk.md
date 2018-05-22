@@ -122,7 +122,7 @@ A estrutura `gtk_window_t` contém as definições gerais da janela, tais como: 
 |print_xid|bool|Imprimir o id da janela X em stderr.| 
 |stdout|str|Redirecionar a saída padrão.|
 |stderr|str|Redirecionar a saída de erro.|
-> Obs: Por omissão os valores booleanos assumem o valor `false`.
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_calendar_t
 
@@ -136,7 +136,7 @@ Caixa de diálogo de calendário.
 |year|uint|Ano.|
 |details|file| Defina o nome do arquivo com detalhes da data.|
 |show_weeks|bool|Mostrar números de semana no lado esquerdo do calendário.|
-> Obs: Por omissão os valores booleanos assumem o valor `false`.
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_color_t
 
@@ -152,5 +152,5 @@ Caixa de diálogo para seleção de cores.
 |mode|flag|Definir modo de saída para MODE. (flags: `hex` (padrão), `rgb`)|
 |extra|bool|Use o formato #rrrrggggbbbb ao invés de #rrggbb.|
 |alpha|bool|Adicionar opacidade ao valor de saída da cor.|
-> Obs: Por omissão os valores booleanos assumem o valor `false`.
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
