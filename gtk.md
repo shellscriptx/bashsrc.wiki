@@ -184,6 +184,8 @@ Caixa de diálogo com entrada de texto ou combo-box.
 ***
 ## struct gtk_file_t
 
+Caixa diálogo de seleção de arquivo.
+
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
