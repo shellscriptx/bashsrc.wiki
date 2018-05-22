@@ -22,7 +22,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_color_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_color_t)|
 |[gtk_dnd_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_dnd_t)|
 |[gtk_entry_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_entry_t)|
-|gtk_file_t|
+|[gtk_file_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_file_t)|
 |gtk_font_t|
 |gtk_form_t|
 |gtk_icons_t|
@@ -181,3 +181,17 @@ Caixa de diálogo com entrada de texto ou combo-box.
 |ricon|str|Ícone de entrada a direita.|
 |ricon_action|str|Ação do ícone de entrada a direita.|
 |num_output|bool|Retorna o índice do item.|
+***
+## struct gtk_file_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|filename|str|Nome do arquivo.|
+|multiple|bool|Selecionar múltiplos arquivos.| 
+|directory|bool|Somente diretório.|
+|save|bool|Ativar modo de salar.|
+|separator|str|Delimitador de saída.|
+|quoted_output|bool|Ativa quote shell de saída.|
+|confirm_overwrite|str|Texto de confirmação se o arquivo já existe.|
+***
