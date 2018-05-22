@@ -137,3 +137,19 @@ Caixa de diálogo de calendário.
 |details|file| Defina o nome do arquivo com detalhes da data.|
 |show_weeks|bool|Mostrar números de semana no lado esquerdo do calendário.|
 > Obs: Por omissão os valores booleanos assumem o valor `false`.
+***
+## struct gtk_color_t
+
+Caixa de diálogo para seleção de cores.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|init_color|str|Definir o valor de cor inicial.|
+|gtk_palette|bool| Mostrar paleta de cor.|
+|palette|file|Define o arquivo de paleta de cores. (padrão: `/etc/X11/rgb.txt`)|
+|expand_palette|bool|Paleta expandida|
+|mode|flag|Definir modo de saída para MODE. (flags: `hex` (padrão), `rgb`)|
+|extra|bool|Use o formato #rrrrggggbbbb ao invés de #rrggbb.|
+|alpha|bool|Adicionar opacidade ao valor de saída da cor.|
+***
