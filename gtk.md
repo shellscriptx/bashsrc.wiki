@@ -110,14 +110,53 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|type|flag|Tipo da barra de progresso. Veja: [gtk_widget_bar_flag](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_bar_flag)|
+|type|flag|Tipo da barra de progresso. (flags: `gtk_widget_bar_normal`, `gtk_widget_bar_reverse`)|
 |label|str|Etiqueta.|
-
-#### gtk_widget_bar_flag
-
-|Flag|
-|-|
-|gtk_widget_bar_normal|
-|gtk_widget_bar_reverse|
-|gtk_widget_bar_pulse|
 ***
+## struct gtk_window_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|title|str|Título da janela.|
+|icon|file|Ícone. (Caminho completo do icone)|
+|width|uint|Largura.|
+|height|uint|Altura|
+|posx|uint|Posição X.|
+|posy|uint|Posição Y.|
+|geometry|str|Dimensões e coordenadas da janela. (formato: `WxH+X+Y`)|
+|timeout|uint|Tempo limite.|
+|timeout_indicator|flag|Posição do indicador de tempo restante. (flags: `top`, `bottom`, `left`, `right`)|
+|text|str|Texto da janela.|
+|text_align|flag|Alinhamento do texto. (flags: `left`, `center`, `right`, `fill`)|
+|image|file|Imagem de fundo.|
+|image_on_top|bool|Mostrar imagem acima do widget principal.|
+|icon_theme|str|Defina o ícone do tema ao invés de usar o default.|
+|expander|str|Esconder a janela principal com expansor.|
+|button|[gtk_widget_button_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)[ ]|Array do objeto que contém a estrutura do botão.|
+|no_buttons|bool|Nâo mostrar botões. (padrão: `false`)|
+|buttons_layout|flag|Layout do botão. (flags: `spread`, `edge`, `start`, `end` ou `center`)|
+|no_markup|bool|Não usar linguagem de marcação no texto do diálogo|
+|no_escape|bool|Não fecha a janela se a tecla de escape (ESC) for pressionada.|
+|borders|uint|Largura da borda.|
+|always_print_result|bool|Suprimir o resultado de saída.|
+|response|uint|Definir a resposta padrão para `Ctrl+Enter`.|
+|selectable_labels|bool|O texto de diálogo pode ser selecionado.|
+|sticky|bool|Definir janela sticky.|
+|fixed|bool|Definir janela não redimensionável.|
+|on_top|bool|Colocar janela no topo.|
+|center|bool|Centralizar janela.|
+|mouse|bool|Colocar janela na posição do mouse.|
+|undecorated|bool|Janela sem decoração.|
+|skip_taskbar|bool|Não mostrar a janela na barra de tarefas.|
+|maximized|bool|Definir janela maximizada.|
+|fullscreen|bool|Definir janela em toda a tela.|
+|no_focus|bool|Janela de diálogo sem foco.|
+|close_on_unfocus|bool|Fechar janela quando for definida sem foco.|
+|splash|bool|Definir janela como splashscreen.|
+|plug|str|Tipo especial de diálogo para XEMBED (_em desenvolvimento_)|
+|tabnum|uint|Número guia desta caixa de diálogo (_em desenvolvimento_)|
+|parent_win|str|XID da janela parente.|
+|kill_parent|flag|Enviar SIGNAL para o parente. Veja signal(7) para mais detalhes.|
+|print_xid|bool|Imprimir o id da janela X em stderr.| 
+|stdout|str|Redirecionar a saída padrão.|
+|stderr|str|Redirecionar a saída de erro.|
