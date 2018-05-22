@@ -130,7 +130,7 @@ Caixa de diálogo de calendário.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições da janela.|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
 |day|uint|Dia do calendário.|
 |month|uint|Mẽs.|
 |year|uint|Ano.|
