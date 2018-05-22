@@ -23,7 +23,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_dnd_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_dnd_t)|
 |[gtk_entry_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_entry_t)|
 |[gtk_file_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_file_t)|
-|gtk_font_t|
+|[gtk_font_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_font_t)|
 |gtk_form_t|
 |gtk_icons_t|
 |gtk_list_t|
@@ -204,7 +204,7 @@ Caixa de diálogo de seleção de fonte.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|fontname|str|Fonte inicial. fontname é uma string com representação de fonte no formato `[family-list] [stilo] [tamanho]`.|
+|fontname|str|Fonte inicial. fontname é uma string com representação de fonte no formato `[fonte] [stilo] [tamanho]`.|
 |preview|str|Texto de pré-visualização.|
 |separate_output|bool|Saída separada da descrição de fonte selecionada.|
 |separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
