@@ -123,3 +123,17 @@ Por padrão a estrutura `gtk_window_t` compõe todos os objetos gtk instanciados
 |stdout|str|Redirecionar a saída padrão.|
 |stderr|str|Redirecionar a saída de erro.|
 > Obs: Por omissão os valores booleanos assumem o valor `false`.
+***
+## struct gtk_calendar_t
+
+Caixa de diálogo de calendário.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
+|day|uint|Dia do calendário.|
+|month|uint|Mẽs.|
+|year|uint|Ano.|
+|details|file| Defina o nome do arquivo com detalhes da data.|
+|show_weeks|bool|Mostrar números de semana no lado esquerdo do calendário.|
+> Obs: Por omissão os valores booleanos assumem o valor `false`.
