@@ -75,7 +75,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ***
 ## struct gtk_window_t
 
-Por padrão a estrutura `gtk_window_t` compõe todos os objetos gtk instanciados exceto gtk_widget_*.
+A estrutura `gtk_window_t` contém as definições gerais da janela, tais como: design, comportamento, tipo e etc. Por padrão ela implementa todas as estruturas `gtk` instanciadas exceto `gtk_widget_*`.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
