@@ -215,7 +215,7 @@ Caixa de diálogo de seleção de fonte.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|widget|[gtk_widget_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|Array de objetos a serem incorporados.|
+|widget|[gtk_widget_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|Array widget a ser incorporado.|
 |align|flag|Alinhamento do texto. (flags: `left`, `center`, `right`)|
 |columns|uint|Definir o número de colunas no formulário. Campos serão colocados de cima para baixo.|
 |separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
