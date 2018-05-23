@@ -210,3 +210,23 @@ Caixa de diálogo de seleção de fonte.
 |separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
 |quoted_output|bool|Os dados de saída estarão em cotações estilo shell.|
 ***
+## struct gtk_form_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|gtk_window_t||
+|widget|gtk_widget_t[]||
+|align|flag||
+|columns|uint||
+|separator|str||
+|item_separator|str||
+|date_format|str||
+|float_precision|uint||
+|complete|flag||
+|scroll|bool||
+|output_by_row|bool||
+|focus_field|uint||
+|cycle_read|bool||
+|quoted_output|bool||
+|num_output|bool||
+***
