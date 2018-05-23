@@ -212,6 +212,8 @@ Caixa de diálogo de seleção de fonte.
 ***
 ## struct gtk_form_t
 
+Caixa de diálogo tipo formulário.
+
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
