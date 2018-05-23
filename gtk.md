@@ -47,6 +47,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |value|str|Valor ou parâmetro suportado pelo objeto.|
 |exec|str|Comando associado a um evento (somente: `gtk_button`)|
 |callback|uint|Número do campo que irá receber o retorno de `exec`|
+|widget_call|var|Objeto GTK válido. Chama o objeto apontado por `var`. (somente: `gtk_button`)|
 
 ***
 ## struct gtk_widget_column_t
