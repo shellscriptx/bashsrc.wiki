@@ -226,7 +226,7 @@ Caixa de diálogo de seleção de fonte.
 |scroll|bool|Formulário rolável.|
 |output_by_row|bool|Valores do campo de saída, linha por linha se várias colunas forem especificadas.|
 |focus_field|uint|Definir campo focado.|
-|cycle_read|bool|Leitura com ciclos de dados de stdin. O envio de caracteres FormFeed limpa o formulário. Este símbolo pode ser enviado com: `echo -e '\\f'`.|
+|cycle_read|bool|Leitura com ciclos de dados de stdin. O envio de caracteres FormFeed limpa o formulário. Este símbolo pode ser enviado com: `echo -e '\f'`.|
 |quoted_output|bool|Os valores de saída estarão em cotações no estilo de shell.|
 |num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
 ***
