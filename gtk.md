@@ -214,19 +214,19 @@ Caixa de diálogo de seleção de fonte.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|window|gtk_window_t||
-|widget|gtk_widget_t[]||
-|align|flag||
-|columns|uint||
-|separator|str||
-|item_separator|str||
-|date_format|str||
-|float_precision|uint||
-|complete|flag||
-|scroll|bool||
-|output_by_row|bool||
-|focus_field|uint||
-|cycle_read|bool||
-|quoted_output|bool||
-|num_output|bool||
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|widget|[gtk_widget_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#gtk_widget_t)|Estrutura do objeto incorporado.|
+|align|flag|Alinhamento do texto. (flags: `left`, `center`, `right`)|
+|columns|uint|Definir o número de colunas no formulário. Campos serão colocados de cima para baixo.|
+|separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
+|item_separator|str|Defina o caractere separador para valores de caixa de combinação ou de escala. O padrão é `!`.|
+|date_format|str|Definir o formato para os campos de data (o mesmo que no calendário diálogo).|
+|float_precision|uint|Define a precisão dos números de ponto flutuante. Por padrão é de três dígitos após o ponto.|
+|complete|flag|Use um tipo específico para conclusão estendida. (flags: `any`, `all`, `regex`)|
+|scroll|bool|Formulário rolável.|
+|output_by_row|bool|Valores do campo de saída, linha por linha se várias colunas forem especificadas.|
+|focus_field|uint|Definir campo focado.|
+|cycle_read|bool|Leitura com ciclos de dados de stdin. O envio de caracteres FormFeed limpa o formulário. Este símbolo pode ser enviado como echo -e '\\f'.|
+|quoted_output|bool|Os valores de saída estarão em cotações no estilo de shell.|
+|num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
 ***
