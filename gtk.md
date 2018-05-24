@@ -320,3 +320,14 @@ Caixa de diálogo com múltiplas barras de progresso.
 |auto_close|bool|Fecha o diálogo quando 100% for alcançado para todas as barras de progresso.|
 |auto_kill|bool|Matar o processo pai se o botão Cancelar for pressionado.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
+***
+## struct gtk_picture_t
+
+Caixa de diálogo para exibição de imagem.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|size|flag|Define o tamanho inicial da imagem. (Flags: `fitting`, `original`)|
+|inc|uint|Definir valor de incremento para dimensionar a imagem.|
+|filename|file|Nome do arquivo da imagem.|
