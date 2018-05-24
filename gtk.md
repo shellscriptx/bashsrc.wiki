@@ -41,7 +41,7 @@ A estrutura `gtk_widget_t` é constituída por um conjunto de propriedades que i
  
 |Membro|Tipo|Descrição|
 |-|-|-|
-|type|flag|Tipo do objeto. (flags: `gtk_button`, `gtk_passwordbox`, `gtk_spin_button`, `gtk_entry`, `gtk_readonlybox`, `gtk_checkbox`, `gtk_combobox`, `gtk_combobox_edit`, `gtk_entry_complete`, `gtk_file_select`, `gtk_files_select`, `gtk_file_create`, `gtk_dir_select`, `gtk_dir_create`, `gtk_font_button`, `gtk_date_button`, `gtk_scale_button`, `gtk_color_button`, `gtk_toogle_button`, `gtk_label`, `gtk_textbox`)|
+|type|flag|Tipo do objeto. (flags: `button`, `passwordbox`, `spin_button`, `entry`, `readonlybox`, `checkbox`, `combobox`, `combobox_edit`, `entry_complete`, `file_select`, `files_select`, `file_create`, `dir_select`, `dir_create`, `font_button`, `date_button`, `scale_button`, `color_button`, `toogle_button`, `label`, `textbox`)|
 |label|str|Texto a ser exibido no objeto.|
 |icon|str|Ìcone|
 |tooltip|str|Dica apresentada sobre a ferramenta.|
@@ -79,7 +79,7 @@ A estrutura `gtk_widget_bar_t` define o tipo e o texto da barra de progresso em 
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|type|flag|Tipo da barra de progresso. (flags: `gtk_widget_bar_normal`, `gtk_widget_bar_reverse`)|
+|type|flag|Tipo da barra de progresso. (flags: `normal`, `reverse`, `pulse`)|
 |label|str|Etiqueta.|
 ***
 ## struct gtk_window_t
