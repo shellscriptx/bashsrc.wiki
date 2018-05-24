@@ -243,6 +243,8 @@ Caixa de diálogo tipo formulário.
 ***
 ## struct gtk_icons_t
 
+Caixa de diálogo para seleção de ícones.
+
 |Membro|Tipo|Descriçao|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
