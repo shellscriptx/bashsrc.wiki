@@ -58,7 +58,7 @@ A estrutura `gtk_widget_column_t` contém o tipo e o título da coluna a ser cri
 
 |Membro|Tipo|Descrição
 |-|-|-|
-|type|flag|Tipo da coluna. (flags: `gtk_widget_column_text`, `gtk_widget_column_number`, `gtk_widget_column_size`, `gtk_widget_column_float`, `gtk_widget_column_checkbox`, `gtk_widget_column_radiobox`, `gtk_widget_column_progressbar`, `gtk_widget_column_hide`, `gtk_widget_column_tooltip`)|
+|type|flag|Tipo da coluna. (flags: `text`, `number`, `size`, `float`, `checkbox`, `radiobox`, `progressbar`, `hide`, `tooltip`)|
 |label|str|Título da coluna.|
 
 ***
