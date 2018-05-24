@@ -190,6 +190,7 @@ Caixa de diálogo com entrada de texto ou combo-box.
 |ricon|str|Ícone de entrada a direita.|
 |ricon_action|str|Ação do ícone de entrada a direita.|
 |num_output|bool|Retorna o índice do item.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_file_t
 
@@ -205,6 +206,7 @@ Caixa diálogo de seleção de arquivo.
 |separator|str|Delimitador de saída.|
 |quoted_output|bool|Ativa quote shell de saída.|
 |confirm_overwrite|str|Texto de confirmação se o arquivo já existe.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_font_t
 
@@ -218,6 +220,7 @@ Caixa de diálogo de seleção de fonte.
 |separate_output|bool|Saída separada da descrição de fonte selecionada.|
 |separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
 |quoted_output|bool|Os dados de saída estarão em cotações estilo shell.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_form_t
 
@@ -240,6 +243,7 @@ Caixa de diálogo tipo formulário.
 |cycle_read|bool|Leitura com ciclos de dados de stdin. O envio de caracteres FormFeed limpa o formulário. Este símbolo pode ser enviado com: `echo -e '\f'`.|
 |quoted_output|bool|Os valores de saída estarão em cotações no estilo de shell.|
 |num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_icons_t
 
@@ -258,6 +262,7 @@ Caixa de diálogo para seleção de ícones.
 |single_click|bool|Ativar os itens com um único clique do mouse. Esta opção pode não funcionar corretamente no caso do modo compacto.|
 |listen|bool|Lear os dados do `stdin`. Os dados devem estar em ordem - `Nome`, `Dica de ferramenta`, `Ícone`, `Comando` e `Interm` separados por nova linha. InTerm é uma constante booleana (`TRUE` ou `FALSE`).|
 |monitor|bool|Monitora as alterações no diretório e atualiza automaticamente o conteúdo do IconBox.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_list_t
 
@@ -299,3 +304,19 @@ Caixa de diálogo do tipo lista.
 |quoted_output|bool|Os valores de saída serão citados no estilo do shell.|
 |float_precision|uint|Define a precisão dos números de ponto flutuante. Por padrão, a precisão é de três dígitos após o ponto.|
 |value|str|O valor das colunas delimitados por `separator`.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
+***
+## struct gtk_multi_progress_t
+
+Caixa de diálogo com múltiplas barras de progresso.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|bar|gtk_widget_bar_t[]|Estrutura contendo os atributos da barra de progresso.|
+|vertical|bool|Define a orientação vertical das barras de progresso.|
+|watch_bar|uint|Monitora o progresso da barra. Ao chegar 100% fechar a caixa de diálogo.|
+|align|flag|Definir alinhamento de rótulos de barra. (Flags: `left` [padrão], `center`, `right`)|
+|auto_close|bool|Fecha o diálogo quando 100% for alcançado para todas as barras de progresso.|
+|auto_kill|bool|Matar o processo pai se o botão Cancelar for pressionado.|
+> Obs: Por omissão as opções booleanas assumem o valor `false`.
