@@ -313,7 +313,7 @@ Caixa de diálogo com múltiplas barras de progresso.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|bar|gtk_widget_bar_t[]|Estrutura contendo os atributos da barra de progresso.|
+|bar|[gtk_widget_bar_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|Estrutura contendo os atributos da barra de progresso.|
 |vertical|bool|Define a orientação vertical das barras de progresso.|
 |watch_bar|uint|Monitora o progresso da barra. Ao chegar 100% fechar a caixa de diálogo.|
 |align|flag|Definir alinhamento de rótulos de barra. (Flags: `left` [padrão], `center`, `right`)|
