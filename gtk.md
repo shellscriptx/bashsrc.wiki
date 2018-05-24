@@ -25,7 +25,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_file_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_file_t)|
 |[gtk_font_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_font_t)|
 |[gtk_form_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_form_t)|
-|gtk_icons_t|
+|[gtk_icons_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_icons_t)|
 |gtk_list_t|
 |gtk_multi_progress_t|
 |gtk_picture_t|
@@ -233,3 +233,18 @@ Caixa de diálogo tipo formulário.
 |quoted_output|bool|Os valores de saída estarão em cotações no estilo de shell.|
 |num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
 ***
+## struct gtk_icons_t
+
+|Membro|Tipo|Descriçao|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|read_dir|path|Diretório que contém os arquivos .desktop a ser lidos.|
+|compact|bool|Use o modo compacto. O ícone e o nome de cada item são colocados em uma única linha.|
+|generic|bool|Usar o campo para nome genérico em vez de nome para o rótulo de atalho.|
+|item_width|uint|Largura dos itens.|
+|term|str|Padrão para o terminal. Por padrão, use `xterm -e %s` em que `%s` é substituído pelo comando.|
+|sort_by_name|bool|Usar o campo nome em vez do nome do arquivo para classificar os itens.|
+|descend|bool|Classificar os itens em ordem decrescente. Se os dados forem lidos de stdin, essa opção será inútil sem `sort_by_name`.|
+|single_click|bool|Ativar os itens com um único clique do mouse. Esta opção pode não funcionar corretamente no caso do modo compacto.|
+|listen|bool|Lear os dados do `stdin`. Os dados devem estar em ordem - `Nome`, `Dica de ferramenta`, `Ícone`, `Comando` e `Interm` separados por nova linha. InTerm é uma constante booleana (`TRUE` ou `FALSE`).|
+|monitor|bool|Monitora as alterações no diretório e atualiza automaticamente o conteúdo do IconBox.|
