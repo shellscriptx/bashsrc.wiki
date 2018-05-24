@@ -258,3 +258,38 @@ Caixa de diálogo para seleção de ícones.
 |single_click|bool|Ativar os itens com um único clique do mouse. Esta opção pode não funcionar corretamente no caso do modo compacto.|
 |listen|bool|Lear os dados do `stdin`. Os dados devem estar em ordem - `Nome`, `Dica de ferramenta`, `Ícone`, `Comando` e `Interm` separados por nova linha. InTerm é uma constante booleana (`TRUE` ou `FALSE`).|
 |monitor|bool|Monitora as alterações no diretório e atualiza automaticamente o conteúdo do IconBox.|
+***
+## struct gtk_list_t
+
+Caixa de diálogo do tipo lista.
+
+|Membro|Tipo||
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|[columns]|[gtk_widget_column_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|Objeto contendo as propriedades da coluna.|
+|checklist|bool||
+|radiolist|bool||
+|no_headers|bool||
+|no_click|bool||
+|no_rules_hint|bool||
+|grid_lines|flag||
+|print_all|bool||
+|editable_cols|str||
+|wrap_width|uint||
+|wrap_cols|str||
+|ellipsize|flag||
+|ellipsize_cols|str||
+|print_column|uint||
+|hide_column|uint||
+|expand_column|uint||
+|search_column|uint||
+|tooltip_column|uint||
+|sep_column|uint||
+|sep_value|str||
+|limit|uint||
+|dclick_action|str||
+|select_action|str||
+|add_action|str||
+|regex_search|str||
+|no_selection|bool||
+|value|str||
