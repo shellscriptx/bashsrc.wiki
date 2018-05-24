@@ -37,6 +37,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 ## struct gtk_widget_t
 
+A estrutura `gtk_widget_t` é constituída por um conjunto de propriedades que implementam múltiplos objetos e definem suas características. Tais como: tipo, etiqueta, ícone, código de retorno, valor e etc. Tal objeto é incorporado ao formulário principal.
+ 
 |Membro|Tipo|Descrição|
 |-|-|-|
 |type|flag|Tipo do objeto. (flags: `gtk_button`, `gtk_passwordbox`, `gtk_spin_button`, `gtk_entry`, `gtk_readonlybox`, `gtk_checkbox`, `gtk_combobox`, `gtk_combobox_edit`, `gtk_entry_complete`, `gtk_file_select`, `gtk_files_select`, `gtk_file_create`, `gtk_dir_select`, `gtk_dir_create`, `gtk_font_button`, `gtk_date_button`, `gtk_scale_button`, `gtk_color_button`, `gtk_toogle_button`, `gtk_label`, `gtk_textbox`)|
@@ -52,6 +54,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ***
 ## struct gtk_widget_column_t
 
+A estrutura `gtk_widget_column_t` contém o tipo e o título da coluna a ser criada.
+
 |Membro|Tipo|Descrição
 |-|-|-|
 |type|flag|Tipo da coluna. (flags: `gtk_widget_column_text`, `gtk_widget_column_number`, `gtk_widget_column_size`, `gtk_widget_column_float`, `gtk_widget_column_checkbox`, `gtk_widget_column_radiobox`, `gtk_widget_column_progressbar`, `gtk_widget_column_hide`, `gtk_widget_column_tooltip`)|
@@ -59,6 +63,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 ***
 ## struct gtk_widget_button_t
+
+A estrutura `gtk_widget_button_t` contém as propriedades dos botões principais localizados no rodapé do formulário.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
@@ -68,6 +74,8 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |id|uint|Código de retorno|
 ***
 ## struct gtk_widget_bar_t
+
+A estrutura `gtk_widget_bar_t` define o tipo e o texto da barra de progresso em execução.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
