@@ -263,33 +263,39 @@ Caixa de diálogo para seleção de ícones.
 
 Caixa de diálogo do tipo lista.
 
-|Membro|Tipo||
+|Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|columns|[gtk_widget_column_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|Objeto contendo as propriedades da coluna.|
-|checklist|bool||
-|radiolist|bool||
-|no_headers|bool||
-|no_click|bool||
-|no_rules_hint|bool||
-|grid_lines|flag||
-|print_all|bool||
-|editable_cols|str||
-|wrap_width|uint||
-|wrap_cols|str||
-|ellipsize|flag||
-|ellipsize_cols|str||
-|print_column|uint||
-|hide_column|uint||
-|expand_column|uint||
-|search_column|uint||
-|tooltip_column|uint||
-|sep_column|uint||
-|sep_value|str||
-|limit|uint||
-|dclick_action|str||
-|select_action|str||
-|add_action|str||
-|regex_search|str||
-|no_selection|bool||
-|value|str||
+|columns|gtk_widget_column_t[]|Objeto coluna.|
+|checklist|bool|Usa caixas de seleção para a primeira coluna.|
+|radiolist|bool|Usa o botão de alternância de rádio para a primeira coluna.|
+|separator|str|Definir os caracteres do separador de saída.|
+|multiple|bool|Permitir que várias linhas sejam selecionadas.|
+|editable|bool|Permitir alterações no texto.|
+|editable_cols|str|Definir a lista de colunas editáveis. Lista deve ser uma string de números separados por vírgula.|
+|no_headers|bool|Não mostre cabeçalhos de coluna.|
+|no_click|bool|Desative a classificação do conteúdo da coluna clicando no cabeçalho.
+|no_rules_hint|bool|Não desenhe linhas pares e ímpares com cores diferentes. Esta opção depende do seu tema gtk atual e pode não funcionar.|
+|grid_lines|flag|Desenhe linhas de grade do tipo na caixa de diálogo da lista. (Flags: `horizontal`, `vertical`, `both`)|
+|no_selection|bool|Desativar seleção na lista.|
+|print_all|bool|Imprima todos os dados da lista.|
+|print_column|uint|Especifique qual coluna será impressa na saída padrão. `0` pode ser usado para imprimir todas as colunas (isto é o padrão).|
+|hide_column|uint|Esconda uma coluna específica.|
+|expand_column|uint|Defina a coluna expansível por padrão. `0` define todas as colunas expansíveis.|
+|search_column|uint|Defina a coluna de pesquisa rápida. `0` significa desativar a pesquisa. Por padrão, busca mades na primeira coluna.|
+|tooltip_column|uint|Definir a coluna com dicas de ferramentas pop-up.|
+|sep_column|uint|Define a coluna do separador de linhas. Se o valor da célula dessa coluna for igual ao valor do separador de linha especificado, essa linha será desenhada como separador. O valor do separador deve ser definido.|
+|sep_value|str|Defina o texto como um valor de separador de linha. Esse recurso depende muito do seu tema atual do GTK + e pode não funcionar corretamente.|
+|limit|uint|Defina o número de linhas no diálogo de lista. Serão mostradas apenas as últimas N linhas. Esta opção terá efeito somente quando os dados forem lidos a partir de `stdin`.|
+|wrap_width|uint|Defina a largura da coluna antes de quebrar.|
+|wrap_cols|str|Define a lista de colunas envolvidas. Lista deve ser uma string de números separados por vírgula.|
+|ellipsize|flag|Defina o modo de reticências para colunas de texto.  (Flags: `none`, `start`, `middle`, `end`)|
+|ellipsize_cols|str|Define a lista de colunas reticulares. Lista deve ser uma string de números separados por vírgula.|
+|dclick_action|str|Define o comando de clique duplo. Quando o usuário clicar duas vezes na linha, o comando será iniciado com valores de todas as colunas como argumentos. Por padrão, clicar duas vezes em selecionar linha e age como botão OK para listas simples, defina a caixa de seleção se --checklist especificada e não faz nada quando a lista é executada com a opção --multiple. Quando clicar duas vezes no especificado, o Enter atua como um clique duplo e `Ctrl+ Enter` atua como um botão OK. O comando pode conter um caractere especial `%` para definir uma posição para argumentos. Por padrão, os argumentos serão concatenados ao final do comando. Se o comando começar com @ sua saída substituirá valores da linha atual. Esta opção não funciona com `editable`.|
+|select_action|str|Define o comando como uma ação quando a seleção é alterada. O comando será lançado com valores de todas as colunas como argumentos. O comando pode conter um caractere especial `%s` para definir uma posição para argumentos. Por padrão, os argumentos são concatenados ao final do comando. Esta opção não funciona com `multiple`.
+|add_action|str|Define o comando como uma ação quando uma nova linha é adicionada em um menu de contexto. Comando lançado sem argumentos adicionais. A saída deste comando define os novos valores da linha.|
+|regex_search|str|Use expressões regulares em busca de campos de texto.|
+|listen|bool|Ler os dados de `stdin`, mesmo que os valores da linha de comando tenham sido especificados.|
+|quoted_output|bool|Os valores de saída serão citados no estilo do shell.|
+|float_precision|uint|Define a precisão dos números de ponto flutuante. Por padrão, a precisão é de três dígitos após o ponto.|
+|value|str|O valor das colunas delimitados por `separator`.|
