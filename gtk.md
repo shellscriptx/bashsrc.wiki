@@ -266,7 +266,7 @@ Caixa de diálogo do tipo lista.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|columns|gtk_widget_column_t[]|Objeto coluna.|
+|columns|[gtk_widget_column_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|Estrutura contendo os atributos da coluna.|
 |checklist|bool|Usa caixas de seleção para a primeira coluna.|
 |radiolist|bool|Usa o botão de alternância de rádio para a primeira coluna.|
 |separator|str|Definir os caracteres do separador de saída.|
