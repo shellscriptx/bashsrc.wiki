@@ -26,7 +26,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_font_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_font_t)|
 |[gtk_form_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_form_t)|
 |[gtk_icons_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_icons_t)|
-|gtk_list_t|
+|[gtk_list_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_list_t)|
 |gtk_multi_progress_t|
 |gtk_picture_t|
 |gtk_print_t|
