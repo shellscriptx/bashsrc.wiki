@@ -34,7 +34,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_print_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_print_t)|
 |[gtk_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_progress_t)|
 |[gtk_scale_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_scale_t)|
-|gtk_text_info_t|
+|[gtk_text_info_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_text_info_t)|
 ***
 
 ## struct gtk_widget_t
@@ -402,3 +402,23 @@ Caixa de diálogo de escala.
 |hide_value|bool|Ocultar valor.|
 |invert|bool|Exibir escala na vertical.|
 |inc_buttons|bool|Exibir botões de incremento. `+` e `-`.|
+***
+## struct gtk_text_info_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|filename|file|Nome do arquivo a ser aberto.|
+|editable|bool|Permitir alterações no texto.|
+|fore|flag|Cor do texto.|
+|back|flag|Cor de fundo.|
+|fontname|str|Fonte do texto.|
+|wrap|bool|Ativar quebra de texto.|
+|justify|flag|Alinhamento. (flags: `left` [padrão], `center`, `right`, `fill`)|
+|margins|uint|Largura da margem.|
+|tail|bool|Rolagem automática para o final quando o novo texto aparece. Funciona apenas quando o texto é lido de `stdin`.|
+|show_cursor|bool|Exibir cursor do mouse.|
+|show_uri|bool|Torne o URI em texto clicável. Links são abertos com o comando xdg-open.|
+|uri_color|flag|Cor do texto clicável.|
+|lang|flag|Idioma de formatação.|
+|listen|bool|Lê os dados a partir do `stdin`.|
