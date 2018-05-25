@@ -102,7 +102,8 @@ widget[1].icon = 'gtk-execute'
 # Janela principal
 main.window.title = 'Instalação'
 main.window.text = '<b>Selecione a distribuição Linux que deseja instalar.</b>'
-main.widgets = widget   # Anexando o array widget ao objeto principal.
+main.window.no_buttons = true   # Remove os botões principais.
+main.widgets = widget           # Anexando o array widget ao objeto principal.
 
 gtk.init main   # Inicializando
 gtk.show main   # Exibindo.
