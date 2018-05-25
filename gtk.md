@@ -17,6 +17,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_widget_column_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_column_t)|
 |[gtk_widget_button_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
+|[gtk_widget_tab_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_tab_t)|
 |[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
 |[gtk_calendar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_calendar_t)|
 |[gtk_color_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_color_t)|
@@ -81,6 +82,16 @@ A estrutura `gtk_widget_bar_t` define o tipo e o texto da barra de progresso em 
 |-|-|-|
 |type|flag|Tipo da barra de progresso. (flags: `normal`, `reverse`, `pulse`)|
 |label|str|Etiqueta.|
+***
+## struct gtk_widget_tab_t
+
+A estrutura 'gtk_widget_tab_t' define os atributos da guia que é incorporada ao objeto `gtk_notebook_t`.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|label|str|Título da guia.|
+|icon|str|Arquivo de ícone.|
+|tooltip|str|Texto do popup de dica da ferramenta.|
 ***
 ## struct gtk_window_t
 
