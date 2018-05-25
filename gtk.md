@@ -111,7 +111,7 @@ gtk.show main   # Exibindo.
 
 #### Saída
 
-![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/f5bb118ef57807e438b3845488d8ebc3d3f4642c/img1.png)
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/53e6d1fc5a60aee5a5154ce7cad804a065f133d2/img1.png)
 ***
 ## struct gtk_widget_column_t
 
