@@ -108,6 +108,10 @@ main.widgets = widget           # Anexando o array widget ao objeto principal.
 gtk.init main   # Inicializando
 gtk.show main   # Exibindo.
 ```
+
+#### Saída
+
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/f5bb118ef57807e438b3845488d8ebc3d3f4642c/img1.png)
 ***
 ## struct gtk_widget_column_t
 
