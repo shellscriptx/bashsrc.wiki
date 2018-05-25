@@ -2,7 +2,7 @@
 ***
 ### Descrição:
 
-Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
+Implementa funções que utilizam a ferramenta (yad) na criação de GUI (GTK+).
 
 ***
 
