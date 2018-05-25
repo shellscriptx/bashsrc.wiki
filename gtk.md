@@ -11,6 +11,11 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |yad (0.27 ou superior)|Caixas de diálogo do GTK+ em shell scripts|
 
 ***
+## widgets
+
+O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferramenta e que são incorporadas ao objeto **gtk** principal.
+> Obs: esse tipo de estrutura não pode ser chamada diretamente pela função `gtk.show`.
+
 |Tipo|
 |-|
 |[gtk_widget_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|
@@ -19,6 +24,11 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
 |[gtk_widget_tab_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_tab_t)|
 |[gtk_widget_scale_mark_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|
+***
+## Objetos
+
+|Tipo|
+|-|
 |[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
 |[gtk_calendar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_calendar_t)|
 |[gtk_color_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_color_t)|
