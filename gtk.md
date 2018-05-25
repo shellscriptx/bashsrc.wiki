@@ -18,6 +18,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_widget_button_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
 |[gtk_widget_tab_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_tab_t)|
+|[gtk_widget_scale_mark_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|
 |[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|
 |[gtk_calendar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_calendar_t)|
 |[gtk_color_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_color_t)|
@@ -93,6 +94,16 @@ A estrutura 'gtk_widget_tab_t' define os atributos da guia que é incorporada ao
 |icon|flag|Ícone.|
 |tooltip|str|Texto do popup de dica da ferramenta.|
 ***
+## struct gtk_widget_scale_mark_t
+
+A estrutura 'gtk_widget_scale_mark_t' cria marcações para valores definidos em escala e deve ser incorporado ao objeto `gtk_scale_t`.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|label|str|Etiqueta da marcação.|
+|value|int|Valor atribuído à marcação.|
+***
+
 ## struct gtk_window_t
 
 A estrutura `gtk_window_t` contém as definições gerais da janela, tais como: design, comportamento, tipo e etc. Por padrão ela implementa todas as estruturas `gtk` instanciadas exceto `gtk_widget_*`.
