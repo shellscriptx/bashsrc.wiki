@@ -13,7 +13,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ***
 ## widgets
 
-O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferramenta e deve ser incorporada ao objeto **gtk** principal.
+O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferramenta e deve ser incorporada a um objeto **gtk**.
 
 |Tipo|
 |-|
