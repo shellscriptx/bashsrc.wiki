@@ -90,7 +90,7 @@ A estrutura 'gtk_widget_tab_t' define os atributos da guia que é incorporada ao
 |Membro|Tipo|Descrição|
 |-|-|-|
 |label|str|Título da guia.|
-|icon|str|Arquivo de ícone.|
+|icon|flag|Ícone.|
 |tooltip|str|Texto do popup de dica da ferramenta.|
 ***
 ## struct gtk_window_t
