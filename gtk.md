@@ -65,6 +65,48 @@ A estrutura `gtk_widget_t` é constituída por um conjunto de propriedades que i
 |callback|uint|Número do campo que irá receber o retorno de `exec`|
 |widget_call|var|Objeto GTK válido. Chama o objeto apontado por `var`. (somente: `gtk_button`)|
 
+#### Exemplo:
+
+Criando uma janela simples contendo um botão e uma caixa de seleção com 4 itens.
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source array.sh
+source gtk.sh
+
+var distros array_t         # Implementa distros com o tipo 'array_t'.
+var main gtk_form_t         # Janela principal
+var widget[2] gtk_widget_t  # Criando dois widgets
+
+# Os itens do combobox.
+distros=(
+'Debian'
+'Slackware'
+'Archlinux'
+'Redhat'
+)
+
+# DEFININDO AS PROPRIEDADES DO WIDGET'S
+# Combobox
+widget[0].type = combobox                   # Tipo
+widget[0].value = "$(distros.join '!')"     # Os elementos do combobox são delimitados pelo caractere '!'. Exemplo: valor1!valor2!valor3 ...
+widget[0].label = 'Distro:'                 # Texto
+
+# Botão
+widget[1].type = button
+widget[1].label = 'Instalar'
+widget[1].icon = 'gtk-execute'
+
+# Janela principal
+main.window.title = 'Instalação'
+main.window.text = '<b>Selecione a distribuição Linux que deseja instalar.</b>'
+main.widgets = widget   # Anexando o array widget ao objeto principal.
+
+gtk.init main   # Inicializando
+gtk.show main   # Exibindo.
+```
 ***
 ## struct gtk_widget_column_t
 
