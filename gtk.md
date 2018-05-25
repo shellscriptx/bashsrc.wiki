@@ -421,4 +421,4 @@ Caixa de diálogo de escala.
 |show_uri|bool|Torne o URI em texto clicável. Links são abertos com o comando xdg-open.|
 |uri_color|flag|Cor do texto clicável.|
 |lang|flag|Idioma de formatação.|
-|listen|bool|Lê os dados a partir do `stdin`.|
+|listen|bool|Lê os dados a partir de `stdin`.|
