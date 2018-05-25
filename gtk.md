@@ -33,7 +33,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_picture_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_picture_t)|
 |[gtk_print_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_print_t)|
 |[gtk_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_progress_t)|
-|gtk_scale_t|
+|[gtk_scale_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_scale_t)|
 |gtk_text_info_t|
 ***
 
@@ -387,9 +387,12 @@ Caixa de diálogo de impressão.
 **
 ## struct gtk_scale_t
 
+Caixa de diálogo de escala.
+
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|marks|[gtk_widget_scale_mark_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|Estrutura contendo as propriedades de marcação.|
 |value|int|Valor inicial.|
 |min_value|int|Valor mínimo.|
 |max_value|int|Valor máximo.|
@@ -399,4 +402,3 @@ Caixa de diálogo de impressão.
 |hide_value|bool|Ocultar valor.|
 |invert|bool|Exibir escala na vertical.|
 |inc_buttons|bool|Exibir botões de incremento. `+` e `-`.|
-|marks|[gtk_widget_scale_mark_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|Estrutura contendo as propriedades de marcação.|
