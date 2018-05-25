@@ -88,7 +88,7 @@ distros=(
 'Redhat'
 )
 
-# DEFININDO AS PROPRIEDADES DO WIDGET'S
+# DEFININDO AS PROPRIEDADES DOS WIDGET'S
 # Combobox
 widget[0].type = combobox                   # Tipo
 widget[0].value = "$(distros.join '!')"     # Os elementos do combobox são delimitados pelo caractere '!'. Exemplo: valor1!valor2!valor3 ...
