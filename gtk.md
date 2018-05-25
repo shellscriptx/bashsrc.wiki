@@ -212,7 +212,7 @@ Caixa diálogo de seleção de arquivo.
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
 |filename|str|Nome do arquivo.|
-|file_filter|str|Aplica filtro para o nome do arquivo no formato: `NOME_1|FILTRO_A FILTRO_B!NOME_2|FILTRO_C FILTRO_D ...`|
+|file_filter|str|Aplica filtro para o nome do arquivo no formato: `NOME_1\|FILTRO_A FILTRO_B!NOME_2\|FILTRO_C FILTRO_D ...`|
 |multiple|bool|Selecionar múltiplos arquivos.| 
 |directory|bool|Somente diretório.|
 |save|bool|Ativar modo de salar.|
