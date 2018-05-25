@@ -109,7 +109,7 @@ gtk.init main   # Inicializando
 gtk.show main   # Exibindo.
 ```
 
-#### Saída
+#### Saída:
 
 ![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/53e6d1fc5a60aee5a5154ce7cad804a065f133d2/img1.png)
 ***
