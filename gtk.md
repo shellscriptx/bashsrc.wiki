@@ -8,7 +8,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 
 |Dependência|Descrição|
 |-|-|
-|yad (0.38.0 ou superior)|Caixas de diálogo do GTK+ em shell scripts|
+|yad (0.27 ou superior)|Caixas de diálogo do GTK+ em shell scripts|
 
 ***
 |Tipo|
