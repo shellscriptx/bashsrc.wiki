@@ -384,3 +384,19 @@ Caixa de diálogo de impressão.
 |log_on_top|bool|Definir a janela de registro acima da barra de progresso.|
 |log_expanded|bool|Comece com a janela de log expandida.|
 |log_height|uint|Altura da janela de log.|
+**
+## struct gtk_scale_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|value|int|Valor inicial.|
+|min_value|int|Valor mínimo.|
+|max_value|int|Valor máximo.|
+|step|int|Intervalo.|
+|page|int|Tamanho de paginação. Por padrão o valor é `step * 10`.|
+|print_partial|bool|Imprimir valores parciais.|
+|hide_value|bool|Ocultar valor.|
+|invert|bool|Exibir escala na vertical.|
+|inc_buttons|bool|Exibir botões de incremento. `+` e `-`.|
+|marks|[gtk_widget_scale_mark_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|Estrutura contendo as propriedades de marcação.|
