@@ -312,7 +312,7 @@ Caixa de diálogo tipo formulário.
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
-|widgets|[gtk_widget_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|Estrutura contendo os atributos do objeto(s) a ser(em) incorporado(s).|
+|widgets|[gtk_widget_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_t)|Um array de estrutura widget contendo as propriedades da(s) ferramenta(s).|
 |align|flag|Alinhamento do texto. (flags: `left`, `center`, `right`)|
 |columns|uint|Definir o número de colunas no formulário. Campos serão colocados de cima para baixo.|
 |separator|str|Definir o caractere separador de saída. O padrão é `\|`.|
