@@ -32,7 +32,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_multi_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_multi_progress_t)|
 |[gtk_picture_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_picture_t)|
 |[gtk_print_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_print_t)|
-|gtk_progress_t|
+|[gtk_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_progress_t)|
 |gtk_scale_t|
 |gtk_text_info_t|
 ***
@@ -368,3 +368,19 @@ Caixa de diálogo de impressão.
 |add_preview|bool|Adicionar o botão visualizar na caixa de diálogo de impressão. Esta opção não funciona para o tipo `raw`.|
 |filename|file|Define o arquivo a ser impresso.|
 |fontname|str|Definir a fonte para impressão de texto. fontname é uma string com representação de fonte no formato "[FONTE] [ESTILO] [TAMANHO]". Esta opção funciona apenas para o tipo de texto.|
+***
+## struct gtk_progress_t
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|progress_text|str|Texto da barra de progresso.|
+|percentage|uint|Porcentagem inicial.|
+|rtl|bool|Inverte a direção da barra da direita para esquerda.|
+|auto_close|bool|Fecha o diálogo quando chegar a 100%.|
+|auto_kill|bool|Mata todos os processos filhos ao clicar no cancelar.|
+|pulsate|bool|Habilita modo pulsante.|
+|enable_log|str|Mostrar janela de log. Esta janela reúne todas as linhas de stdin iniciadas a partir de `#` em vez de definir rótulos de progresso apropriados. O argumento é opcional para o expansor de janelas.|
+|log_on_top|bool|Definir a janela de registro acima da barra de progresso.|
+|log_expanded|bool|Comece com a janela de log expandida.|
+|log_height|uint|Altura da janela de log.|
