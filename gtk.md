@@ -29,7 +29,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_icons_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_icons_t)|
 |[gtk_list_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_list_t)|
 |[gtk_multi_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_multi_progress_t)|
-|gtk_picture_t|
+|[gtk_picture_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_picture_t)|
 |gtk_print_t|
 |gtk_progress_t|
 |gtk_scale_t|
@@ -212,6 +212,7 @@ Caixa diálogo de seleção de arquivo.
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
 |filename|str|Nome do arquivo.|
+|file_filter|str|Aplica filtro para o nome do arquivo no formato: `NOME_1|FILTRO_A FILTRO_B!NOME_2|FILTRO_C FILTRO_D ...`|
 |multiple|bool|Selecionar múltiplos arquivos.| 
 |directory|bool|Somente diretório.|
 |save|bool|Ativar modo de salar.|
