@@ -100,7 +100,7 @@ A estrutura 'gtk_widget_scale_mark_t' cria marcações para valores definidos em
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|label|str|Etiqueta da marcação.|
+|label|str|Etiqueta.|
 |value|int|Valor atribuído à marcação.|
 ***
 
