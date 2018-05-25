@@ -31,7 +31,7 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 |[gtk_list_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_list_t)|
 |[gtk_multi_progress_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_multi_progress_t)|
 |[gtk_picture_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_picture_t)|
-|gtk_print_t|
+|[gtk_print_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_print_t)|
 |gtk_progress_t|
 |gtk_scale_t|
 |gtk_text_info_t|
@@ -355,3 +355,16 @@ Caixa de diálogo para exibição de imagem.
 |size|flag|Define o tamanho inicial da imagem. (Flags: `fitting`, `original`)|
 |inc|uint|Definir valor de incremento para dimensionar a imagem.|
 |filename|file|Nome do arquivo da imagem.|
+***
+## struct gtk_print_t
+
+Caixa de diálogo de impressão.
+
+|Membro|Tipo|Descrição|
+|-|-|-|
+|window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
+|type|flag|Tipo de arquivo de origem. (Flags: `text`, `image`, `raw`). O tipo `raw` é para arquivos postscript ou pdf.
+|headers|bool|Adicionar cabeçalhos ao topo da página com o nome do arquivo e o número da página. Esta opção não funciona para o tipo `raw`.|
+|add_preview|bool|Adicionar o botão visualizar na caixa de diálogo de impressão. Esta opção não funciona para o tipo `raw`.|
+|filename|file|Define o arquivo a ser impresso.|
+|fontname|str|Definir a fonte para impressão de texto. fontname é uma string com representação de fonte no formato "[FONTE] [ESTILO] [TAMANHO]". Esta opção funciona apenas para o tipo de texto.|
