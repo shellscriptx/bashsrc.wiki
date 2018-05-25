@@ -405,6 +405,8 @@ Caixa de diálogo de escala.
 ***
 ## struct gtk_text_info_t
 
+Caixa de diálogo para texto de informação.
+
 |Membro|Tipo|Descrição|
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
