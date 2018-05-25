@@ -14,7 +14,6 @@ Implementa funções que utilizam a ferramenta (yad) na criação de GUI (gtk+).
 ## widgets
 
 O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferramenta e que são incorporadas ao objeto **gtk** principal.
-> Obs: esse tipo de estrutura não pode ser chamada diretamente pela função `gtk.show`.
 
 |Tipo|
 |-|
@@ -24,6 +23,7 @@ O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferra
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
 |[gtk_widget_tab_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_tab_t)|
 |[gtk_widget_scale_mark_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|
+> Obs: esse tipo de estrutura não pode ser chamada diretamente pela função `gtk.show`.
 ***
 ## Objetos
 
