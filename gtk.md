@@ -131,6 +131,7 @@ A estrutura `gtk_window_t` contém as definições gerais da janela, tais como: 
 |print_xid|bool|Imprimir o id da janela X em stderr.| 
 |stdout|str|Redirecionar a saída padrão.|
 |stderr|str|Redirecionar a saída de erro.|
+|update|bool|Atualização automática de propriedades. Quando ativada as propriedades e estruturas de objetos gtk_widget_* incorporados ao formulário principalmente tem seus valores carregados e atualizados após a chamada da função `gtk.show`.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
 ***
 ## struct gtk_calendar_t
