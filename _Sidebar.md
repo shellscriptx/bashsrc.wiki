@@ -36,3 +36,5 @@
      * [net.sh](https://github.com/shellscriptx/bashsrc/wiki/net)
      * [ps.sh](https://github.com/shellscriptx/bashsrc/wiki/ps)
      * [textutil.sh](https://github.com/shellscriptx/bashsrc/wiki/textutil)
+     * [json.sh](https://github.com/shellscriptx/bashsrc/wiki/json)
+     * [gtk.sh](https://github.com/shellscriptx/bashsrc/wiki/gtk)
