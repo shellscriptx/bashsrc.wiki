@@ -65,7 +65,7 @@ A estrutura `gtk_widget_t` é constituída por um conjunto de propriedades que i
 |callback|uint|Número do campo que irá receber o retorno de `exec`|
 |widget_call|var|Objeto GTK válido. Chama o objeto apontado por `var`. (somente: `gtk_button`)|
 
-#### Exemplo:
+#### Exemplo (widget):
 
 Criando uma janela simples contendo um botão e uma caixa de seleção com 4 itens.
 
@@ -229,7 +229,7 @@ Caixa de diálogo de calendário.
 |show_weeks|bool|Mostrar números de semana no lado esquerdo do calendário.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
 
-#### Exemplo:
+#### Exemplo (calendar):
 
 ```bash
 #!/bin/bash
@@ -271,7 +271,7 @@ Caixa de diálogo para seleção de cores.
 |alpha|bool|Adicionar opacidade ao valor de saída da cor.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
 
-#### Exemplo:
+#### Exemplo (color):
 
 ```bash
 #!/bin/bash
@@ -311,7 +311,7 @@ Caixa de diálogo drag-n-drop.
 |tooltip|bool|Dica de ferramenta. (Utilizar a opção `[gtk_object].window.text`)|
 |command|str|Executar comando.|
 
-#### Exemplo:
+#### Exemplo  (drag-n-drop):
 ```bash
 #!/bin/bash
 
