@@ -270,6 +270,36 @@ Caixa de diálogo para seleção de cores.
 |extra|bool|Use o formato #rrrrggggbbbb ao invés de #rrggbb.|
 |alpha|bool|Adicionar opacidade ao valor de saída da cor.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
+
+#### Exemplo:
+
+```bash
+#!/bin/bash
+  
+source builtin.sh
+source gtk.sh
+
+# Diálogo para seleção de cores.
+var cor gtk_color_t
+
+# Configurações
+cor.window.title = 'Paleta de cores'
+cor.window.text = '<b>Altere os valores para obter a cor desejada.</b>'
+cor.window.text_align = center  # Centraliza o texto.
+
+cor.gtk_palette = true  # Exibe a paleta de cores.
+cor.init_color = blue   # Cor inicial (azul).
+                        # Utilize flags para nome de cores
+                        # ou notações em hexadecimal e rgb.
+                        # Exemplo: blue = #0000FF
+                        # cor.init_color = '#0000FF' /* OK */
+
+# Inicializando/Exibindo.
+gtk.init cor
+gtk.show cor
+```
+#### Saída:
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/9c36ee985cf99297253a0cee75963e13b294aba8/img3.png)
 ***
 ## struct gtk_dnd_t
 
