@@ -169,7 +169,7 @@ Define as configurações de filtro para o nome do arquivo.
 
 |Membro|Tipo|Descrição|
 |-|-|-|
-|name|str|Nome do arquivo.|
+|name|str|Nome/Descrição do arquivo.|
 |filter|str|Filtro de extensão por globbing. Exemplo: `*.jpeg *.jpg *.png ...`|
 
 ## struct gtk_window_t
