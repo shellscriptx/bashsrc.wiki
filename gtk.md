@@ -310,6 +310,31 @@ Caixa de diálogo drag-n-drop.
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
 |tooltip|bool|Dica de ferramenta. (Utilizar a opção `[gtk_object].window.text`)|
 |command|str|Executar comando.|
+
+#### Exemplo:
+```bash
+#!/bin/bash
+
+source builtin.sh
+source gtk.sh
+
+# Arrasta e solta (drag-n-drop)
+var main gtk_dnd_t
+
+main.window.title = 'Executar'
+main.window.text = 'Arraste e solte aqui o arquivo que deseja abrir.'
+main.window.image = 'run-icon.png'  # Imagem de fundo
+main.tooltip = true         # Se habilitado, utiliza o texto principal acima como dica.
+main.command = 'xdg-open'   # Executa o comando 'xdg-open' recebendo como
+                            # primeiro argumento o caminho completo do arquivo.
+                            # xdg-open: abre o arquivo com o aplicativo preferido.
+
+# Inicializando/Exibindo.
+gtk.init main
+gtk.show main
+```
+#### Saída:
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/369590dcc7e1e14ade85305d9123d5e914214555/img4.png)
 ***
 ## struct gtk_entry_t
 
