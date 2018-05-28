@@ -23,6 +23,7 @@ O tipo `gtk_widget_*` é uma estrutura com propriedades especificas de uma ferra
 |[gtk_widget_bar_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_bar_t)|
 |[gtk_widget_tab_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_tab_t)|
 |[gtk_widget_scale_mark_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_scale_mark_t)|
+|[gtk_widget_file_filter_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_file_filter_t)|
 > Obs: esse tipo de estrutura não pode ser chamada diretamente pela função `gtk.show`.
 ***
 ## Objetos
