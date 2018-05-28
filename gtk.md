@@ -468,7 +468,7 @@ Caixa de diálogo tipo formulário.
 |num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
 
-### Exemplo (gtk_form_t)
+#### Exemplo (gtk_form_t)
 ```bash
 #!/bin/bash
 
