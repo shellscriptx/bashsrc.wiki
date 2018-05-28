@@ -62,8 +62,7 @@ A estrutura `gtk_widget_t` é constituída por um conjunto de propriedades que i
 |tooltip|str|Dica apresentada sobre a ferramenta.|
 |id|uint|Código de retorno do objeto. (somente: `gtk_button`)|
 |value|str|Valor ou parâmetro suportado pelo objeto.|
-|exec|str|Comando associado a um evento (somente: `gtk_button`)|
-|callback|uint|Número do campo que irá receber o retorno de `exec`|
+|exec|str|Comando associado ao evento click. (somente: `gtk_button`)|
 |widget_call|var|Objeto GTK válido. Chama o objeto apontado por `var`. (somente: `gtk_button`)|
 
 #### Exemplo (widget):
