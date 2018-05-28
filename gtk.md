@@ -134,6 +134,57 @@ A estrutura `gtk_widget_button_t` contém as propriedades dos botões principais
 |tooltip|str|Dica de ferramenta|
 |icon|str|Ícone|
 |id|uint|Código de retorno|
+
+#### Exemplo (gtk_widget_button_t):
+```bash
+#!/bin/bash
+
+source builtin.sh
+source gtk.sh
+
+# Criando um array de 4 botões.
+var botao[4] gtk_widget_button_t
+
+# Janela principal
+var editor gtk_text_info_t
+
+# Configurando os botões.
+botao[0].label = 'Sair'					# Etiqueta
+botao[0].icon = gtk-quit				# Ícone (pode ser um  gtk-stock-icon ou arquivo)
+botao[0].tooltip = 'Sai sem salvar.'	# Dica
+botao[0].id = 4
+
+botao[1].label = 'Novo'
+botao[1].icon = document-new
+botao[1].tooltip = 'Novo documento.'
+botao[1].id = 1
+
+botao[2].label = 'Abrir'
+botao[2].icon = document-open
+botao[2].tooltip = 'Abrir arquivo.'
+botao[2].id = 2
+
+botao[3].label = 'Salvar'
+botao[3].icon = document-save
+botao[3].tooltip = 'Salva as alterações.'
+botao[3].id = 0
+
+editor.window.title = 'Editor de texto'
+editor.window.text = 'Conteúdo:'
+editor.filename = 'doc.txt'		# Lê o Arquivo
+editor.editable = true			# Abre o arquivo em modo de editação
+editor.fore = white				# Cor do texto
+editor.back = black				# Cor de fundo
+
+# Incorporando o array de botões a janela.
+editor.window.buttons = botao	# Nome do array
+
+# Inicializar/Exibir
+gtk.init editor
+gtk.show editor
+```
+#### Saída:
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/5cef8bb0d05c1da0db8b25d04e5bdcf85c4f609e/img5.png)
 ***
 ## struct gtk_widget_bar_t
 
