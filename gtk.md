@@ -149,10 +149,10 @@ var botao[4] gtk_widget_button_t
 var editor gtk_text_info_t
 
 # Configurando os botões.
-botao[0].label = 'Sair'					# Etiqueta
-botao[0].icon = gtk-quit				# Ícone (pode ser um  gtk-stock-icon ou arquivo)
+botao[0].label = 'Sair'			# Etiqueta
+botao[0].icon = gtk-quit		# Ícone (pode ser um  gtk-stock-icon ou arquivo)
 botao[0].tooltip = 'Sai sem salvar.'	# Dica
-botao[0].id = 4
+botao[0].id = 4                         # Código de retorno
 
 botao[1].label = 'Novo'
 botao[1].icon = document-new
@@ -173,8 +173,8 @@ editor.window.title = 'Editor de texto'
 editor.window.text = 'Conteúdo:'
 editor.filename = 'doc.txt'		# Lê o Arquivo
 editor.editable = true			# Abre o arquivo em modo de editação
-editor.fore = white				# Cor do texto
-editor.back = black				# Cor de fundo
+editor.fore = white			# Cor do texto
+editor.back = black			# Cor de fundo
 
 # Incorporando o array de botões a janela.
 editor.window.buttons = botao	# Nome do array
