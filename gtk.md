@@ -193,7 +193,7 @@ A estrutura `gtk_window_t` contém as definições gerais da janela, tais como: 
 |image_on_top|bool|Mostrar imagem acima do widget principal.|
 |icon_theme|str|Defina o ícone do tema ao invés de usar o default.|
 |expander|str|Esconder a janela principal com expansor.|
-|button|[gtk_widget_button_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|Array do objeto que contém a estrutura do botão.|
+|buttons|[gtk_widget_button_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_button_t)|Array do objeto que contém a estrutura do botão.|
 |no_buttons|bool|Nâo mostrar botões. (padrão: `false`)|
 |buttons_layout|flag|Layout do botão. (flags: `spread`, `edge`, `start`, `end` ou `center`)|
 |no_markup|bool|Não usar linguagem de marcação no texto do diálogo|
