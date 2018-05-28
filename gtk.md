@@ -228,6 +228,32 @@ Caixa de diálogo de calendário.
 |details|file| Defina o nome do arquivo com detalhes da data.|
 |show_weeks|bool|Mostrar números de semana no lado esquerdo do calendário.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
+
+#### Exemplo:
+
+```bash
+#!/bin/bash
+  
+source builtin.sh
+source gtk.sh   # gtk+
+
+# Criando objeto 'calendar'.
+var calendario gtk_calendar_t
+
+# Configurações.
+calendario.window.title = 'Calendário'
+calendario.window.text = '<b>Selecione a data do seu aniversário</b>' # negrito (html)
+# Definindo previamente uma data.
+calendario.day = 20     # dia
+calendario.month = 10   # mês
+calendario.year = 1982  # ano
+
+# Inicializando
+gtk.init calendario
+gtk.show calendario
+```
+#### Saída:
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/821f19068b1c1be1429ff14345e789abe82cb549/img2.png)
 ***
 ## struct gtk_color_t
 
