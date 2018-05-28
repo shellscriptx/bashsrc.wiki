@@ -492,7 +492,7 @@ operacao(){
 
 # Restaurar a última operação
 desfazer(){
-	# Rediciona para o primeiro campo a última operação salva.
+	# Redireciona para o primeiro campo a última operação salva.
 	echo  1:$(< $log)
 }
 
