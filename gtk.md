@@ -467,6 +467,159 @@ Caixa de diálogo tipo formulário.
 |quoted_output|bool|Os valores de saída estarão em cotações no estilo de shell.|
 |num_output|bool|Índice de saída do elemento ativo em vez de texto para os campos da caixa de combinação.|
 > Obs: Por omissão as opções booleanas assumem o valor `false`.
+
+### Exemplo (gtk_form_t)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source gtk.sh
+
+# Histórico da calculadora
+export log=/tmp/cal.log
+
+# Exibir a operação
+operacao(){
+	echo $1 > $log			# Salva a operação atual
+	echo 1:${1:+$1}${2}		# Concatena o valor atual '$1' com o dígito pressionado '$2'
+					# e rediciona a saída para o campo 'entry'.
+					# Formato: NUM_CAMPO:VALOR
+}
+
+# Restaurar a última operação
+desfazer(){
+	# Rediciona para o primeiro campo a última operação salva.
+	echo  1:$(< $log)
+}
+
+resultado(){
+	# Executa a operação contida no parâmetro posicional '$1'.
+	echo 1:$(($1))
+}
+
+# ATENÇÃO
+# É necessário exportar as funções para chamadas em subshell's externos
+# associados aos botões. 
+# Formato: '@bash -c "funcao ..."'
+export -f operacao desfazer resultado
+
+var main gtk_form_t				# Janela principal
+var widget[23] gtk_widget_t		# Botões da calculadora.
+
+# Visor da calculadora (somente-leitura)
+widget[0].type = readonlybox
+
+# Preenchendo a primeira coluna com etiquetas vazias.
+widget[1].type = label
+widget[2].type = label
+widget[3].type = label
+
+# BOTÕES
+#
+# OBS: A construção dos botões foi realizada de forma verbosa afim de 
+# garantir uma melhor ditática e entendimento na construção dos objetos.
+# Tal procedimento poderia ser substituído por um bloco/laço já que os
+# objetos em sua maioria compartilham as mesmas propriedades e padrões.
+#
+widget[4].type = toogle_button					# Botão com alternância. (não flat).
+widget[4].label = '7'							# Texto
+widget[4].exec = '@bash -c "operacao %1 7"'		# Chama a função 'operacao' passando o valor atual
+							# do primeiro campo (visor da calculadora) seguido
+							# do número do botão pressionado.
+							#
+							# Protótipo: 'FUNCAO VALOR_ATUAL NUMERO'
+							#
+							# Utilize o caractere porcentagem '%' seguido pelo número do campo
+							# cujo valor deseja enviar.
+							#
+							# Formato: %NUM_CAMPO
+
+widget[5].type = toogle_button
+widget[5].label = '4'
+widget[5].exec = '@bash -c "operacao %1 4"'
+
+widget[6].type = toogle_button
+widget[6].label = '1'
+widget[6].exec = '@bash -c "operacao %1 1"'
+
+widget[7].type = toogle_button
+widget[7].label = '0'
+widget[7].exec = '@bash -c "operacao %1 0"'
+
+widget[8].type = toogle_button
+widget[8].label = '8'
+widget[8].exec = '@bash -c "operacao %1 8"'
+
+widget[9].type = toogle_button
+widget[9].label = '5'
+widget[9].exec = '@bash -c "operacao %1 5"'
+
+widget[10].type = toogle_button
+widget[10].label = '2'
+widget[10].exec = '@bash -c "operacao %1 2"'
+
+widget[11].type = toogle_button
+widget[11].label = ','
+widget[11].exec = '@bash -c "operacao %1 ,"'
+
+widget[12].type = toogle_button
+widget[12].label = '9'
+widget[12].exec = '@bash -c "operacao %1 9"'
+
+widget[13].type = toogle_button
+widget[13].label = '6'
+widget[13].exec = '@bash -c "operacao %1 6"'
+
+widget[14].type = toogle_button
+widget[14].label = '3'
+widget[14].exec = '@bash -c "operacao %1 3"'
+
+widget[15].type = toogle_button
+widget[15].label = '%'
+widget[15].exec = '@bash -c "operacao %1 %%"'   # escapa o '%'
+
+widget[16].type = toogle_button
+widget[16].label = '÷'
+widget[16].exec = '@bash -c "operacao %1 /"'
+
+widget[17].type = toogle_button
+widget[17].label = '×'
+widget[17].exec = '@bash -c "operacao %1 \*"'    # escapa o '*' (globbing)
+
+widget[18].type = toogle_button
+widget[18].label = '−'
+widget[18].exec = '@bash -c "operacao %1 -"'
+
+widget[19].type = toogle_button
+widget[19].label = '+'
+widget[19].exec = '@bash -c "operacao %1 +"'
+
+widget[20].type = toogle_button
+widget[20].label = 'desfazer'
+widget[20].exec = '@bash -c "desfazer"'	# Restaura a última operação.
+
+widget[21].type = toogle_button
+widget[21].label = 'limpar'
+widget[21].exec = '@echo 1:'	# Envia um 'echo' para o primeiro campo.
+
+widget[22].type = toogle_button
+widget[22].label = '='
+widget[22].exec = '@bash -c "resultado %1"'	# Executa a operação aritmética.
+
+# Configurações da janela.
+main.window.title = 'Calculadora'		# Título
+main.window.no_buttons = true			# Remove os botões principais.
+main.window.fixed = true			# Janela fixa.
+main.window.stderr = /dev/null			# Suprime a saída de erro.
+main.window.center = true			# Janela centralizada.
+main.window.borders = 10			# Largura da borda.
+main.columns = 6				# Número de colunas. (determina o design da calculadora)
+main.widgets = widget				# Incorpora o array contendo os botões criados.
+
+# Inicializa/Exibe
+gtk.init main
+gtk.show main
+```
 ***
 ## struct gtk_icons_t
 
