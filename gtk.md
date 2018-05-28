@@ -371,7 +371,7 @@ Caixa diálogo de seleção de arquivo.
 |-|-|-|
 |window|[gtk_window_t](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_window_t)|Definições gerais da janela.|
 |filename|str|Nome do arquivo.|
-|file_filter|[gtk_file_filter_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_file_filter_t)|Filtro(s) de extensão para nomes de arquivos.|
+|file_filter|[gtk_widget_file_filter_t[]](https://github.com/shellscriptx/bashsrc/wiki/gtk#struct-gtk_widget_file_filter_t)|Filtro(s) de extensão para nomes de arquivos.|
 |multiple|bool|Selecionar múltiplos arquivos.| 
 |directory|bool|Somente diretório.|
 |save|bool|Ativar modo de salar.|
