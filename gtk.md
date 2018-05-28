@@ -472,6 +472,10 @@ Caixa de diálogo tipo formulário.
 ```bash
 #!/bin/bash
 
+###############
+# CALCULADORA #
+###############
+
 source builtin.sh
 source gtk.sh
 
