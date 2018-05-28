@@ -503,7 +503,7 @@ resultado(){
 # Formato: '@bash -c "funcao ..."'
 export -f operacao desfazer resultado
 
-var main gtk_form_t				# Janela principal
+var main gtk_form_t			# Janela principal
 var widget[23] gtk_widget_t		# Botões da calculadora.
 
 # Visor da calculadora (somente-leitura)
@@ -521,8 +521,8 @@ widget[3].type = label
 # Tal procedimento poderia ser substituído por um bloco/laço já que os
 # objetos em sua maioria compartilham as mesmas propriedades e padrões.
 #
-widget[4].type = toogle_button					# Botão com alternância. (não flat).
-widget[4].label = '7'							# Texto
+widget[4].type = toogle_button				# Botão com alternância. (não flat).
+widget[4].label = '7'					# Texto
 widget[4].exec = '@bash -c "operacao %1 7"'		# Chama a função 'operacao' passando o valor atual
 							# do primeiro campo (visor da calculadora) seguido
 							# do número do botão pressionado.
@@ -620,6 +620,8 @@ main.widgets = widget				# Incorpora o array contendo os botões criados.
 gtk.init main
 gtk.show main
 ```
+#### Saída:
+![](https://gist.githubusercontent.com/shellscriptx/ec371dfe4b3249812041acf1608601b6/raw/bc2932234b09cacaaaade69b37cc0d833c06db94/img6.png)
 ***
 ## struct gtk_icons_t
 
