@@ -121,8 +121,8 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |ipv4|protocolo ipv4 (32 bits)|
 |ipv6|protocolo ipv6 (128 bits)|
 |mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
-|slice|Intervalo numérico. ([-]N:[-]N)|
-|uslice|Intervalo numérico positivo (N:N)|
+|slice|Intervalo numérico. `[int:int]`|
+|uslice|Intervalo numérico positivo `[uint:uint]`|
 |keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'. (somente `getopt.parse`)|
 |dir|Diretório válido.|
 |file|Arquivo padrão.|
