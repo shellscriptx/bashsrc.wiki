@@ -662,7 +662,7 @@ $ string.fnmap '11111' string.zfill 2
 func string.slice <[str]exp> <[slice]slice> ... => [str]
 ```
 
-Retorna uma substring de 'exp' a partir do intervalo 'ini:len' especificado.
+Retorna uma substring de 'exp' a partir do intervalo '[ini:len]' especificado.
 
 Onde 'ini' indica a posição inicial e 'len' o comprimento.
 
@@ -683,7 +683,7 @@ source string.sh
 texto='Programar em Shell Script é vida'
 
 # Capturando a expressão 'Shell Script'
-string.slice "$texto" 13:12
+string.slice "$texto" [13:12]
 ```
 **Saída:**
 ```
@@ -697,7 +697,7 @@ O mesmo efeito combinando dois slices.
 source builtin.sh
 source string.sh
 
-string.slice "$texto" 13: :-6
+string.slice "$texto" [13:][:-6]
 ```
 **Sáida:**
 ```
@@ -712,7 +712,7 @@ Lendo os primeiros 25 caracteres
 source builtin.sh
 source string.sh
 
-string.slice "$texto" :25
+string.slice "$texto" [:25]
 ```
 **Saída:**
 ```
