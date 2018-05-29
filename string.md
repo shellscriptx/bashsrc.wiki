@@ -719,6 +719,38 @@ string.slice "$texto" [:25]
 Programar em Shell Script
 ```
 
+**Por implementação:**
+
+#### Exemplo (string.slice):
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+
+# Implementa 'texto'.
+var texto string_t
+
+# Texto
+texto='Programar em Shell Script é vida'
+
+# Lê o texto a partir da posição '19'.
+echo -n '1: '
+texto.slice [19:]
+
+# Capturando a expressão 'script' aplicando remoção de caracteres
+# através de notação negativa.
+# Lê o texto a partir da posição '19' em diante com exceção dos últimos
+# 7 caracteres.
+echo -n '2: '
+texto.slice [19:][:-7]
+```
+#### Saída:
+```
+1: Script é vida
+2: Script
+```
+
 ## <a name="string.filter">func string.filter</a> ##
 ```
 func string.filter <[str]exp> <[flag]name> ... => [str]
