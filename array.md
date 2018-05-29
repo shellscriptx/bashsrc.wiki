@@ -215,7 +215,45 @@ array.slice sys 1 :2
 ```
 Li
 ```
+**Por implementação**
 
+#### Exemplo: (array.slice)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source array.sh
+
+# Implementa 'lista'
+var lista array_t
+
+# Inicializa o array.
+lista=()
+
+# Adicionando.
+lista.append 'Debian 9 (stretch)'
+lista.append 'Ubuntu 18.04 (Bionic Beaver)'
+lista.append 'Fedora 28'
+lista.append 'Slackware 14.2'
+
+# Lê o 2º elemento
+echo -n 'elemento: '
+lista.slice [1]
+
+# Lê o 2º elemento a partir da posição '13'.
+echo -n 'substring: '
+lista.slice [1][13:]
+
+# Lê o último caractere do 2º elemento.
+echo -n 'caractere: '
+lista.slice [1][-1]
+```
+### Saída:
+```
+elemento: Ubuntu 18.04 (Bionic Beaver)
+substring: (Bionic Beaver)
+caractere: )
+```
 ### <a name="array.listindex">func array.listindex</a> ###
 ```
 func array.listindex <[array]name> => [uint]
