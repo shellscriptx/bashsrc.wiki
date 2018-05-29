@@ -209,7 +209,7 @@ array.append sys "Linux"
 array.append sys "Windows"
 
 # Capturando os dois primeiros caracteres do objeto na posição 1.
-array.slice sys 1 :2
+array.slice sys [1][:2]
 ```
 **Saída:**
 ```
