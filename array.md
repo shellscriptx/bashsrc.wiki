@@ -236,23 +236,23 @@ lista.append 'Ubuntu 18.04 (Bionic Beaver)'
 lista.append 'Fedora 28'
 lista.append 'Slackware 14.2'
 
-# Lê o 2º elemento
-echo -n 'elemento: '
-lista.slice [1]
+# Lê o 1º elemento
+echo -n '1: '
+lista.slice [0]
 
 # Lê o 2º elemento a partir da posição '13'.
-echo -n 'substring: '
+echo -n '2: '
 lista.slice [1][13:]
 
-# Lê o último caractere do 2º elemento.
-echo -n 'caractere: '
-lista.slice [1][-1]
+# Lê os primeiros 9 caracteres do último elemento.
+echo -n '3: '
+lista.slice [-1][:9]
 ```
 ### Saída:
 ```
-elemento: Ubuntu 18.04 (Bionic Beaver)
-substring: (Bionic Beaver)
-caractere: )
+1: Debian 9 (stretch)
+2: (Bionic Beaver)
+3: Slackware
 ```
 ### <a name="array.listindex">func array.listindex</a> ###
 ```
