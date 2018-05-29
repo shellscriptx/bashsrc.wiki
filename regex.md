@@ -50,7 +50,7 @@ Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo
 
 ### <a name="regex.match">func regex.match</a> ###
 ```
-func regex.match <[str]pattern> <[str]exp> [uint]flag => [str]
+func regex.match <[str]pattern> <[str]exp> [uint]flag => [int]|[int]|[str]
 ```
 
 Aplica o padrão no inicio da string retornando a expressão se coincidir ou nulo se não for encontrado.
