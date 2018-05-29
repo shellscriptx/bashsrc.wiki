@@ -199,7 +199,7 @@ Se 'ini' for omitido, lê a partir da posição '0'.
 O slice é um argumento variável podendo conter um ou mais intervalos determinando o conjunto de captura do slice que o antecede.
 
 **Exemplo:**
-```
+```bash
 #!/bin/bash
 source array.sh
 
