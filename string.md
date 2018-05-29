@@ -659,7 +659,7 @@ $ string.fnmap '11111' string.zfill 2
 
 ## <a name="string.slice">func string.slice</a> ##
 ```
-func string.slice <[str]exp> <[slice]slice> ... => [str]
+func string.slice <[str]exp> <[slice]slice> => [str]
 ```
 
 Retorna uma substring de 'exp' a partir do intervalo '[ini:len]' especificado.
