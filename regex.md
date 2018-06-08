@@ -36,7 +36,7 @@ Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
 
 Se um ou mais grupos de captura estiverem presentes no padrão, é retornado uma lista de grupos no seguinte padrão: `fullmatch|group1|group2|...`
 
-#### Exemplo (regex.findall)
+#### Exemplo: (regex.findall)
 ```bash
 #!/bin/bash
 
@@ -69,7 +69,7 @@ func regex.fullmatch <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[st
 
 Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a string da ocorrência. 
 
-#### Exemplo (regex.fullmatch)
+#### Exemplo: (regex.fullmatch)
 ```bash
 #!/bin/bash
 
@@ -92,7 +92,7 @@ func regex.match <[str]pattern> <[str]exp> <[bool]case> => [int]|[int]|[str]
 
 Aplica o padrão no inicio da string retornando a expressão se coincidir ou nulo se não for encontrado.
 
-#### Exemplo (regex.match)
+#### Exemplo: (regex.match)
 ```bash
 #!/bin/bash
 
@@ -117,7 +117,20 @@ Busca uma correspondência do padrão 'pattern' em 'exp', retornando o índice d
 
 A correspondência é retornada no seguinte padrão: `start|end|match`
 
+#### Exemplo: (regex.search)
+```bash
+source builtin.sh
+source regex.sh
 
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Procurando por uma palavra que inicie com 'L'.
+regex.search '\bL\w+' "$texto" true
+```
+**Saída:**
+```
+47|52|Linux
+```
 ### <a name="regex.split">func regex.split</a> ###
 ```
 func regex.split <[str]pattern> <[str]exp> <[bool]case> => [str]
