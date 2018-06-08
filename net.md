@@ -339,7 +339,8 @@ func net.ping <[str]address> <[flag]protocol> <[uint]count> <[uint]timeout> => [
 ```
 
 Envia 'count' ICMP HOST_REQUEST para o endereço de rede usando 'protocol'.
-Flags: (ipv4, ipv6)
+
+Flags: `(ipv4, ipv6)`
 
 > Retorno: ip|pacotes_enviados|pacotes_recebidos|%_pacotes_perdidos|tempo_em_milissegundos
 
@@ -383,9 +384,50 @@ Tempo: 3005 ms
 func net.isaddr4 <[str]address> => [bool]
 ```
 
-Retorna true se 'address' é do tipo ipv4. Caso contrário
-retorna false.
+Retorna true se 'address' é do tipo ipv4. 
 
+Caso contrário retorna false.
+
+#### Exemplo: (net.isaddr4)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Implementa 'address_t'
+var ip address_t
+
+# IPV4
+ip='216.58.202.238'
+
+echo 'IP:' $ip
+echo -n 'IPV4: '
+ip.isaddr4 && echo true || echo false
+echo -n 'IPV6: '
+ip.isaddr6 && echo true || echo false
+
+echo ================================
+
+# IPV6
+ip='2800:3f0:4004:806::200e'
+
+echo 'IP:' $ip
+echo -n 'IPV4: '
+ip.isaddr4 && echo true || echo false
+echo -n 'IPV6: '
+ip.isaddr6 && echo true || echo false
+```
+**Saída:**
+```
+IP: 216.58.202.238
+IPV4: true
+IPV6: false
+================================
+IP: 2800:3f0:4004:806::200e
+IPV4: false
+IPV6: true
+```
 ## func net.isaddr6
 ```
 func net.isaddr6 <[str]address> => [bool]
