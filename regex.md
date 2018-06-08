@@ -9,11 +9,6 @@ Funções para implementação de expressões regulares estendidas (ERE).
 |-|
 |regex_t|
 ***
-|Variável|Valor|
-|-|-|
-|REG_CASE|0|
-|REG_ICASE|2|
-***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
 |[regex.findall](https://github.com/shellscriptx/bashsrc/wiki/regex#regex.findall)|regex_t|S.findall|
@@ -34,7 +29,7 @@ Funções para implementação de expressões regulares estendidas (ERE).
 ***
 ### <a name="regex.findall">func regex.findall</a> ###
 ```
-func regex.findall <[str]pattern> <[str]exp> <[uint]flag> => [str]|[str] ...
+func regex.findall <[str]pattern> <[str]exp> <[bool]case> => [str]|[str] ...
 ```
 
 Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
@@ -43,14 +38,14 @@ Se um ou mais grupos de captura estiverem presentes no padrão, é retornado uma
 
 ### <a name="regex.fullmatch">func regex.fullmatch</a> ###
 ```
-func regex.fullmatch <[str]pattern> <[str]exp> <[uint]flag> => [uint|uint|str]
+func regex.fullmatch <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[str]
 ```
 
 Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a string da ocorrência. 
 
 ### <a name="regex.match">func regex.match</a> ###
 ```
-func regex.match <[str]pattern> <[str]exp> [uint]flag => [int]|[int]|[str]
+func regex.match <[str]pattern> <[str]exp> <[bool]case> => [int]|[int]|[str]
 ```
 
 Aplica o padrão no inicio da string retornando a expressão se coincidir ou nulo se não for encontrado.
@@ -58,7 +53,7 @@ Aplica o padrão no inicio da string retornando a expressão se coincidir ou nul
 
 ### <a name="regex.search">func regex.search</a> ###
 ```
-func regex.search <[str]pattern> <[str]exp> <[uint]flag> => [uint|uint|str]
+func regex.search <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[str]
 ```
 
 Busca uma correspondência do padrão 'pattern' em 'exp', retornando o índice de intervalo do objeto da correspondência ou nulo se não houver.
@@ -68,28 +63,28 @@ A correspondência é retornada no seguinte padrão: `start|end|match`
 
 ### <a name="regex.split">func regex.split</a> ###
 ```
-func regex.split <[str]pattern> <[str]exp> <[uint]flag> => [str]
+func regex.split <[str]pattern> <[str]exp> <[bool]case> => [str]
 ```
 
 Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes, no seguinte padrão: `substring1|substring2|substring3|...`
 
 ### <a name="regex.ismatch">func regex.ismatch</a> ###
 ```
-func regex.ismatch <[str]pattern> <[str]exp> <[uint]flag> => [bool]
+func regex.ismatch <[str]pattern> <[str]exp> <[bool]case> => [bool]
 ```
 
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
 ### <a name="regex.groups">func regex.groups</a> ###
 ```
-func regex.groups <[str]pattern> <[str]exp> <[uint]flag> => [str]
+func regex.groups <[str]pattern> <[str]exp> <[bool]case> => [str]
 ```
 
 Retorna uma lista de grupos de captura se presentes no padrão.
 
 ### <a name="regex.fngroups">func regex.fngroups</a> ###
 ```
-func regex.fngroups <[str]pattern> <[str]exp> <[str]new> <[int]count> <[uint]flag> <[func]funcname> <[str]args> ... => [str] 
+func regex.fngroups <[str]pattern> <[str]exp> <[str]new> <[int]count> <[bool]case> <[func]funcname> <[str]args> ... => [str] 
 ```
 
 Substitui os retrovisores dos grupos de captura em 'new' pelo retorno de 'funcname' em 'count' ocorrências. 
@@ -124,7 +119,7 @@ echo -n "Antes: "
 echo $nums
 
 echo -n "Depois: "
-regex.fngroups "^.*\s([0-9]+)$" "$nums" "& -> \1" 1 $REG_ICASE dobrar
+regex.fngroups "^.*\s([0-9]+)$" "$nums" "& -> \1" 1 true dobrar
 ```
 
 **Saida:**
@@ -135,7 +130,7 @@ Depois: num: 4, num: 10, num: 50 -> 100
 
 ### <a name="regex.fnngroups">func regex.fnngroups</a> ###
 ```
-func regex.fnngroups <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[uint]flag> <[func]funcname> <[str]args> ... => [str] 
+func regex.fnngroups <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[bool]case> <[func]funcname> <[str]args> ... => [str] 
 ```
 
 Substitui os retrovisores dos grupos de captura em 'new' pelo retorno de 'funcname' em 'match' ocorrência.
@@ -148,7 +143,7 @@ A função é chamada somente se o grupo de captura estiver presente ou '&' for 
 
 ### <a name="regex.savegroups">func regex.savegroups</a> ###
 ```
-func regex.savegroups <[str]pattern> <[str]exp> <[uint]flag> <[array]name>
+func regex.savegroups <[str]pattern> <[str]exp> <[bool]case> <[array]name>
 ```
 
 **Exemplo:**
@@ -171,7 +166,7 @@ padrao='(<[^>]+>)'
 texto="Seja livre use <Linux>. Escolha sua distro <Debian>, <Slackware>, <Redhat> e desfrute da liberdade."
 
 # Aplica a regex em 'texto' e salva as expressões casadas em 'grupo'.
-regex.savegroups "$padrao" "$texto" $REG_ICASE grupo
+regex.savegroups "$padrao" "$texto" true grupo
 
 # Lista os elementos de 'grupo'.
 for grp in "${grupo[@]}"
@@ -197,7 +192,7 @@ Expressão: Seja livre use <Linux> <Debian> <Slackware> <Redhat>
 
 ### <a name="regex.replace">func regex.replace</a> ###
 ```
-func regex.replace <[str]pattern> <[str]exp> <[str]new> <[int]count> <[uint]flag> => [str]
+func regex.replace <[str]pattern> <[str]exp> <[str]new> <[int]count> <[bool]case> => [str]
 ```
 
 Substitui 'count' vezes o padrão em 'pattern' por 'new'. Se 'count' for igual à '-1', aplica a substituição em todas as ocorrências. 
@@ -218,16 +213,16 @@ echo -e "$texto\n"
 
 # Removendo tudo antes de 'Linux Torvalds'.
 echo -n '1 - '
-regex.replace "^.*por " '' "$texto" 1 $REG_ICASE
+regex.replace "^.*por " "$texto" '' 1 true
 
 # Retirando somente os números.
 echo -n '2 - '
-regex.replace "[0-9]+" '' "$texto" -1 $REG_ICASE
+regex.replace "[0-9]+" "$texto" '' -1 true
 
 # Colocando os números entre '[...]' utilizando grupo/retrovisor.
 # '\1' represeta o padrão casado no primeiro grupo entre (...).
 echo -n '3 - '
-regex.replace "([0-9]+)" '[\1]' "$texto" -1 $REG_ICASE
+regex.replace "([0-9]+)" "$texto" '[\1]' -1 true
 ```
 **Saída:**
 ```
@@ -240,7 +235,7 @@ O Linux tem 26 anos de idade, criado em 1991 por Linus Torvalds.
 
 ### <a name="regex.nreplace">func regex.nreplace</a> ###
 ```
-func regex.nreplace <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[uint]flag> => [str]
+func regex.nreplace <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[bool]case> => [str]
 ```
 
 Substitui 'pattern' por 'new' em 'match' ocorrência. A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), podendo utilizar retrovisores '\\1, \\2, \\3 ...' em 'new' se grupos de captura estiverem presentes entre parenteses '(...)'.
@@ -259,16 +254,16 @@ echo -e "$texto\n"
 
 # Apagando a segunda palavra que termina com a letra 'a'.
 echo -n '1 - '
-regex.nreplace "\w+a\s" '' "$texto" 2 $REG_ICASE
+regex.nreplace "\w+a\s" "$texto" '' 2 true
 
 # Colocando entre parênteses a terceira palavra com mais de 3 letras.
 echo -n '2 - '
-regex.nreplace "(\w{3,})" '(\1)' "$texto" 3 $REG_ICASE
+regex.nreplace "(\w{3,})" "$texto" '(\1)' 3 true
 
 # Criando dois grupos de captura e invertendo a ordem dos retrovisores
 '\1' e '\2' para geração de uma nova frase.
 echo -n '3 - '
-regex.nreplace "(\w{3,}).*\s(\w{3,})$" '\2 \1' "$texto" 1 $REG_ICASE
+regex.nreplace "(\w{3,}).*\s(\w{3,})$" "$texto" '\2 \1' 1 true
 ```
 
 **Saída:**
@@ -282,7 +277,7 @@ A Informática é uma ciência exotérica
 
 ### <a name="regex.fnreplace">func regex.fnreplace</a> ###
 ```
-func regex.fnreplace <[str]pattern> <[str]exp> <[int]count> <[uint]flag> <[func]funcname> <[str]args> ... => [str]
+func regex.fnreplace <[str]pattern> <[str]exp> <[int]count> <[bool]case> <[func]funcname> <[str]args> ... => [str]
 ```
 
 Substitui 'count' vezes o padrão em 'pattern' pelo retorno de 'funcname', cujo identificador é uma função válida que é chamada e recebe automaticamente como argumento posicional '$1' o padrão casado e com N'args' (opcional). 
@@ -325,16 +320,16 @@ echo "$1.0"
 }
 
 echo -n '1 - '
-regex.fnreplace "[0-9]+" "$texto" -1 $REG_ICASE rotular
+regex.fnreplace "[0-9]+" "$texto" -1 true rotular
 
 echo -n '2 - '
-regex.fnreplace "[0-9]+" "$texto" -1 $REG_ICASE somando
+regex.fnreplace "[0-9]+" "$texto" -1 true somando
 
 echo -n '3 - '
-regex.fnreplace "[0-9]+" "$texto" -1 $REG_ICASE impar
+regex.fnreplace "[0-9]+" "$texto" -1 true impar
 
 echo -n '4 - '
-regex.fnreplace "[0-9]+" "$texto" 2 $REG_ICASE decimal
+regex.fnreplace "[0-9]+" "$texto" 2 true decimal
 ```
 **Saída:**
 ```
@@ -348,7 +343,7 @@ Contagem regressiva: 5, 4, 3, 2, 1
 
 ### <a name="regex.fnnreplace">func regex.fnnreplace</a> ###
 ```
-func regex.fnnreplace <[str]pattern> <[str]exp> <[uint]match> <[uint]flag> <[func]funcname> <[str]args> ... => [str]
+func regex.fnnreplace <[str]pattern> <[str]exp> <[uint]match> <[bool]case> <[func]funcname> <[str]args> ... => [str]
 ```
 
 Substitui o padrão em 'pattern' pelo retorno de 'funcname' em 'match' ocorrência. 'funcname' é o identificador de uma função válida que é chamada e recebe automaticamente como argumento posicional '$1' o padrão casado e com N'args' (opcional).
@@ -398,15 +393,15 @@ echo -e "$texto\n"
 
 # Atribui nome ao número do mês.
 echo -n '1 - '
-regex.fnnreplace '/([1-9]|1[0-2])/' "$texto" 1 $REG_ICASE mes_nome
+regex.fnnreplace '/([1-9]|1[0-2])/' "$texto" 1 true mes_nome
 
 # Converte para maiúsculo a quinta palavra.
 echo -n '2 - '
-regex.fnnreplace '\w+\s' "$texto" 5 $REG_ICASE maiusculo
+regex.fnnreplace '\w+\s' "$texto" 5 true maiusculo
 
 # Mascara o vigésimo quarto caractere.
 echo -n '3 - '
-regex.fnnreplace '.' "$texto" 24 $REG_ICASE mascara
+regex.fnnreplace '.' "$texto" 24 true mascara
 ```
 **Saída:**
 ```
