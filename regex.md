@@ -521,13 +521,22 @@ echo -e "$texto\n"
 echo -n '1 - '
 regex.fnnreplace '/([1-9]|1[0-2])/' "$texto" 1 true mes_nome
 
-# Converte para maiúsculo a quinta palavra.
+# Converte para maiúsculo a primeira palavra que começa com 'L'.
 echo -n '2 - '
-regex.fnnreplace '\w+\s' "$texto" 5 true maiusculo
+regex.fnnreplace 'L\w+' "$texto" 1 true maiusculo
 
 # Mascara o vigésimo quarto caractere.
 echo -n '3 - '
 regex.fnnreplace '.' "$texto" 24 true mascara
+
+# Invertendo a ordem dos caracteres da primeira palavra com chamada
+# direta a função 'string.reverse'.
+echo -n '4 - '
+regex.fnnreplace '^\w+' "$texto" 1 true string.reverse
+
+echo -n '5 - '
+# Triplicando a quarta palavra com chamada direta a função 'string.repeat'
+regex.fnnreplace '\s\w+' "$texto" 4 true string.repeat 3
 ```
 **Saída:**
 ```
@@ -536,4 +545,6 @@ Slackware é uma distro Linux lançada em 16/7/1993
 1 - Slackware é uma distro Linux lançada em 16 julho de 1993
 2 - Slackware é uma distro LINUX lançada em 16/7/1993
 3 - Slackware é uma distro [#]inux lançada em 16/7/1993
+4 - erawkcalS é uma distro Linux lançada em 16/7/1993
+5 - Slackware é uma distro Linux Linux Linux lançada em 16/7/1993
 ```
