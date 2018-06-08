@@ -164,6 +164,24 @@ func regex.ismatch <[str]pattern> <[str]exp> <[bool]case> => [bool]
 
 Retorna 'true' se o padrão coincidir em 'exp', caso contrário retorna 'false'.
 
+#### Exemplo: (regex.ismatch)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Verificando se ambas palavras estão presentes na expressão.
+regex.ismatch 'Slackware.*Linux' "$texto" true && echo "LINUX" || echo "OUTROS"     # true
+regex.ismatch 'Slackware.*Ruindows' "$texto" true && echo "LINUX" || echo "OUTROS"  # false
+```
+**Saída:**
+```
+LINUX
+OUTROS
+```
 ### <a name="regex.groups">func regex.groups</a> ###
 ```
 func regex.groups <[str]pattern> <[str]exp> <[bool]case> => [str]
