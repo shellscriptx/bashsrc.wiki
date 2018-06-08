@@ -476,7 +476,8 @@ Substitui o padrão em 'pattern' pelo retorno de 'funcname' em 'match' ocorrênc
 
 A expressão em 'pattern' pode ser uma ERE (expressão regular estendida).
 
-**Exemplo:**
+#### Exemplo: (regex.fnnreplace)
+
 ```bash
 #!/bin/bash
 
