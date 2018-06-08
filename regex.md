@@ -29,7 +29,7 @@ Funções para implementação de expressões regulares estendidas (ERE).
 ***
 ### <a name="regex.findall">func regex.findall</a> ###
 ```
-func regex.findall <[str]pattern> <[str]exp> <[bool]case> => [str]|[str] ...
+func regex.findall <[str]pattern> <[str]exp> <[bool]case> => [str]|[str]|[str]
 ```
 
 Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
