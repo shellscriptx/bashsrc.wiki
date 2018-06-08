@@ -11,8 +11,27 @@ Implementa funções para obter informações da interface de rede.
 |[inet6_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-inet6_t)|
 |[iface_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-iface_t)|
 |[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|
+|address_t||
+|interface_t||
 ***
-### <a name="iface\_t">struct iface_t</a> ###
+|Função|Tipo|Implementa 'S' com o método|
+|-|-|-|
+|[net.getifaces](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaces)|interface_t|S.getifaces|
+|[net.getifaddrs](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddrs)|interface_t|S.getifaddrs|
+|[net.getifstats](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifstats)|interface_t|S.getifstats|
+|[net.getifaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr)|interface_t|S.getifaddr|
+|[net.getifaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr6)|interface_t|S.getifaddr6|
+|[net.getifaceinfo](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaceinfo)|interface_t|S.getifaceinfo|
+|[net.gethostbyname](https://github.com/shellscriptx/bashsrc/wiki/net#net.gethostbyname)|address_t|S.gethostbyname|
+|[net.gethostbyaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.gethostbyaddr)|address_t|S.gethostbyaddr|
+|[net.nslookup](https://github.com/shellscriptx/bashsrc/wiki/net#net.nslookup)|address_t|S.nslookup|
+|[net.getexternalip](https://github.com/shellscriptx/bashsrc/wiki/net#net.getexternalip)|-|-|
+|[net.ping](https://github.com/shellscriptx/bashsrc/wiki/net#net.ping)|address_t|S.ping|
+|[net.isaddr4](https://github.com/shellscriptx/bashsrc/wiki/net#net.isaddr4)|address_t|S.isaddr4|
+|[net.isaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.isaddr6)|address_t|S.isaddr6|
+> 'S' é o identificador da variável.
+
+## struct iface_t
 
 |Membro|Tipo|Descrição|
 |-|-|-|
@@ -27,7 +46,7 @@ Implementa funções para obter informações da interface de rede.
 |data|[ifacestat_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ifacestat_t)|struct|
 
 ***
-### <a name="ifacestat\_t">struct ifacestat_t</a> ###
+## struct ifacestat_t
 
 |Membro|Tipo|Descrição|
 |-|-|-|
@@ -41,125 +60,309 @@ Implementa funções para obter informações da interface de rede.
 |tx_errors|uint|Erros transmitidos.|
 
 ***
-### <a name="inet\_t">struct inet_t</a> ###
+## struct inet_t
 |Membro|Tipo|
 |-|-|
 |addr|ipv4|
 |mask|ipv4|
 |vlan|uint|
 ***
-### <a name="inet6\_t">struct inet6_t</a> ###
+## struct inet6_t
 |Membro|Tipo|
 |-|-|
 |addr|ipv6|
 |mask|ipv6|
 |vlan|uint|
 ***
-|Função|Tipo|Implementa 'S' com o método|
-|-|-|-|
-|[net.getifaces](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaces)|-|-|
-|[net.getifaddrs](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddrs)|-|-|
-|[net.getifstats](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifstats)|-|-|
-|[net.getifaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr)|-|-|
-|[net.getifaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr6)|-|-|
-***
-### <a name="net.getifaces">func net.getifaces</a> ###
+## func net.getifaces
 ```
 func net.getifaces => [str]
 ```
 Retorna as interfaces de rede do sistema.
 
-**Exemplo:**
-
+#### Exemplo: (net.getifaces)
 ```bash
 #!/bin/bash
 
 source builtin.sh
 source net.sh
 
-var rede iface_t
-
-# Lista as interfaces.
-for iface in $(net.getifaces); do
-    # Obtem as informações.
-    net.getifaddrs "$iface" rede
-    echo "Nome:" $(rede.name)
-    echo "Status:" $(rede.state)
-    echo
-done
+# Obtendo as interfaces do sistema.
+net.getifaces
 ```
 **Saída:**
 ```
-Nome: enp3s0
-Status: down
+enp3s0
+lo
+wlx001a3f8329f2
+```
+## func net.getifaddrs
+```
+func net.getifaddrs <[str]interface> <[iface_t]ifa> => [bool]
+```
 
-Nome: lo
-Status: unknown
+Lê as informações de 'interface' e salva na estrutura apontada por 'ifa'.
 
-Nome: wlx001a3f8329f2
+Retorna 'true' para sucesso, caso contário 'false'.
+
+#### Exemplo: (net.getifaddrs)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Declara a estrutura que irá receber as informações.
+var rede iface_t
+
+# Lê as informações da interface e salva na
+# estrutura apontada por 'rede'.
+net.getifaddrs 'wlx001a3f8329f2' rede
+
+echo -e 'Informações:\n'
+echo 'Interface:' $(rede.name)
+echo 'Dispositivo:' $(rede.dev)
+echo 'Mac Address:' $(rede.hwaddr)
+echo 'Broadcast:' $(rede.broadcast)
+echo 'MTU:' $(rede.mtu)
+echo 'Status:' $(rede.state)
+echo 'Endereço IPV4:' $(rede.ipv4.addr)
+echo 'Sub-rede:' $(rede.ipv4.mask)
+echo 'VLAN:' $(rede.ipv4.vlan)
+```
+**Saída:**
+```
+Informações:
+
+Interface: wlx001a3f8329f2
+Dispositivo: wlan
+Mac Address: 00:7f:ff:23:2c:c2
+Broadcast: ff:ff:ff:ff:ff:ff
+MTU: 1500
 Status: up
+Endereço IPV4: 192.168.10.23
+Sub-rede: 255.255.255.0
+VLAN: 24
 ```
-### <a name="net.getifaddrs">func net.getifaddrs</a> ###
+## func net.getifstats
 ```
-func net.getifaddrs <[str]iface> <[iface_t]ifa> => [bool]
+func net.getifstats <[str]interface> <[ifacestat_t]ifa> => [bool]
 ```
 
-Lê as informações da interface 'iface' e salva na estrutura apontada por 'ifa'.
+Lê os dados de estatísticas de 'interface' e salva na estrutura apontada por 'ifa'.
 
-**Exemplo:**
+Retorna 'true' para sucesso, caso contrário 'false'.
 
+#### Exemplo: (net.getifstats)
 ```bash
 #!/bin/bash
 
 source builtin.sh
 source net.sh
 
-# Implementa a estrutura 'iface_t'.
-var rede iface_t
+# Estrutura
+var stats ifacestat_t
 
-# Obtem as informações da interface e salva na estrutura 'rede'.
-net.getifaddrs enp3s0 rede
+# Salva em 'rede' as estatística da interface.
+net.getifstats 'wlx001a3f8329f2' stats
 
-# Informações.
-echo "== Interface =="
-echo "Nome:" $(rede.name)
-echo "IP:" $(rede.ipv4.addr)
-echo "Máscara:" $(rede.ipv4.mask)
-echo "Mac:" $(rede.hwaddr)
-echo "== Bytes =="
-echo "Enviados:" $(rede.data.tx_bytes)
-echo "Recebidos:" $(rede.data.rx_bytes)
+# Imprimindo
+echo -e 'Estatísticas:\n'
+echo 'Pacotes transmitidos:' $(stats.tx_packets)
+echo 'Pacotes recebidos:' $(stats.rx_packets)
+echo 'Bytes transmitidos:' $(stats.tx_bytes)
+echo 'Bytes recebidos:' $(stats.rx_bytes)
 ```
 **Saída:**
 ```
-== Interface ==
-Nome: enp3s0
-IP: 192.168.12.6
-Máscara: 255.255.255.0
-Mac: ff:5c:3f:9f:29:d2
-== Bytes ==
-Enviados: 37532989
-Recebidos: 308191597
+Estatísticas:
+
+Pacotes transmitidos: 762669
+Pacotes recebidos: 1329550
+Bytes transmitidos: 89007041
+Bytes recebidos: 1677283805
 ```
 
-### <a name="net.getifstats">func net.getifstats</a> ###
+## func net.getifaddr
 ```
-func net.getifstats <[str]iface> <[ifacestat_t]ifa> => [bool]
-```
-
-Lê os dados de estatísticas da interface 'iface' e salva na estrutura apontada por 'ifa'.
-
-### <a name="net.getifaddr">func net.getifaddr</a> ###
-```
-func net.getifaddr <[str]iface> <[inet_t]ifa> => [bool]
+func net.getifaddr <[str]interface> <[inet_t]ifa> => [bool]
 ```
 
-Obtém o endereço ipv4 da interface 'iface' e salva na estrutura apontada por 'ifa'.
+Obtem o endereço ipv4 de 'interface' e salva na estrutura apontada por 'ifa'.
 
+#### Exemplo: (net.ifaddr)
+```bash
+#!/bin/bash
 
-### <a name="net.getifaddr6">func net.getifaddr6</a> ###
+source builtin.sh
+source net.sh
+
+# Implementa interface
+var placa interface_t
+
+# Estrutura
+var rede inet_t
+
+# Definindo o nome da interface.
+placa='wlx001a3f8329f2'
+
+# Salva as informações da interface em 'rede'.
+placa.getifaddr rede    # Chama o método implementado por 'interface_t'.
+
+echo -e "Interface: $placa\n"
+echo 'Endereço IPV4:' $(rede.addr)
+echo 'Sub-rede:' $(rede.mask)
+echo 'VLAN:' $(rede.vlan)
 ```
-func net.getifaddr6 <[str]iface> <[inet6_t]ifa> => [bool]
+**Saída:**
+```
+Interface: wlx001a3f8329f2
+
+Endereço IPV4: 192.168.10.23
+Sub-rede: 255.255.255.0
+VLAN: 24
+
+```
+## func net.getifaddr6
+```
+func net.getifaddr6 <[str]interface> <[inet6_t]ifa> => [bool]
 ```
 
-Obtém o endereço ipv6 da interface 'iface' e salva na estrutura apontada por 'ifa'.
+Obtem o endereço ipv6 de 'interface' e salva na estrutura apontada por 'ifa'.
+
+## func net.gethostbyname
+```
+func net.gethostbyname <[str]address> => [str]
+```
+Retorna os endereços ipv4 e ipv6 (se disponível) de 'host'
+
+#### Exemplo: (net.gethostbyname)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Obtendo os endereços do host.
+net.gethostbyname 'google.com'
+
+```
+**Saída:**
+```
+216.58.202.238
+2800:3f0:4004:806::200e
+```
+
+## func net.gethostbyaddr
+```
+func net.gethostbyaddr <[ip]address> => [str]
+```
+
+Retorna o(s) nome(s) mapeado(s) para 'address'.
+
+Obs: Address dever ser um endereço ipv4 ou ipv6 válido.
+
+#### Exemplo: (net.gethostbyaddr)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+net.gethostbyaddr '216.58.202.238'
+```
+**Saída:**
+```
+rio01s22-in-f238.1e100.net.
+rio01s22-in-f14.1e100.net.
+```
+## func net.nslookup
+```
+func net.nslookup <[str]address> => [str]|[str]|[str]
+```
+
+Resolve os registros dns de 'address'
+> Retorno: endereço|tipo|valor
+
+#### Exemplo: (net.nslookup)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Implementando 'address_t'
+var host address_t
+
+# Definindo o host.
+host='google.com'
+
+# Resolvendo.
+host.nslookup
+```
+**Saída:**
+```
+google.com.|AAAA|2800:3f0:4004:800::200e
+google.com.|NS|ns4.google.com.
+google.com.|NS|ns2.google.com.
+google.com.|NS|ns3.google.com.
+google.com.|NS|ns1.google.com.
+google.com.|A|216.58.202.238
+google.com.|MX|20 alt1.aspmx.l.google.com.
+google.com.|MX|10 aspmx.l.google.com.
+google.com.|MX|50 alt4.aspmx.l.google.com.
+google.com.|MX|30 alt2.aspmx.l.google.com.
+google.com.|MX|40 alt3.aspmx.l.google.com.
+ns4.google.com.|A|216.239.38.10
+ns4.google.com.|AAAA|2001:4860:4802:38::a
+ns2.google.com.|A|216.239.34.10
+ns2.google.com.|AAAA|2001:4860:4802:34::a
+ns3.google.com.|A|216.239.36.10
+ns3.google.com.|AAAA|2001:4860:4802:36::a
+ns1.google.com.|A|216.239.32.10
+ns1.google.com.|AAAA|2001:4860:4802:32::a
+alt2.aspmx.l.google.com.|A|108.177.126.27
+alt1.aspmx.l.google.com.|A|66.102.1.27
+aspmx.l.google.com.|A|64.233.190.27
+alt4.aspmx.l.google.com.|A|74.125.24.27
+```
+## func net.getexternalip
+```
+func net.getexternalip => [str]
+```
+
+Obtem o endereço de ip externo.
+
+## func net.ping
+```
+func net.ping <[str]address> <[flag]protocol> <[uint]count> <[uint]timeout> => [str]|[uint]|[uint]|[uint]|[uint]
+```
+
+Envia 'count' ICMP HOST_REQUEST para o endereço de rede usando 'protocol'.
+Flags: (ipv4, ipv6)
+
+Retorno: ip|pacotes_enviados|pacotes_recebidos|%_pacotes_perdidos|tempo_em_milissegundos
+
+## func net.isaddr4
+```
+func net.isaddr4 <[str]address> => [bool]
+```
+
+Retorna true se 'address' é do tipo ipv4. Caso contrário
+retorna false.
+
+## func net.isaddr6
+```
+func net.isaddr6 <[str]address> => [bool]
+```
+
+Retorna true se 'address' é do tipo ipv6. Caso contrário
+retorna false.
+
+## func net.getifaceinfo
+```
+func net.getifaceinfo <[str]interface> => [str]|[str]|[str]|[str]
+```
+
+Lê as informações de 'interface'.
+Retorno: ip|sub-rede|vlan|mac
