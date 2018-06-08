@@ -442,4 +442,19 @@ func net.getifaceinfo <[str]interface> => [str]|[str]|[str]|[str]
 ```
 
 Lê as informações de 'interface'.
-Retorno: ip|sub-rede|vlan|mac
+> Retorno: ip|sub-rede|vlan|mac
+
+#### Exemplo: (net.ifaceinfo)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source net.sh
+
+# Obtém as informações.
+net.getifaceinfo 'wlx001a3f8329f2'
+```
+**Saída:**
+```
+192.168.10.23|255.255.255.0|24|00:7f:ff:23:2c:c2
+```
