@@ -41,16 +41,26 @@ Se um ou mais grupos de captura estiverem presentes no padrão, é retornado uma
 #!/bin/bash
 
 source builtin.sh
+source string.sh
 source regex.sh
 
 texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
 
-regex.findall '^\w+.*\s(\w+),.*\s([0-9]+) de' "$texto" true
-```
+# Expressão regular com 2 grupos de captura.
+retorno=$(regex.findall '^\w+.*\s(\w+),.*\s([0-9]+) de' "$texto" true)  # salvando.
 
+# Imprimindo
+echo "Retorno:" $retorno
+echo "Ocorrência completa:" $(string.field "$retorno" '|' 1)
+echo "Grupo 1:" $(string.field "$retorno" '|' 2)
+echo "Grupo 2:" $(string.field "$retorno" '|' 3)
+```
 **Saída:**
 ```
-Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de|Linux|16
+Retorno: Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de|Linux|16
+Ocorrência completa: Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de
+Grupo 1: Linux
+Grupo 2: 16
 ```
 ### <a name="regex.fullmatch">func regex.fullmatch</a> ###
 ```
