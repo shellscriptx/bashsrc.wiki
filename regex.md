@@ -367,7 +367,7 @@ func regex.nreplace <[str]pattern> <[str]exp> <[str]new> <[uint]match> <[bool]ca
 
 Substitui 'pattern' por 'new' em 'match' ocorrência. A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), podendo utilizar retrovisores '\\1, \\2, \\3 ...' em 'new' se grupos de captura estiverem presentes entre parenteses '(...)'.
 
-**Exemplo:**
+#### Exemplo: (regex.nreplace)
 
 ```bash
 #!/bin/bash
@@ -375,31 +375,30 @@ Substitui 'pattern' por 'new' em 'match' ocorrência. A expressão em 'pattern' 
 source builtin.sh
 source regex.sh
 
-texto='A Informática é uma ciência exotérica'
+texto='A Informática é uma ciência esotérica'
 
 echo -e "$texto\n"
 
-# Apagando a segunda palavra que termina com a letra 'a'.
+# Apagando a quinta palavra.
 echo -n '1 - '
-regex.nreplace "\w+a\s" "$texto" '' 2 true
+regex.nreplace '\s\w+' "$texto" '' 5 true
 
 # Colocando entre parênteses a terceira palavra com mais de 3 letras.
 echo -n '2 - '
-regex.nreplace "(\w{3,})" "$texto" '(\1)' 3 true
+regex.nreplace '\s(\w{3,})' "$texto" ' (\1)' 3 true
 
 # Criando dois grupos de captura e invertendo a ordem dos retrovisores
-'\1' e '\2' para geração de uma nova frase.
+# '\1' e '\2' para geração de uma nova frase.
 echo -n '3 - '
 regex.nreplace "(\w{3,}).*\s(\w{3,})$" "$texto" '\2 \1' 1 true
 ```
-
 **Saída:**
 ```
-A Informática é uma ciência exotérica
+A Informática é uma ciência esotérica
 
-1 - A Informática é ciência exotérica
-2 - A Informática é uma (ciência) exotérica
-3 - A exotérica Informática
+1 - A Informática é uma ciência
+2 - A Informática é uma (ciência) esotérica
+3 - A esotérica Informática
 ```
 
 ### <a name="regex.fnreplace">func regex.fnreplace</a> ###
@@ -413,7 +412,7 @@ Se 'count' for igual à '-1' aplica em todas as ocorrências.
 
 A expressão em 'pattern' pode ser uma ERE (expressão regular estendida).
 
-**Exemplo:**
+#### Exemplo: (regex.fnreplace)
 
 ```bash
 #!/bin/bash
