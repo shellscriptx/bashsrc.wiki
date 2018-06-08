@@ -36,6 +36,22 @@ Retorna uma lista de todas as correspondências não sobrepostas na cadeia.
 
 Se um ou mais grupos de captura estiverem presentes no padrão, é retornado uma lista de grupos no seguinte padrão: `fullmatch|group1|group2|...`
 
+#### Exemplo (regex.findall)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+regex.findall '^\w+.*\s(\w+),.*\s([0-9]+) de' "$texto" true
+```
+
+**Saída:**
+```
+Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de|Linux|16
+```
 ### <a name="regex.fullmatch">func regex.fullmatch</a> ###
 ```
 func regex.fullmatch <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[str]
