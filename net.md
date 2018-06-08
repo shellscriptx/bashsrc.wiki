@@ -16,19 +16,19 @@ Implementa funções para obter informações da interface de rede.
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[net.getifaces](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaces)|interface_t|S.getifaces|
-|[net.getifaddrs](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddrs)|interface_t|S.getifaddrs|
-|[net.getifstats](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifstats)|interface_t|S.getifstats|
-|[net.getifaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr)|interface_t|S.getifaddr|
-|[net.getifaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaddr6)|interface_t|S.getifaddr6|
-|[net.getifaceinfo](https://github.com/shellscriptx/bashsrc/wiki/net#net.getifaceinfo)|interface_t|S.getifaceinfo|
-|[net.gethostbyname](https://github.com/shellscriptx/bashsrc/wiki/net#net.gethostbyname)|address_t|S.gethostbyname|
-|[net.gethostbyaddr](https://github.com/shellscriptx/bashsrc/wiki/net#net.gethostbyaddr)|address_t|S.gethostbyaddr|
-|[net.nslookup](https://github.com/shellscriptx/bashsrc/wiki/net#net.nslookup)|address_t|S.nslookup|
-|[net.getexternalip](https://github.com/shellscriptx/bashsrc/wiki/net#net.getexternalip)|-|-|
-|[net.ping](https://github.com/shellscriptx/bashsrc/wiki/net#net.ping)|address_t|S.ping|
-|[net.isaddr4](https://github.com/shellscriptx/bashsrc/wiki/net#net.isaddr4)|address_t|S.isaddr4|
-|[net.isaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#net.isaddr6)|address_t|S.isaddr6|
+|[net.getifaces](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifaces)|interface_t|S.getifaces|
+|[net.getifaddrs](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifaddrs)|interface_t|S.getifaddrs|
+|[net.getifstats](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifstats)|interface_t|S.getifstats|
+|[net.getifaddr](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifaddr)|interface_t|S.getifaddr|
+|[net.getifaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifaddr6)|interface_t|S.getifaddr6|
+|[net.getifaceinfo](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetifaceinfo)|interface_t|S.getifaceinfo|
+|[net.gethostbyname](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgethostbyname)|address_t|S.gethostbyname|
+|[net.gethostbyaddr](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgethostbyaddr)|address_t|S.gethostbyaddr|
+|[net.nslookup](https://github.com/shellscriptx/bashsrc/wiki/net#func-netnslookup)|address_t|S.nslookup|
+|[net.getexternalip](https://github.com/shellscriptx/bashsrc/wiki/net#func-netgetexternalip)|-|-|
+|[net.ping](https://github.com/shellscriptx/bashsrc/wiki/net#func-netping)|address_t|S.ping|
+|[net.isaddr4](https://github.com/shellscriptx/bashsrc/wiki/net#func-netisaddr4)|address_t|S.isaddr4|
+|[net.isaddr6](https://github.com/shellscriptx/bashsrc/wiki/net#func-netisaddr6)|address_t|S.isaddr6|
 > 'S' é o identificador da variável.
 
 ## struct iface_t
