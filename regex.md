@@ -220,7 +220,7 @@ Toda a ocorrência incluindo os grupos de captura são representados pelo caract
 
 A função é chamada somente se o grupo de captura estiver presente ou '&' for especificado.
 
-**Exemplo:**
+#### Exemplo: (regex.fngroups)
 
 Dobrando o valor do último número contido na expressão.
 
