@@ -189,6 +189,23 @@ func regex.groups <[str]pattern> <[str]exp> <[bool]case> => [str]
 
 Retorna uma lista de grupos de captura se presentes no padrão.
 
+#### Exemplo: (regex.groupos)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Capturando somente os números.
+regex.groups '([0-9]+)' "$texto" true
+```
+**Saída:**
+```
+16
+1993
+```
 ### <a name="regex.fngroups">func regex.fngroups</a> ###
 ```
 func regex.fngroups <[str]pattern> <[str]exp> <[str]new> <[int]count> <[bool]case> <[func]funcname> <[str]args> ... => [str] 
