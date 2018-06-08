@@ -69,6 +69,22 @@ func regex.fullmatch <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[st
 
 Força 'pattern' a coincidir com toda sequência em 'exp', retornado o intervalo e a string da ocorrência. 
 
+#### Exemplo (regex.fullmatch)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Qualquer coisa do inicio ao fim.
+regex.fullmatch '^.*$' "$texto" true
+```
+**Saída:**
+```
+0|84|Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993
+```
 ### <a name="regex.match">func regex.match</a> ###
 ```
 func regex.match <[str]pattern> <[str]exp> <[bool]case> => [int]|[int]|[str]
@@ -76,7 +92,22 @@ func regex.match <[str]pattern> <[str]exp> <[bool]case> => [int]|[int]|[str]
 
 Aplica o padrão no inicio da string retornando a expressão se coincidir ou nulo se não for encontrado.
 
+#### Exemplo (regex.match)
+```bash
+#!/bin/bash
 
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Primeira palavra.
+regex.match '\w+' "$texto" true
+```
+**Saida:**
+```
+0|9|Slackware
+```
 ### <a name="regex.search">func regex.search</a> ###
 ```
 func regex.search <[str]pattern> <[str]exp> <[bool]case> => [uint]|[uint]|[str]
