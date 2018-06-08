@@ -138,6 +138,25 @@ func regex.split <[str]pattern> <[str]exp> <[bool]case> => [str]
 
 Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes, no seguinte padrão: `substring1|substring2|substring3|...`
 
+#### Exemplo: (regex.split)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source regex.sh
+
+texto='Slackware é o nome da mais antiga distribuição Linux, lançada em 16 de julho de 1993'
+
+# Divide a expressão sempre que encontrar a palavra 'de' ou 'da'.
+regex.split '\bd[ea]\b' "$texto" true
+```
+**Saída:**
+```
+Slackware é o nome 
+ mais antiga distribuição Linux, lançada em 16 
+ julho 
+ 1993
+```
 ### <a name="regex.ismatch">func regex.ismatch</a> ###
 ```
 func regex.ismatch <[str]pattern> <[str]exp> <[bool]case> => [bool]
