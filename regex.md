@@ -270,7 +270,7 @@ A função é chamada somente se o grupo de captura estiver presente ou '&' for 
 func regex.savegroups <[str]pattern> <[str]exp> <[bool]case> <[array]name>
 ```
 
-**Exemplo:**
+#### Exemplo: (regex.savegroups)
 
 Salva os grupos de captura ou ocorrências casadas em array 'name'.
 
@@ -326,7 +326,7 @@ Substitui 'count' vezes o padrão em 'pattern' por 'new'. Se 'count' for igual �
 
 A expressão em 'pattern' pode ser uma ERE (expressão regular estendida), podendo utilizar retrovisores '&, \1, \2, \3 ...' em 'new' se grupos de captura estiverem presentes entre parênteses '(...)'.
 
-**Exemplo:**
+#### Exemplo: (regex.replace)
 
 ```bash
 #!/bin/bash
