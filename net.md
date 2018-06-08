@@ -341,8 +341,43 @@ func net.ping <[str]address> <[flag]protocol> <[uint]count> <[uint]timeout> => [
 Envia 'count' ICMP HOST_REQUEST para o endereço de rede usando 'protocol'.
 Flags: (ipv4, ipv6)
 
-Retorno: ip|pacotes_enviados|pacotes_recebidos|%_pacotes_perdidos|tempo_em_milissegundos
+> Retorno: ip|pacotes_enviados|pacotes_recebidos|%_pacotes_perdidos|tempo_em_milissegundos
 
+#### Exemplo: (net.ping)
+```bash
+#!/bin/bash
+
+source builtin.sh
+source string.sh
+source net.sh
+
+                        #   Implementa
+var host address_t      #   'address_t'
+var retorno string_t    #   'string_t'
+
+# Definindo o host.
+host='youtube.com'
+
+# Envia 4 pacotes com o tempo limite de 2 segundos e salva o resultado.
+retorno=$(host.ping ipv4 4 2)
+
+# Exibindo.
+echo 'Host:' $host
+echo 'IP:' $(retorno.field '|' 1)
+echo 'Pacotes enviados:' $(retorno.field '|' 2)
+echo 'Pacotes recebidos:' $(retorno.field '|' 3)
+echo 'Pacotes perdidos:' $(retorno.field '|' 4)%
+echo 'Tempo:' $(retorno.field '|' 5)ms
+```
+**Saída:**
+```
+Host: youtube.com
+IP: 216.58.202.238
+Pacotes enviados: 4
+Pacotes recebidos: 4
+Pacotes perdidos: 0 %
+Tempo: 3005 ms
+```
 ## func net.isaddr4
 ```
 func net.isaddr4 <[str]address> => [bool]
