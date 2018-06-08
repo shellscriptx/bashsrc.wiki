@@ -136,7 +136,7 @@ regex.search '\bL\w+' "$texto" true
 func regex.split <[str]pattern> <[str]exp> <[bool]case> => [str]
 ```
 
-Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes, no seguinte padrão: `substring1|substring2|substring3|...`
+Divide a string 'exp' pela ocorrências do padrão, retornando uma lista contendo as substrings resultantes.
 
 #### Exemplo: (regex.split)
 ```bash
