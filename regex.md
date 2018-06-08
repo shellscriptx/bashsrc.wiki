@@ -284,6 +284,9 @@ source array.sh
 
 var grupo array_t
 
+# Inicializando array.
+grupo=()
+
 # Compila o padrão e inicia a variável 're' do tipo 'regex'.
 padrao='(<[^>]+>)'
 
