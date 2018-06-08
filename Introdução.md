@@ -120,6 +120,7 @@ A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atend
 |email|Endereço de email.|
 |ipv4|protocolo ipv4 (32 bits)|
 |ipv6|protocolo ipv6 (128 bits)|
+|ip|protocolo ipv4 e ipv6|
 |mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
 |slice|Intervalo numérico. `[int:int]`|
 |uslice|Intervalo numérico positivo `[uint:uint]`|
