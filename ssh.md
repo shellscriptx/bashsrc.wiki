@@ -130,7 +130,9 @@ Para informações detalhadas de opções e valores possíveis consulte a docume
 ```
 func ssh.connect_ex <[ssh_t]session> <[ssh_config_t]config> => [bool]
 ```
-Inicializa 'session' com as configurações definidas na estrutura apontada por 'config'.
+Inicializa uma sessão com as configurações definidas em 'config'.
+
+A estrutura [ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ssh_config_t) contém as opções avançadas de configuração da sessão.
 
 #### Exemplo: (ssh.connect_ex)
 ```bash
@@ -170,7 +172,7 @@ usuario    pts/1        2018-06-21 14:52 (192.168.10.45)
 ```
 func ssh.connect <[ssh_t]session> <[str]host> <[str]user> <[str]password> => [bool]
 ```
-Inicializa a sessão com as definições de 'host' e 'autenticação' especificadas.
+Inicia uma sessão com a configuração padrão de host e autenticação.
 
 #### Exemplo: (ssh.connect)
 ```bash
