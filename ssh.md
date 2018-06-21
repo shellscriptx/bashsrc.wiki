@@ -139,7 +139,7 @@ source builtin.sh
 source ssh.sh
 
 # Implementa
-var client ssh_t
+var cliente ssh_t
 var config ssh_config_t
 
 # Configurações da conexão.
@@ -151,10 +151,10 @@ config.connect_timeout = 10     # Tempo limite
 config.connection_attempts = 2  # Número de tentativas
 
 # Inicializa a sessão com as configurações especificadas em 'config'
-client.connect_ex config
+cliente.connect_ex config
 
 # Executando os comandos na sessão.
-client.shell 'echo "Host:" $(hostname); who'
+cliente.shell 'echo "Host:" $(hostname); who'
 ```
 **Saída:**
 ```
