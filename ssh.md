@@ -164,7 +164,7 @@ cliente.close
 ```
 **Saída:**
 ```
-Host: debianserv
+Host: debiansrv
 shaman     tty7         2018-06-21 12:38 (:0)
 usuario    pts/1        2018-06-21 14:52 (192.168.10.45)
 ```
