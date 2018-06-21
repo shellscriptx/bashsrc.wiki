@@ -184,7 +184,6 @@ var cliente ssh_t
 # Inicializa a sessão
 cliente.connect '192.168.25.12' 'teste' '123'
 
-
 # Executando multiplos comandos.
 # Cria o arquivo 'info.txt' no 'home' do usuário do host
 # remoto, anexando as informações geradas.
