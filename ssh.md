@@ -182,7 +182,7 @@ source ssh.sh
 var cliente ssh_t
 
 # Inicializa a sessão
-cliente.connect '192.168.25.12' 'teste' '123'
+cliente.connect '192.168.10.45' 'usuario' 'minha_senha'
 
 # Executando multiplos comandos.
 # Cria o arquivo 'info.txt' no 'home' do usuário do host
