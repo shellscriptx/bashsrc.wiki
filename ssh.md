@@ -18,7 +18,8 @@ Implementa funções para copiar, enviar comandos e executar scripts em hosts re
 |[ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex)|ssh_t|S.connect_ex|
 |[ssh.shell](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshshell)|ssh_t|S.shell|
 |[ssh.exec](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshexec)|ssh_t|S.exec|
-|[ssh.copy](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.copy|
+|[ssh.upload](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.upload|
+|[ssh.download](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.download|
 |[ssh.close](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshclose)|ssh_t|S.close|
 > 'S' é o identificador da variável.
 ***
@@ -215,11 +216,17 @@ func ssh.exec <[ssh_t]session> <[file]script> => [bool]
 ```
 Executa o arquivo especificado em 'script' na sessão ativa apontada por 'session'.
 
-## func ssh.copy
+## func ssh.upload
 ```
-func ssh.copy <[ssh_t]session> <[str]source> <[str]destination> => [bool]
+func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> => [bool]
 ```
-Copia 'source' para o caminho remoto definido em 'destination'.
+Envia 'source' para o caminho remoto especificado em 'destination'
+
+## func ssh.download
+```
+func ssh.download <[ssh_t]session> <[str]source> <[path]destination> => [bool]
+```
+Baixa o arquivo do host remoto salvando no caminho especificado em 'destination'.
 
 ## func ssh.close
 ```
