@@ -9,7 +9,7 @@ Implementa funções para copiar, enviar comandos e executar scripts em hosts re
 
 |Tipo|
 |-|
-|[ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ssh_config_t)|
+|[ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/ssh#struct-ssh_config_t)|
 |ssh_t|
 ***
 |Função|Tipo|Implementa 'S' com o método|
