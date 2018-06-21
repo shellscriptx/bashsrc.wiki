@@ -14,12 +14,12 @@ Implementa funções para copiar, enviar comandos e executar scripts em hosts re
 ***
 |Função|Tipo|Implementa 'S' com o método|
 |-|-|-|
-|[ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshconnect)|ssh_t|S.connect|
-|[ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshconnect_ex)|ssh_t|S.connect_ex|
-|[ssh.shell](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshshell)|ssh_t|S.shell|
-|[ssh.exec](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshexec)|ssh_t|S.exec|
-|[ssh.copy](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshcopy)|ssh_t|S.copy|
-|[ssh.close](https://github.com/shellscriptx/bashsrc/wiki/net#func-sshclose)|ssh_t|S.close|
+|[ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect)|ssh_t|S.connect|
+|[ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex)|ssh_t|S.connect_ex|
+|[ssh.shell](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshshell)|ssh_t|S.shell|
+|[ssh.exec](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshexec)|ssh_t|S.exec|
+|[ssh.copy](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.copy|
+|[ssh.close](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshclose)|ssh_t|S.close|
 > 'S' é o identificador da variável.
 ***
 ### struct ssh_config_t
