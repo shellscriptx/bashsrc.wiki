@@ -218,13 +218,13 @@ Executa o arquivo especificado em 'script' na sessão ativa apontada por 'sessio
 
 ## func ssh.upload
 ```
-func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> => [bool]
+func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> <[bool]recursive> => [bool]
 ```
 Envia 'source' para o caminho remoto especificado em 'destination'
 
 ## func ssh.download
 ```
-func ssh.download <[ssh_t]session> <[str]source> <[path]destination> => [bool]
+func ssh.download <[ssh_t]session> <[str]source> <[path]destination> <[bool]recursive> => [bool]
 ```
 Baixa o arquivo do host remoto salvando no caminho especificado em 'destination'.
 
