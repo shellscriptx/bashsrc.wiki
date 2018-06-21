@@ -156,7 +156,12 @@ client.connect_ex config
 # Executando os comandos na sessão.
 client.shell 'echo "Host:" $(hostname); who'
 ```
-**
+**Saída:**
+```
+Host: debianserv
+shaman     tty7         2018-06-21 12:38 (:0)
+usuario    pts/1        2018-06-21 14:52 (192.168.10.45)
+```
 ## func ssh.connect
 ```
 func ssh.connect <[ssh_t]session> <[str]host> <[str]user> <[str]password> => [bool]
