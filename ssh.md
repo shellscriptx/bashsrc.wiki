@@ -189,7 +189,7 @@ cliente.connect '192.168.25.12' 'teste' '123'
 # remoto, anexando as informações geradas.
 cliente.shell 'date > info.txt'
 cliente.shell 'echo $HOSTNAME >> info.txt'
-cliente.shell 'id >> info.txt"
+cliente.shell 'id >> info.txt'
 
 # Exibindo o contéudo.
 cliente.shell 'cat info.txt'
