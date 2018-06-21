@@ -18,8 +18,8 @@ Implementa funções para copiar, enviar comandos e executar scripts em hosts re
 |[ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex)|ssh_t|S.connect_ex|
 |[ssh.shell](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshshell)|ssh_t|S.shell|
 |[ssh.exec](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshexec)|ssh_t|S.exec|
-|[ssh.upload](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.upload|
-|[ssh.download](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshcopy)|ssh_t|S.download|
+|[ssh.upload](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshupload)|ssh_t|S.upload|
+|[ssh.download](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshdownload)|ssh_t|S.download|
 |[ssh.close](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshclose)|ssh_t|S.close|
 > 'S' é o identificador da variável.
 ***
