@@ -155,6 +155,9 @@ cliente.connect_ex config
 
 # Executando os comandos na sessão.
 cliente.shell 'echo "Host:" $(hostname); who'
+
+# Fecha a sessão
+cliente.close
 ```
 **Saída:**
 ```
@@ -185,9 +188,9 @@ cliente.connect '192.168.25.12' 'teste' '123'
 # Executando multiplos comandos.
 # Cria o arquivo 'info.txt' no 'home' do usuário do host
 # remoto, anexando as informações geradas.
+cliente.shell 'date > info.txt'
 cliente.shell 'echo $HOSTNAME >> info.txt'
-cliente.shell 'date >> info.txt'
-cliente.shell 'ping -c4 google.com.br >> info.txt'
+cliente.shell 'id >> info.txt"
 
 # Exibindo o contéudo.
 cliente.shell 'cat info.txt'
@@ -197,17 +200,9 @@ cliente.close
 ```
 **Saída:**
 ```
+Thu Jun 21 15:11:23 UTC 2018
 debiansrv
-Thu Jun 21 15:08:47 UTC 2018
-PING google.com.br(2800:3f0:4004:806::2003 (2800:3f0:4004:806::2003)) 56 data bytes
-64 bytes from 2800:3f0:4004:806::2003 (2800:3f0:4004:806::2003): icmp_seq=1 ttl=54 time=9.32 ms
-64 bytes from 2800:3f0:4004:806::2003 (2800:3f0:4004:806::2003): icmp_seq=2 ttl=54 time=33.7 ms
-64 bytes from 2800:3f0:4004:806::2003 (2800:3f0:4004:806::2003): icmp_seq=3 ttl=54 time=56.8 ms
-64 bytes from 2800:3f0:4004:806::2003 (2800:3f0:4004:806::2003): icmp_seq=4 ttl=54 time=5.70 ms
-
---- google.com.br ping statistics ---
-4 packets transmitted, 4 received, 0% packet loss, time 3001ms
-rtt min/avg/max/mdev = 5.707/26.408/56.813/20.613 ms
+uid=1000(usuario) gid=1000(usuario) groups=1000(usuario)
 ```
 ## func ssh.shell
 ```
