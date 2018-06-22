@@ -261,7 +261,7 @@ func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> <[bool]recurs
 |<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
 |<_source_>|path|Diretório/arquivo local a ser enviado.|
 |<_destination_>|str|Diretório remoto.|
-|<_recursive_>|Habilita cópia recursiva para diretórios.|
+|<_recursive_>|bool|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.download
 
@@ -276,7 +276,7 @@ func ssh.download <[ssh_t]session> <[str]source> <[path]destination> <[bool]recu
 |<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
 |<_source_>|str|Diretório remoto a ser baixado.|
 |<_destination_>|path|Diretório local onde o diretório/arquivo será salvo.|
-|<_recursive_>|Habilita cópia recursiva para diretórios.|
+|<_recursive_>|bool|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.close
 
