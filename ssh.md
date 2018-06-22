@@ -250,7 +250,7 @@ func ssh.exec <[ssh_t]session> <[file]script> => [bool]
 
 #### Exemplo: (ssh.exec)
 
-O script abaixo cria um pasta no home do usuário chamada 'docs' e gera 3 arquivos contendo a data, nome da máquina e o tempo de execução dos sistema que posteriormente é exibido na tela o conteúdo de cada um.
+O script abaixo cria um pasta no home do usuário chamada 'docs' e gera 3 arquivos contendo a data, nome da máquina e o tempo de execução do sistema que posteriormente é exibido na tela o conteúdo de cada um.
 
 script: `criar_arquivos.sh`
 
