@@ -237,7 +237,7 @@ Executa o script local no host remoto.
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
 |<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
-|<_script_>|Script local a ser executado.|
+|<_script_>|file|Script local a ser executado.|
 
 ## func ssh.upload
 ```
