@@ -25,6 +25,8 @@ Implementa funções para copiar, enviar comandos e executar scripts em hosts re
 ***
 ### struct ssh_config_t
 
+Estrutura de configurações avançadas para conexão ssh.
+
 Para informações detalhadas de opções e valores possíveis consulte a documentação: `ssh_config(5)`.
 
 |Membro|Tipo|Descrição|
