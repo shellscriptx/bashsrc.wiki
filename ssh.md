@@ -248,6 +248,71 @@ func ssh.exec <[ssh_t]session> <[file]script> => [bool]
 |<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
 |<_script_>|file|Script local a ser executado.|
 
+#### Exemplo: (ssh.exec)
+
+O script abaixo cria um pasta no home do usuário chamada 'docs' e gera 3 arquivos contendo a data, nome da máquina e o tempo de execução dos sistema que posteriormente é exibido na tela o conteúdo de cada um.
+
+script: `criar_arquivos.sh`
+
+```bash
+#!/bin/bash
+
+# Criando diretório.
+mkdir -p ~/docs
+
+# Acessa o diretório criado.
+cd ~/docs
+
+# Criando arquivos.
+date > arq1.txt
+hostname > arq2.txt
+uptime  > arq3.txt
+
+# Listando os arquivos do diretório.
+ls -l .
+
+# Exibindo o contéudo.
+echo -e '\nConteúdo:\n'
+echo 'arq1.txt ->' $(< arq1.txt)
+echo 'arq2.txt ->' $(< arq2.txt)
+echo 'arq3.txt ->' $(< arq3.txt)
+```
+
+**Código:**
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source ssh.sh
+
+# Implementa
+var cliente ssh_t
+
+# Inicializa a sessão
+cliente.connect '192.168.25.12' 'teste' '123'
+
+# Executa o script no host remoto.
+cliente.exec 'criar_arquivos.sh'
+
+# Fecha a sessão
+cliente.close
+```
+
+**Saída:**
+```
+total 3
+-rw-rw-r-- 1 teste teste 29 Jun 22 14:41 arq1.txt
+-rw-rw-r-- 1 teste teste  8 Jun 22 14:41 arq2.txt
+-rw-rw-r-- 1 teste teste 69 Jun 22 14:41 arq3.txt
+
+Conteúdo:
+
+arq1.txt -> Fri Jun 22 14:41:16 UTC 2018
+arq2.txt -> debiansrv
+arq3.txt -> 14:41:16 up 1 day, 2:04, 2 users, load average: 0.00, 0.01, 0.00
+```
+
 ## func ssh.upload
 
 Envia um diretório/arquivo local para o diretório do host remoto.
