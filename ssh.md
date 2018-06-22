@@ -328,6 +328,53 @@ func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> <[bool]recurs
 |<_destination_>|str|Diretório remoto.|
 |<_recursive_>|bool|Habilita cópia recursiva para diretórios.|
 
+#### Exemplo: (ssh.upload)
+
+```bash
+#!/bin/bash
+
+source builtin.sh
+source ssh.sh
+
+# Implementa
+var cliente ssh_t
+
+# Inicializa a sessão
+cliente.connect '192.168.25.12' 'teste' '123'
+
+# Envia o script 'shradio.sh' contido na pasta local 'shell'
+# para o home do usuário '~'.
+cliente.upload '/home/shaman/scripts/shell/shradio.sh' '~' false
+
+# Enviando a pasta completa.
+cliente.upload '/home/shaman/scripts/shell' '~' true # modo recursivo.
+
+# Verificando.
+cliente.shell 'ls -l ~/shradio.sh'
+cliente.shell 'ls -l ~/shell'
+
+# Fecha a sessão
+cliente.close
+```
+
+**Saída:**
+
+```
+-rwxrwxr-x 1 usuario usuario 8332 Jun 22 15:00 /home/usuario/shradio.sh
+total 12
+drwxrwxr-x 3 usuario usuario   120 Jun 22 15:00 Arvore-de-Natal
+-rwxrwxr-x 1 usuario usuario  2904 Jun 22 15:00 askwiki.sh
+-rwxrwxr-x 1 usuario usuario  2211 Jun 22 15:00 count_file.sh
+-rwxrwxr-x 1 usuario usuario  3723 Jun 22 15:00 dnd-infofile.sh
+-rwxrwxr-x 1 usuario usuario  4658 Jun 22 15:00 downtube.sh
+-rwxrwxr-x 1 usuario usuario 11982 Jun 22 15:00 ecron.sh
+-rwxrwxr-x 1 usuario usuario  1682 Jun 22 15:00 feliznatal.sh
+-rwxrwxr-x 1 usuario usuario  7365 Jun 22 15:00 netfile.sh
+-rwxrwxr-x 1 usuario usuario  4092 Jun 22 15:00 orgfile.sh
+-rwxrwxr-x 1 usuario usuario  8244 Jun 22 15:00 scanport.sh
+-rwxrwxr-x 1 usuario usuario 38974 Jun 22 15:00 shexec.sh
+-rwxrwxr-x 1 usuario usuario  8332 Jun 22 15:00 shradio.sh
+```
 ## func ssh.download
 
 Baixa o diretório/arquivo remoto para o caminho especificado.
