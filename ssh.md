@@ -340,7 +340,7 @@ source ssh.sh
 var cliente ssh_t
 
 # Inicializa a sessão
-cliente.connect '192.168.25.12' 'teste' '123'
+cliente.connect '192.168.10.45' 'usuario' 'minha_senha'
 
 # Envia o script 'shradio.sh' contido na pasta local 'shell'
 # para o home do usuário '~'.
