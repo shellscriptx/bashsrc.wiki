@@ -290,7 +290,7 @@ source ssh.sh
 var cliente ssh_t
 
 # Inicializa a sessão
-cliente.connect '192.168.25.12' 'teste' '123'
+cliente.connect '192.168.10.45' 'usuario' 'minha_senha'
 
 # Executa o script no host remoto.
 cliente.exec 'criar_arquivos.sh'
@@ -302,9 +302,9 @@ cliente.close
 **Saída:**
 ```
 total 3
--rw-rw-r-- 1 teste teste 29 Jun 22 14:41 arq1.txt
--rw-rw-r-- 1 teste teste  8 Jun 22 14:41 arq2.txt
--rw-rw-r-- 1 teste teste 69 Jun 22 14:41 arq3.txt
+-rw-rw-r-- 1 usuario usuario 29 Jun 22 14:41 arq1.txt
+-rw-rw-r-- 1 usuario usuario  8 Jun 22 14:41 arq2.txt
+-rw-rw-r-- 1 usuario usuario 69 Jun 22 14:41 arq3.txt
 
 Conteúdo:
 
