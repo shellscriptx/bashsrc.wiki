@@ -38,3 +38,4 @@
      * [textutil.sh](https://github.com/shellscriptx/bashsrc/wiki/textutil)
      * [json.sh](https://github.com/shellscriptx/bashsrc/wiki/json)
      * [gtk.sh](https://github.com/shellscriptx/bashsrc/wiki/gtk)
+     * [ssh.sh](https://github.com/shellscriptx/bashsrc/wiki/ssh)
