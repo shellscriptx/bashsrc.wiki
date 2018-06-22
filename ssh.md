@@ -134,7 +134,7 @@ Inicializa uma sessão ssh com configurações personalizadas.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
-|<_session_>|ssh_t|Variável implementada por 'ssh_t'.|
+|<_session_>|ssh_t|Variável implementada.|
 |<_config_>|[ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/ssh#struct-ssh_config_t)|Estrutura contendo as opções avançadas.|
 
 #### Exemplo: (ssh.connect_ex)
@@ -179,7 +179,7 @@ Inicializa uma sessão ssh.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
-|<_session_>|ssh_t|Variável implementada por 'ssh_t'.|
+|<_session_>|ssh_t|Variável implementada.|
 |<_host_>|str|Nome ou endereço do host de destino.|
 |<_user_>|str|Nome do usuário remoto.|
 |<_password_>|str|Senha.|
