@@ -130,9 +130,12 @@ Para informações detalhadas de opções e valores possíveis consulte a docume
 ```
 func ssh.connect_ex <[ssh_t]session> <[ssh_config_t]config> => [bool]
 ```
-Inicializa uma sessão com as configurações definidas em 'config'.
+Inicializa uma sessão ssh com configurações personalizadas.
 
-A estrutura [ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/net#struct-ssh_config_t) contém as opções avançadas de configuração da sessão.
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Variável implementada por 'ssh_t'.|
+|<_config_>|[ssh_config_t](https://github.com/shellscriptx/bashsrc/wiki/ssh#struct-ssh_config_t)|Estrutura contendo as opções avançadas.|
 
 #### Exemplo: (ssh.connect_ex)
 ```bash
@@ -172,7 +175,14 @@ usuario    pts/1        2018-06-21 14:52 (192.168.10.45)
 ```
 func ssh.connect <[ssh_t]session> <[str]host> <[str]user> <[str]password> => [bool]
 ```
-Inicia uma sessão com a configuração padrão de host e autenticação.
+Inicializa uma sessão ssh.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Variável implementada por 'ssh_t'.|
+|<_host_>|str|Nome ou endereço do host de destino.|
+|<_user_>|str|Nome do usuário remoto.|
+|<_password_>|str|Senha.|
 
 #### Exemplo: (ssh.connect)
 ```bash
@@ -210,28 +220,57 @@ uid=1000(usuario) gid=1000(usuario) groups=1000(usuario)
 ```
 func ssh.shell <[ssh_t]session> <[str]commands> => [bool]
 ```
-Executa 'commands' na sessão ativa apontada por 'session'.
+Inicia um shell não interativo executando a lista de comandos no host remoto.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
+|<_commands_>|str|Lista de comandos válidos a serem executados.|
 
 ## func ssh.exec
 ```
 func ssh.exec <[ssh_t]session> <[file]script> => [bool]
 ```
-Executa o arquivo especificado em 'script' na sessão ativa apontada por 'session'.
+
+Executa o script local no host remoto.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
+|<_script_>|Script local a ser executado.|
 
 ## func ssh.upload
 ```
 func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> <[bool]recursive> => [bool]
 ```
-Envia 'source' para o caminho remoto especificado em 'destination'
+Envia um diretório/arquivo local para o diretório do host remoto.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
+|<_source_>|path|Diretório/arquivo local a ser enviado.|
+|<_destination_>|str|Diretório remoto.|
+|<_recursive_>|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.download
 ```
 func ssh.download <[ssh_t]session> <[str]source> <[path]destination> <[bool]recursive> => [bool]
 ```
-Baixa o arquivo do host remoto salvando no caminho especificado em 'destination'.
+Baixa o diretório/arquivo remoto para o caminho especificado.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
+|<_source_>|str|Diretório remoto a ser baixado.|
+|<_destination_>|path|Diretório local onde o diretório/arquivo será salvo.|
+|<_recursive_>|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.close
 ```
 func ssh.close <[ssh_t]session> => [bool]
 ```
-Fecha a sessão ativa apontada por 'session'.
+Fecha a sessão ssh.
+
+|Parâmetro|Tipo|Descrição|
+|-|-|-|
+|<_session_>|ssh_t|Sessão ssh ativa. (veja: [ssh.connect](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect) ou [ssh.connect_ex](https://github.com/shellscriptx/bashsrc/wiki/ssh#func-sshconnect_ex))|
