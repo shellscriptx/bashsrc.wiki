@@ -293,7 +293,7 @@ var cliente ssh_t
 cliente.connect '192.168.10.45' 'usuario' 'minha_senha'
 
 # Executa o script no host remoto.
-cliente.exec 'criar_arquivos.sh'
+cliente.exec '/home/shaman/criar_arquivos.sh'
 
 # Fecha a sessão
 cliente.close
