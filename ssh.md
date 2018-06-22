@@ -129,10 +129,12 @@ Para informações detalhadas de opções e valores possíveis consulte a docume
 |xauth_location|file|-|
 ***
 ## func ssh.connect_ex
+
+Inicializa uma sessão ssh com configurações personalizadas.
+
 ```
 func ssh.connect_ex <[ssh_t]session> <[ssh_config_t]config> => [bool]
 ```
-Inicializa uma sessão ssh com configurações personalizadas.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -174,10 +176,12 @@ shaman     tty7         2018-06-21 12:38 (:0)
 usuario    pts/1        2018-06-21 14:52 (192.168.10.45)
 ```
 ## func ssh.connect
+
+Inicializa uma sessão ssh.
+
 ```
 func ssh.connect <[ssh_t]session> <[str]host> <[str]user> <[str]password> => [bool]
 ```
-Inicializa uma sessão ssh.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -219,10 +223,12 @@ debiansrv
 uid=1000(usuario) gid=1000(usuario) groups=1000(usuario)
 ```
 ## func ssh.shell
+
+Inicia um shell não interativo executando a lista de comandos no host remoto.
+
 ```
 func ssh.shell <[ssh_t]session> <[str]commands> => [bool]
 ```
-Inicia um shell não interativo executando a lista de comandos no host remoto.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -230,11 +236,12 @@ Inicia um shell não interativo executando a lista de comandos no host remoto.
 |<_commands_>|str|Lista de comandos válidos a serem executados.|
 
 ## func ssh.exec
+
+Executa o script local no host remoto.
+
 ```
 func ssh.exec <[ssh_t]session> <[file]script> => [bool]
 ```
-
-Executa o script local no host remoto.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -242,10 +249,12 @@ Executa o script local no host remoto.
 |<_script_>|file|Script local a ser executado.|
 
 ## func ssh.upload
+
+Envia um diretório/arquivo local para o diretório do host remoto.
+
 ```
 func ssh.upload <[ssh_t]session> <[path]source> <[str]destination> <[bool]recursive> => [bool]
 ```
-Envia um diretório/arquivo local para o diretório do host remoto.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -255,10 +264,12 @@ Envia um diretório/arquivo local para o diretório do host remoto.
 |<_recursive_>|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.download
+
+Baixa o diretório/arquivo remoto para o caminho especificado.
+
 ```
 func ssh.download <[ssh_t]session> <[str]source> <[path]destination> <[bool]recursive> => [bool]
 ```
-Baixa o diretório/arquivo remoto para o caminho especificado.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
@@ -268,10 +279,12 @@ Baixa o diretório/arquivo remoto para o caminho especificado.
 |<_recursive_>|Habilita cópia recursiva para diretórios.|
 
 ## func ssh.close
+
+Fecha a sessão ssh.
+
 ```
 func ssh.close <[ssh_t]session> => [bool]
 ```
-Fecha a sessão ssh.
 
 |Parâmetro|Tipo|Descrição|
 |-|-|-|
