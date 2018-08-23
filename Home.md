@@ -23,7 +23,7 @@ A  documentação  padrão  está disponível no arquivo fonte de cada bibliotec
 Realizando download do projeto:
 
 ```
-$ git clone git@github.com:shellscriptx/bashsrc.git
+git clone https://github.com/shellscriptx/bashsrc.git
 ```
 
 Após o download copie a pasta do projeto para o diretório de sua preferência.
