@@ -12,7 +12,7 @@
 
 * [Facebook (fanpage)](https://fb.com/shellscriptx)
 
-* [Facebook (grupo)](https://fb.com/groups/1849108781988115)
+* [Facebook (grupo)](https://fb.com/groups/shellscriptx)
 
 * [Blog](https://www.shellscriptx.blogspot.com.br)
 
