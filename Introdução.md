@@ -1,14 +1,14 @@
 O propósito do projeto **bashsrc** é manter o estilo de programação funcional do **bash** adicionando uma implementação genérica de tipos e métodos em paralelo com a programação `pipe line` padrão.
 
-As bibliotecas disponíveis no projeto foram desenvolvidas em **shell script** utilizando apenas recursos `builtin` e `coreutils`. Cada biblioteca é composta por variáveis, tipos e funções que fornecem uma interface para manipulação de texto, regex, leitura e gravação de arquivos, informações do sistema entre outras.
+As bibliotecas disponíveis no projeto foram desenvolvidas em **shell script** utilizando apenas recursos `builtin`do interpretador de comandos **bash** e`coreutils`. Cada biblioteca é composta por variáveis, tipos e funções que fornecem uma interface para manipulação de texto, regex, informações do sistema entre outras.
 
-O projeto foi desenvolvido com o objetivo de ser escalável, isto é, permite o usuário criar suas próprias bibliotecas com `funções`, `métodos` e `tipos` de forma simples e eficiente.
+O projeto foi desenvolvido com o objetivo de ser escalável, ou seja, permitindo que o usuário crie suas próprias bibliotecas com `funções`, `métodos` e `tipos` de forma simples e eficiente.
 
 O texto a seguir é um guia rápido e introdutório de como utilizar esses recursos e explorar suas funcionalidades.
 
 ### Importando biblioteca
 
-Para utilizar os recursos de uma biblioteca é necessário importá-la por meio do comando `source` ou `.` seguido pelo nome.
+Para utilizar os recursos de uma biblioteca é necessário importá-la em seu script ou projeto por meio do comando `source` ou `.` seguido pelo nome.
 
 **Exemplo:**
 ```bash
@@ -59,97 +59,99 @@ bin 255
 
 ### Funções
 
-A biblioteca contém um conjunto de funções que  realizam  tarefas  especificas  onde  a nomenclatura  de  cada  função  é  prefixada  pela  'biblioteca' a qual pertence (exceto `builtin`).
+A biblioteca contém um conjunto de funções que realizam tarefas especificas onde a nomenclatura de cada função é prefixada pela 'biblioteca' a qual pertence (exceto `builtin`).
 
 O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos  argumentos  que compõe a função são obrigatórios e suporta um tipo especifico de dado, gerando uma mensagem de erro caso seja omitido ou inválido.
 
 **Protótipo:**
-```
-funcao <[tipo1]arg1> <[tipo2]arg2> ... => [tipo]
-  |        |     |                  |       |
-  |        |     |                  |       |___ Tipo do dado de retorno da função.
-  |        |     |                  |
-  |        |     |                  |__ argumentos variáticos (aceita um ou mais argumentos).
-  |        |     |
-  |        |     |__ Nome do argumento posicional.
+
+````
+funcao <arg1[tipo1]> <arg2[tipo2]> ... -> [tipo]
+  |        |   |                    |       |
+  |        |   |                    |       |___ Tipo do dado de retorno da função.
+  |        |   |                    |
+  |        |   |                    |__ argumentos variáticos (aceita um ou mais argumentos).
+  |        |   |
+  |        |   |__ Tipo do dado suporado pelo argumento. (tipo básico ou objeto)
   |        |
-  |        |__ Tipo do dado suportado pelo argumento (Flag type ou object_t).
+  |        |__ Nome do argumento.
   |
-  |__ Identificador válido da função.
+  |__ Identificador da função.
 ```
-> `object_t` é um tipo de objeto que pode ser implementado.
+> `objeto` é um tipo de dado definido pelo usuário.
 
-### Flag type
+### Tipos básicos
 
-O Flag type é um dado mapeado a partir de um expressão de comprimento variável cujo tipo é determinado pela aplicação de um padrão (regex).
+O ecossitema do **bashsrc** suporta um conjunto de dados que são verificados na passagem de argumentos em funções ou estruturas cuja validação é realizada por ERE (expressão regular estentida) a nível de execução. São eles:
 
-A `flag` indica o tipo de dado suportado pelo argumento cujo valor precisa atender aos critérios de validação.
-
-|Flag|Critérios|
+|Tipo|Descrição|
 |-|-|
 |uint|Inteiro sem sinal.|
 |int|Inteiro com sinal.|
-|float|Número de precisão com sinal separado por '.' (ponto) ou ',' (vírgula).|
-|zone|Fuso horário.|
+|float|Número de precisão com sinal separado por '.' (ponto).|
 |char|Caractere único.|
 |str|Uma cadeia de caracteres.|
 |bool|Booleano (true ou false).|
 |var|Identificador de uma variável ou vetor válido.|
 |array|Array indexado. (inicializado)|
 |map|Array associativo. (inicializado)|
-|funcname|Nomenclatura de função válida.|
-|func|Identificador de uma função válida.|
-|srctype|Identificador de objeto de implementação terminado em _T ou _t.|
-|st_member|Identificador de membro da estrutura.|
-|bin|Número binário (base 2).|
-|hex|Número hexadecimal (base 16).|
-|oct|Número octal (base 8).|
-|size|Unidade de armazenamento. (12KB, 1MB, 10G, 2TB ...)|
-|12h|Hora no formato 12 horas. (HH:MM -> 1..12)|
-|24h|Hora no formato 24 horas. (HH:MM -> 0..23)|
-|date|Data no formato. (DD/MM/YYYY)|
-|hour|Hora. (0..23)|
-|min|Minutos. (0..59)|
-|sec|Segundos. (0..59)|
-|mday|Dia do mês. (1..31)|
-|mon|Dia da semana. (1..12)|
-|year|Ano. inteiro positivo com 4 ou mais dígitos.
-|yday|Dias do ano. (1..366)|
-|wday|Dias da semana. (1..7)|
-|url|Endereço web. (http\|https\|ftp\|smtp)://www?...|
-|email|Endereço de email.|
-|ipv4|endereço ipv4 (32 bits)|
-|ipv6|endereço ipv6 (128 bits)|
-|ip|endereço ipv4 e ipv6|
-|mac|Endereço MAC Address (xx:xx:xx:xx:xx:xx)|
-|slice|Intervalo numérico. `[int:int]`|
-|uslice|Intervalo numérico positivo `[uint:uint]`|
-|keyword|Palavra chave que indica que 'type' tem que ser igual a 'name'. (somente `getopt.parse`)|
-|dir|Diretório válido.|
-|file|Arquivo padrão.|
-|path|Caminho válido.|
-|flag|Sequência de caracteres [a-zA-Z_].|
+|function|Nomenclatura de função válida.|
 
-Além da `Flag type` as funções também suportam tipos de objetos implementados que contém o sufixo `_t` ou `_T` em sua nomenclatura.
+### Objetos
+
+Além dos tipos básicos é possível definir tipos personalizados que podem implementar métodos ou estruturas. Por convenção é utilizado sufixos `_t` ou `_st` em nomenclaturas afim de especificar o tipo do dado.
+
+|Nomenclatura|Descrição|
+|-|-|
+|var\_t|Tipo que implementa um ou mais métodos|
+|var\_st|Tipo que implementa uma estrutura|
 
 **Exemplo**
 
-Protótipo da função `os.open` que recebe como argumento um objeto do tipo `file_t`
+O objeto `string_t` é um tipo que implementa todos os métodos que fazem referência as funções presentes na bibliioteca `string.sh`, fornecendo diferentes interfaces de programação.
 
+Considere ambos os códigos abaixo que produzem o mesmo resultado.
+
+```bash
+#!/bin/bash
+
+source string.sh
+
+# Função
+string.upper 'shell script'
 ```
-func os.open <[file_t]var> <[str]filename> <[uint]flag> => [bool]
+
+ou 
+
+```bash
+#!/bin/bash
+
+source string.sh
+
+# Implementação.
+var texto string_t
+
+# Atribui valor
+texto='shell script'
+
+# Método
+texto.upper
 ```
-> Obs: a palavra-chave `func` informa que o protótipo do objeto é uma função. (somente para documentação)
 
-Outro exemplo é o protótipo da função `time.gmtime` que recebe uma estrutura que é implementada pelo tipo `time_t`.
+**Saída:**
 
+```bash
+SHELL SCRIPT
 ```
-func time.gmtime <[time_t]struct> <[uint]seconds>
-```
 
-**Funções com retorno [bool]**
+**Funções (retorno)**
 
-Diferentemente  dos  demais  tipos o `bool` não retorna explicitamente um valor, mas define o código de status da função após a execução; Sendo `0`  (verdadeiro) ou  `!= 0` (falso) e que é acessada através da variável `$?`.
+Diferentemente dos demais tipos o `bool` não retorna explicitamente um valor, mas, define o código de status da função após a execução, são eles:
+
+|Código|Descrição|
+|-|-|
+|0|Sucesso|
+|!= 0|Erro|
 
 **Exemplo:**
 
@@ -189,44 +191,23 @@ str.compare "shell" "shell" && echo "Iguais" || echo "Diferentes"
 Iguais
 ```
 
-**Argumentos posicionais:**
+**Função variádica:**
 
-Cada função possui um identificador exclusivo composto pelo sufixo da biblioteca a qual pertence (se disponível) e que deve ser chamada com os argumentos posicionais dos tipos pré-estabelecidos por seu protótipo de declaração. 
-
-A ordem dos argumentos posicionais é obrigatória assim como o total de argumentos suportados pela função.
-
-**Protótipo:**
-```
-                          Total de argumentos: 4
-                     _______________|_________________
-                    |                                 |
-    Função         $1         $2         $3          $4  ->  Argumentos posicionais
-      |             |          |          |           |           
-string.replace <[str]exp> <[str]old> <[str]new> <[int]count> => [str]
-                                                                  |
-                                                            Tipo do retorno
+É uma função que suporta um número indeterminado de argumentos a direita cuja declaração termina com `...`. Veja o protótipo abaixo:
 
 ```
+function string.field <expr[str]> <sep[str]> <field[int]> ... [str]|[bool]
+```
 
-É recomendável a utilização das aspas duplas `"` ou simples `'` na passagem dos argumentos para evitar que informações vazem para os demais argumentos posicionais.
+A função requer no mínimo 3 argumentos, sendo o último a direita variádico, ou seja, podendo ser especificado mais de um valor.
 
-**Exemplo:**
-
-Utilizando a função acima para realizar a substituição de uma string por outra em uma expressão.
+Chamadas válidas:
 
 ```bash
-#!/bin/bash
-
-source string.sh
-
-string.replace 'Programar em [linguagem] é vida.' 'linguagem' 'shell script' 1
+string.field 'f1,f2,f3,f4,f5' ',' 1
+string.field 'f1,f2,f3,f4,f5' ',' 1 3 5
+string.field 'f1,f2,f3,f4,f5' ',' {3..5}	# glob
 ```
-**Saída:**
-```
-Programar em [shell script] é vida.
-```
-
-> Obs: use aspas duplas `"` caso precise expandir o valor de uma variável.
 
 **Salvando retorno:**
 
@@ -275,7 +256,7 @@ source string.sh
 texto='Seja livre, use <so>'
 
 # Converte o texto para maiúsculo antes de realizar a substituição.
-string.replace "$(string.toupper "$texto")" "<SO>" "LINUX" 1
+string.replace "$(string.upper "$texto")" "<SO>" "LINUX" 1
 ```
 **Saída:**
 ```
@@ -291,42 +272,16 @@ Uma função que recebe como argumento outra função que é executada a cada it
 Veja o protótipo da função `fnmap` da biblioteca `builtin.sh`.
 
 ```
-                                          (opcional)
-                                              |
-                     (função de iteração)[argumentos]
-                              |               |
-func fnmap <[var]name> <[func]funcname> <[str]args> ...
-                |             
-            (variável)
-```
-> Obs: `args` é um argumento variático, ou seja, pode ser especificado um ou mais argumentos dependendo da função de iteração aplicada.
-
-A função `fnmap` lê os caracteres armazenados em `name` e cada iteração chama `funcname` passando como argumento o caractere atual.
-
-**Exemplo:**
-
-```bash
-#!/bin/bash
-
-source builtin.sh
-
-# variável
-distro='SLACKWARE'
-
-# função de iteração.
-colunas(){
-    # Retorna para 'fnmap' o caractere modificado.
-    echo "[$1]"
-}
-
-fnmap distro colunas
-```
-**Saída:**
-```
-[S][L][A][C][K][W][A][R][E]
+                                                       (opcional)
+                                                           |
+                                 (função de iteração) [argumentos]
+                                          |                |
+function fnmap <iterable[array]> <funcname[function]> <[str]args> ...
+                      |             
+                  (variável)
 ```
 
-Também é possível passar argumentos para a função de iteração. Veja o exemplo abaixo utilizando a função `string.repeat` para triplicar os caracteres contidos na expressão.
+A função `fnmap` lê o array e cada iteração chama `funcname` passando como argumento o elemento atual.
 
 **Exemplo:**
 
@@ -335,40 +290,22 @@ Também é possível passar argumentos para a função de iteração. Veja o exe
 
 source string.sh
 
-distro='SLACKWARE'
+# Função
+colunas()
+{
+    # Retorna o caractere entre '[...]'
+    echo "[$1]"
+}
 
-fnmap distro string.repeat 3
+string.fncmap 'SLACKWARE' colunas
+string.fncmap 'SLACKWARE' string.repeat 3 # Passando argumentos.
 ```
+
 **Saída:**
+
 ```
+[S][L][A][C][K][W][A][R][E]
 SSSLLLAAACCCKKKWWWAAARRREEE
-```
-
-**Flag types (var, array, map, func e object_t)**
-
-Os argumentos com a flag type `var`, `array`, `map`, `func` ou `object_t` são ponteiros para objetos existentes associados ao seu identificador (nome) para acesso direto e que deve ser especificado sem o caractere de expansão `$` (cifrão). 
-
-**Exemplo:**
-
-Considere  o  protótipo  da função 'swap' que troca os valores entre variáveis e que recebe dois argumentos do tipo `var`.
-
-**Protótipo:**
-```
-func swap <[var]name1> <[var]name2>
-```
-
-**Código:**
-```bash
-# Variáveis
-var1=10
-var2=20
-
-# Passando argumentos
-// * INCORRETO * //
-swap $var1 $var2
-
-// * CORRETO * //
-swap var1 var2
 ```
 
 ### Map
@@ -414,7 +351,7 @@ Funções com argumentos do tipo `array` ou `map` precisam ser previamente insta
 Considere o protótipo da função `map.list` que lista as chaves e valores do `map` especificado em `name`.
 
 ```
-func map.list <[map]name> => [key|object]
+function map.list <[map]name> => [key|object]
 ```
 
 **Código:**
@@ -474,8 +411,8 @@ funcao(){
 funcao
 
 # Executa o método 'toupper' dos objetos implementados.
-echo "var_g = $(var_g.toupper)"
-echo "val_l = $(var_l.toupper)"
+echo "var_g = $(var_g.upper)"
+echo "val_l = $(var_l.upper)"
 
 ```
 **Saída:**
@@ -494,9 +431,9 @@ Os métodos do objeto recebem o valor ou o identificador da variável implementa
 Veja o protótipo da função `string.len` que calcula o comprimento de uma string.
 
 ```
-func string.len <[str]exp> => [uint]
-                     |
-                     $1
+func string.len <exp[str]> => [uint]|[bool]
+                    |
+                    $1
 ```
 
 **Usando a função:**
@@ -543,7 +480,7 @@ Utilizando a função `string.repeat` para repetir 'N' vezes uma determina strin
 **Protótipo:**
 
 ```
-func string.repeat <[str]exp> <[uint]count> => [str]
+function string.repeat <exp[str]> <count[uint]> -> [str]
                        |
                        $1
 ```
@@ -584,4 +521,145 @@ texto.repeat 5
 **Saída:**
 ```
 LINUX-LINUX-LINUX-LINUX-LINUX-
+```
+
+### Estruturas
+
+A implementação dos dados é feita de forma genérica por meio de métodos instanciados com nomenclaturas e tipos previamente definidos e referenciados em um `map` do objeto implementado para leitura e escrita.
+
+**Protótipo:**
+```
+estrutura.__add__ membro1 tipo \
+                  membro2 tipo \
+                  membro3 tipo
+ou
+
+estrutura.__add__ membro1 tipo membro2 tipo membro3 tipo
+```
+> `tipo` pode ser uma `tipo básico` ou `objeto` válido.
+
+O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador.
+
+
+**Exemplo:**
+
+```
+/* CORRETO */
+var nome_t struct_t
+var nome_T struct_t
+var _nome_t struct_t
+var __nome1_nome2_T struct_t
+
+/* ERRO */
+var nome struct_t
+var nome_ struct_t
+
+```
+> Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
+
+Após a declaração ele se torna um **objeto_t** que deve ser implementado para atribuição do valor dos membros da estrutura.
+
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source struct.sh
+
+# Implementando o tipo 'struct_t'
+var objeto_t struct_t
+
+# adicionando os membros da estrutura.
+objeto_t.__add__ membro1 uint \
+                 membro2 uint \
+                 membro3 uint
+
+# Implementando 'st' com 'objeto_t'
+var st objeto_t
+
+# Atribuindo valores
+st.membro1 = 1
+st.membro2 = 2
+st.membro3 = 3
+```
+
+**Leitura e gravação**
+
+O acesso ao membro da estrutura deve ser feito por `referência` ou `atribuição`.
+
+|Por|Descrição|
+|-|-|
+|Referência|Chamada direta ao membro da estrutura para leitura do dado armazenado.|
+|Atribuição|Atribui o valor a um membro especifico da estrutura e que deve ser precedido pelo operador '='.|
+> Obs: deve conter um espaço inicial e final entre o operador de atribuição '='.
+
+**Protótipos:**
+```
+estrutura.membro               # Referência.
+estrutura.membro = "valor"     # Atribuição.
+```
+
+
+**Composição**
+
+A **composição de estruturas** é quando um membro é instanciado como um tipo `struct_t`, herdando os membros da estrutura especificada.
+
+Para realizar uma **composição** é necessário especificar o nome da estrutura que irá compor na passagem do tipo.
+
+**Protótipo:**
+```
+struct.__add__ estrutura1 \
+               membro1 estrutura2\
+               membro2 estrutura3
+```
+**Estrutura**
+```
+estrutura1.membro1.estrutura2_membro
+estrutura1.membro2.estrutura3_membro
+```
+
+**Exemplo:**
+```bash
+#!/bin/bash
+
+source builtin.sh
+source struct.sh
+
+# Implementa as estruturas
+var cliente_st local_st info_st struct_t
+
+# info_st
+info_st.__add__  sexo str \
+				cor str \
+                civil str
+
+# local_st
+local_st.__add__ endereco  str \
+                cidade str \
+                cep uint
+
+# client_t
+# Compõe as estruturas local_st e info_st.
+cliente_st.__add__   nome str \
+                    sobrenome str \
+                    idade uint \
+                    local local_st \
+                    info info_st
+
+
+# Implementa 'cliente' com o tipo 'client_st'
+var cliente cliente_st
+
+# Atribuindo valores
+cliente.nome = 'Vanessa'
+cliente.sobrenome = 'Oliveira'
+cliente.idade = '42'
+
+cliente.info.sexo = 'Feminino'
+cliente.info.cor = 'Parda'
+cliente.info.civil = 'Solteira'
+
+cliente.local.endereco = 'Rua imaginária N 000 Apt -1'
+cliente.local.cidade = 'Aiuruoca'
+cliente.local.cep = '11111111'
 ```
