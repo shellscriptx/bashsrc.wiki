@@ -381,12 +381,25 @@ A função `var` é responsável por inicializar e implementar os métodos do ob
 **Protótipo:**
 
 ```
-var varname ... object_t
+var varname ... object
 ```
 > `varname` nome da variável a ser implementada.
-> 'object_' nome do objeto de implementação.
+> 'object' nome do objeto de implementação.
 
 Todo o `objeto` implementado é **global**, ou seja, seus métodos são visíveis por todo o código, exceto o valor da variável da entidade que só pode ser acessada dentro do seu escopo de declaração. (exceto `struct_t`)
+
+**Declarações:**
+
+```
+/* CORRETO */
+var v1 objeto
+var v1 v2 v3 objeto
+var {a..b} objeto
+
+/* INCORRETO */
+var 1v objeto
+var 10 objeto
+```
 
 **Exemplo:**
 
@@ -539,26 +552,8 @@ estrutura.__add__ membro1 tipo membro2 tipo membro3 tipo
 ```
 > `tipo` pode ser uma `tipo básico` ou `objeto` válido.
 
+
 O objeto implementado por `struct_t` é **global**, ou seja, é visível em todo o código e pode ser acessado por seu identificador.
-
-
-**Exemplo:**
-
-```
-/* CORRETO */
-var nome_t struct_t
-var nome_T struct_t
-var _nome_t struct_t
-var __nome1_nome2_T struct_t
-
-/* ERRO */
-var nome struct_t
-var nome_ struct_t
-
-```
-> Obs: É retornada uma mensagem de erro se o objeto implementado por `struct_t` for um tipo já existente.
-
-Após a declaração ele se torna um **objeto_t** que deve ser implementado para atribuição do valor dos membros da estrutura.
 
 **Exemplo:**
 ```bash
