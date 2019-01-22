@@ -31,7 +31,7 @@ Reportar falhas: <shellscriptx@gmail.com.br>
 Wiki: <https://github.com/shellscriptx/bashsrc/wiki>
 ```
 
-Além das configurações é possível consultar a documentação presente em uma biblioteca atráves do parâmetro `-d, --doc` Esse recurso é útil pois permite ao desenvolvedor criar e compartilhar bibliotecas cujo código-fonte é a própria documentação, tal recurso já visto em alguns linguagens como: **python**, **golang** entre outras.
+Além das configurações é possível consultar a documentação presente em uma biblioteca atráves do parâmetro `-d, --doc` Esse recurso é útil pois permite ao desenvolvedor criar e compartilhar bibliotecas cujo código-fonte é a própria documentação, tal recurso já visto em algumas linguagens como: **python**, **golang** entre outras.
 
 Veja as duas formas de consulta:
 
