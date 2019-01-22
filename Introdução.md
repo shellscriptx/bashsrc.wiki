@@ -65,7 +65,7 @@ O protótipo de declaração determina a ordem e o tipo de cada argumento. Todos
 
 **Protótipo:**
 
-````
+```
 funcao <arg1[tipo1]> <arg2[tipo2]> ... -> [tipo]
   |        |   |                    |       |
   |        |   |                    |       |___ Tipo do dado de retorno da função.
@@ -79,6 +79,7 @@ funcao <arg1[tipo1]> <arg2[tipo2]> ... -> [tipo]
   |__ Identificador da função.
 ```
 > `objeto` é um tipo de dado definido pelo usuário.
+```
 
 ### Tipos básicos
 
