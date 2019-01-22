@@ -79,7 +79,6 @@ funcao <arg1[tipo1]> <arg2[tipo2]> ... -> [tipo]
   |__ Identificador da função.
 ```
 > `objeto` é um tipo de dado definido pelo usuário.
-```
 
 ### Tipos básicos
 
